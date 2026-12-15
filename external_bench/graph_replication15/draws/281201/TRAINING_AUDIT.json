@@ -1,0 +1,38 @@
+[
+  {
+    "best_validation_mse": 4.964775507687591e-05,
+    "checkpoint_sha256": "e28839f0f68f757219b89badb684ddaeee29dec17f98dd55a26eacc12c998a85",
+    "model": "M0",
+    "seed": 11
+  },
+  {
+    "best_validation_mse": 5.5991649787756614e-06,
+    "checkpoint_sha256": "1c1da4ecee4895f25cb2a810b72b7c377e0a11fdf759794b6969e9a53183d48c",
+    "model": "M2",
+    "seed": 11
+  },
+  {
+    "best_validation_mse": 9.064813639270142e-06,
+    "checkpoint_sha256": "9fe118df69c4d26b3e8d794b060ba4bf9eb3581324b26a7cda71b3f23e454b64",
+    "model": "M4",
+    "seed": 11
+  },
+  {
+    "best_validation_mse": 4.9387061153538525e-05,
+    "checkpoint_sha256": "8be04a6173e8f2b55ceb97847eaa87f2143ab43064cc442630c816014189b20e",
+    "model": "M0",
+    "seed": 23
+  },
+  {
+    "best_validation_mse": 5.6152339311665855e-06,
+    "checkpoint_sha256": "ec2bf7e3e905a8702be77eead79a1a249e656247a1318361770341aded6bb396",
+    "model": "M2",
+    "seed": 23
+  },
+  {
+    "best_validation_mse": 8.111949682643171e-06,
+    "checkpoint_sha256": "da6a5001af2f3cbf08f4ed573368c878c448d76bbec74494b4685977b80f4186",
+    "model": "M4",
+    "seed": 23
+  }
+]

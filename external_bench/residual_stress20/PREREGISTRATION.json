@@ -1,0 +1,230 @@
+{
+  "deviation_policy": "any change to this module after registration must be listed in DEVIATIONS.md with its reason",
+  "module_sha256_at_registration": "4a5b1740dc8a1852ce2c8a6a3f57899f4dee9627b5d1fa17b90ab463103cb019",
+  "protocol": {
+    "claim_limits": "Synthetic, locally generated, one force family. M2 and the original mid-project results are not re-run or altered. No external data, physical measurement, uncertainty calibration or independent reproduction.",
+    "coefficient_clip": [
+      0.0,
+      5.0
+    ],
+    "counts": {
+      "test": 16,
+      "train": 32,
+      "val": 8
+    },
+    "draws": [
+      291000,
+      291001,
+      291002,
+      291003,
+      291004,
+      291005,
+      291006,
+      291007,
+      291008,
+      291009,
+      291010,
+      291011,
+      291012,
+      291013,
+      291014,
+      291015
+    ],
+    "dt": 0.05,
+    "horizons": [
+      50,
+      100,
+      180
+    ],
+    "id": "RESIDUAL_STRESS20_V1",
+    "in_distribution_parameter_ranges": {
+      "beta_factor": [
+        0.72,
+        1.28
+      ],
+      "c": [
+        0.05,
+        0.15
+      ],
+      "k": [
+        0.8,
+        1.2
+      ]
+    },
+    "integrator": "RK4, one step per data step, all methods",
+    "methods": [
+      "lin",
+      "cf",
+      "hyb_lin",
+      "hyb_cf"
+    ],
+    "observation": {
+      "clean": "full state, accelerations by central difference of velocity",
+      "noisy": "positions only plus Gaussian noise; Savitzky-Golay window 11 order 3 gives q, v, a; forecast starts from the smoothed state; validation is scored against smoothed positions; test truth is the clean simulator"
+    },
+    "ood": {
+      "ood_amplitude": {
+        "amp": 1.0,
+        "n": 6,
+        "params": "same",
+        "topology": "chain"
+      },
+      "ood_parameters": {
+        "amp": 0.55,
+        "n": 6,
+        "params": "shifted",
+        "topology": "chain"
+      },
+      "ood_topology": {
+        "amp": 0.55,
+        "n": 8,
+        "params": "same",
+        "topology": "ring"
+      }
+    },
+    "ood_parameter_ranges": {
+      "beta": [
+        0.9,
+        1.2
+      ],
+      "c": [
+        0.22,
+        0.32
+      ],
+      "k": [
+        1.35,
+        1.65
+      ]
+    },
+    "origin": 20,
+    "primary_family": [
+      {
+        "cell": "S0_control",
+        "horizon": 50,
+        "tests": [
+          "hyb_lin_minus_lin",
+          "hyb_cf_minus_cf"
+        ]
+      },
+      {
+        "cell": "S1_cubic_0p75",
+        "horizon": 50,
+        "tests": [
+          "hyb_lin_minus_lin",
+          "hyb_cf_minus_cf"
+        ]
+      },
+      {
+        "cell": "S2_cubic_1p5",
+        "horizon": 50,
+        "tests": [
+          "hyb_lin_minus_lin",
+          "hyb_cf_minus_cf"
+        ]
+      },
+      {
+        "cell": "S1_cubic_0p75",
+        "horizon": 100,
+        "tests": [
+          "hyb_lin_minus_lin",
+          "hyb_cf_minus_cf"
+        ]
+      },
+      {
+        "cell": "S1_cubic_0p75",
+        "horizon": 180,
+        "tests": [
+          "hyb_lin_minus_lin",
+          "hyb_cf_minus_cf"
+        ]
+      },
+      {
+        "cell": "S4_wrong_form",
+        "horizon": 50,
+        "tests": [
+          "hyb_lin_minus_lin",
+          "hyb_cf_minus_cf"
+        ]
+      },
+      {
+        "cell": "S5b_noise_0p03",
+        "horizon": 50,
+        "tests": [
+          "hyb_lin_minus_lin",
+          "hyb_cf_minus_cf"
+        ]
+      },
+      {
+        "cell": "ood_amplitude",
+        "horizon": 50,
+        "tests": [
+          "hyb_lin_minus_lin",
+          "hyb_cf_minus_cf"
+        ]
+      }
+    ],
+    "primary_metric": "draw-mean position RMSE at the stated step over all nodes and 16 test trajectories",
+    "reported_regardless": [
+      "every scenario, horizon and method",
+      "non-finite or capped rollouts",
+      "wins where the residual hurts"
+    ],
+    "residual": {
+      "checkpoints_every": 100,
+      "net": "2-16-16-1 SiLU, zero-initialised output, edge-wise g(d,w) applied equal and opposite",
+      "optimizer": "Adam lr 5e-3 weight decay 1e-5",
+      "parameters": 337,
+      "selection": "min validation step-50 position MSE, step 0 (no residual) allowed",
+      "updates": 800
+    },
+    "ridge_grid": [
+      0.0,
+      1e-05,
+      0.001,
+      0.1
+    ],
+    "rollout_cap_rmse": 10.0,
+    "scenarios": {
+      "S0_control": {
+        "alpha": 0.0,
+        "amp": 0.55,
+        "beta": 0.25,
+        "sigma": null
+      },
+      "S1_cubic_0p75": {
+        "alpha": 0.0,
+        "amp": 0.55,
+        "beta": 0.75,
+        "sigma": null
+      },
+      "S2_cubic_1p5": {
+        "alpha": 0.0,
+        "amp": 0.55,
+        "beta": 1.5,
+        "sigma": null
+      },
+      "S4_wrong_form": {
+        "alpha": 0.5,
+        "amp": 0.55,
+        "beta": 0.25,
+        "sigma": null
+      },
+      "S5a_noise_0p01": {
+        "alpha": 0.0,
+        "amp": 0.55,
+        "beta": 0.75,
+        "sigma": 0.01
+      },
+      "S5b_noise_0p03": {
+        "alpha": 0.0,
+        "amp": 0.55,
+        "beta": 0.75,
+        "sigma": 0.03
+      }
+    },
+    "statistics": "exact two-sided sign-flip over 16 paired draw-level differences; Holm correction over the 16 primary tests; everything else exploratory"
+  },
+  "protocol_sha256": "c98ef4cb11c591e9f0585b56105e2cd6f709fff726cdfa696011442eeeebd5f4",
+  "registered_unix": 1796034442.4267526,
+  "written_before_any_phase20_draw": true
+}

@@ -1,0 +1,88 @@
+{
+ "auc_D_for_wrong": 0.997564935064935,
+ "auc_validation_mse_higher_means_wrong": 0.49391233766233766,
+ "confusion_all_100": {
+  "flag_and_wrong": 39,
+  "flag_not_wrong": 0,
+  "n": 100,
+  "no_flag_not_wrong": 56,
+  "no_flag_wrong": 5
+ },
+ "confusion_by_regime_all": {
+  "R0": {
+   "flag_and_wrong": 10,
+   "flag_not_wrong": 0,
+   "n": 25,
+   "no_flag_not_wrong": 15,
+   "no_flag_wrong": 0
+  },
+  "R1": {
+   "flag_and_wrong": 8,
+   "flag_not_wrong": 0,
+   "n": 25,
+   "no_flag_not_wrong": 15,
+   "no_flag_wrong": 2
+  },
+  "R2": {
+   "flag_and_wrong": 10,
+   "flag_not_wrong": 0,
+   "n": 25,
+   "no_flag_not_wrong": 15,
+   "no_flag_wrong": 0
+  },
+  "R3": {
+   "flag_and_wrong": 11,
+   "flag_not_wrong": 0,
+   "n": 25,
+   "no_flag_not_wrong": 11,
+   "no_flag_wrong": 3
+  }
+ },
+ "confusion_validation_selected_20": {
+  "flag_and_wrong": 10,
+  "flag_not_wrong": 0,
+  "n": 20,
+  "no_flag_not_wrong": 10,
+  "no_flag_wrong": 0
+ },
+ "definitions": {
+  "D": "|residual linear slope at origin|, model only",
+  "flag": "D above 0.1",
+  "wrong": "stiffness error above 0.1"
+ },
+ "max_abs_D_minus_error": 0.2444397434592247,
+ "max_abs_keff_minus_tangent": 0.2444397211074829,
+ "max_abs_keff_minus_tangent_by_regime": {
+  "R0": 0.008148431777954102,
+  "R1": 0.2444397211074829,
+  "R2": 0.07025372982025146,
+  "R3": 0.049345660209655806
+ },
+ "protocol_sha256": "6fdfeca3b52a4066e85dfa4243a64c739287694d6dcc9fbeb1ee8c0a5f6fe279",
+ "reproducibility": {
+  "max_abs_fitted_k_difference": 0.0,
+  "mismatches_above_1e-5": 0
+ },
+ "spearman_D_vs_error_all": {
+  "n": 100,
+  "rho": 0.9375065631802266
+ },
+ "spearman_D_vs_error_by_regime": {
+  "R0": 0.9446153846153846,
+  "R1": 0.769763430280814,
+  "R2": 0.67,
+  "R3": 0.9676923076923077
+ },
+ "validation_selected_flagged_by_regime": {
+  "R0": 0,
+  "R1": 5,
+  "R2": 5,
+  "R3": 0
+ },
+ "validation_selected_wrong_by_regime": {
+  "R0": 0,
+  "R1": 5,
+  "R2": 5,
+  "R3": 0
+ }
+}

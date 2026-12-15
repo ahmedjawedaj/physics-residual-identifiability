@@ -1,0 +1,41 @@
+{
+  "plan_id": "RIG_ZEROSHOT_V1",
+  "description": "Zero-shot forecast of the last mass over a fixed horizon with the frozen graph models. No fitting on rig data.",
+  "horizon_s": 3.0,
+  "rest_tail_samples": 20,
+  "release_amplitude_nd": 0.55,
+  "model_manifest": "results/run_manifest.json",
+  "regimes": [
+    "R0",
+    "R1",
+    "R2",
+    "R3"
+  ],
+  "variants": [
+    "M0",
+    "M1",
+    "M2",
+    "M3",
+    "M4"
+  ],
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "primary_comparison": {
+    "better_candidate": "M2",
+    "reference": "M0",
+    "unit": "condition-level mean over trials and seeds, one test per regime, Holm over regimes",
+    "alpha": 0.05
+  },
+  "baselines": [
+    "persistence",
+    "nominal_linear_undamped"
+  ],
+  "topology": "wall - m1 - m2 - wall, chain of 4 nodes, wall nodes clamped",
+  "scaling": "length = displacement_m / release_amplitude_nd, time = sqrt(mean_mass / k_nominal), unit-mass chain after scaling. k_wall and k_coupling are used only by the nominal linear baseline.",
+  "release_sigma": 5,
+  "max_release_lag_s": 0.15,
+  "missing_policy": "refuse: any non-finite sample or missing flag inside the analysis window stops the run"
+}

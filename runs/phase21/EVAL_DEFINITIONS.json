@@ -1,0 +1,13 @@
+{
+  "calibration": "5-seed ensemble mean and std per coordinate at steps 10, 50, 200. Gaussian intervals. Conformal factor from the val split to reach 90 percent coverage",
+  "effective_coefficients": "k_eff = f(0.02, 0)/0.02 and c_eff = f(0, 0.02)/0.02 for the model's total edge force f(d, w). True k_eff is k+delta_k, true c_eff is c",
+  "energy": "regime energy with true parameters on predicted test trajectories. Drift is mean |E(200)-E(0)|/E(0). Violation counts steps where energy rises by more than 1e-6 relative, reported for R1 only",
+  "failure": "trajectory position RMSE at step 200 above 0.10, or non-finite. Long horizon uses step 600",
+  "heterogeneous_mass": "40 chain trajectories with node masses uniform 0.7 to 1.3 and the regime's true force law. Models assume unit masses",
+  "id": "MATCHED_BUDGET21_EVAL_DEFINITIONS_V1",
+  "init_noise_s": "Gaussian noise sigma s added to every coordinate of the step-0 state before rollout. Truth unchanged. s in 0.01 and 0.03",
+  "long_horizon_600": "40 chain trajectories of 601 steps, same dt, regime's true force law, nominal parameters",
+  "position_rmse": "per trajectory sqrt(mean over nodes of squared position error at step h). Set value = sqrt(mean over trajectories of that square). Non-finite is recorded as the cap 10.0",
+  "velocity_from_positions": "step-0 velocity replaced by the one-sided second-order finite difference (-3 q0 + 4 q1 - q2) / (2 dt) of the first three position frames, each carrying Gaussian noise sigma 0.003. Step-0 position is the noisy frame 0",
+  "written": "after all training finished and selection was frozen, before any test, OOD or stress data were read"
+}

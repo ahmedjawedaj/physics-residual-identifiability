@@ -1,0 +1,4440 @@
+{
+  "artifact_count": 628,
+  "artifacts": [
+    {
+      "bytes": 220809,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/ALL_RESULTS.json",
+      "role": "record",
+      "sha256": "4fd66faa6953fe26cb28257e2b7900de1b872e128f8715ccb5e8924f076f2b26"
+    },
+    {
+      "bytes": 3275,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/ANALYSIS.json",
+      "role": "record",
+      "sha256": "3bb6fac8713559bea0a045df63bd5feaba6607f1aabc080d4db7ef9005852737"
+    },
+    {
+      "bytes": 14741,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/DATA_AUDIT.json",
+      "role": "record",
+      "sha256": "a15ec520dd3ec6df75ff6c0466cd10120ffa4485a486ea83ae95b40c488aa734"
+    },
+    {
+      "bytes": 765,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/FROZEN_PROTOCOL.json",
+      "role": "record",
+      "sha256": "407bb99c9f86fb51d401f2d085f2278ea7a4d992f0a4de8d60697b8e4079907c"
+    },
+    {
+      "bytes": 22864,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/TRAINING_AUDIT.json",
+      "role": "record",
+      "sha256": "8d36ee07e84821f6ea568509aa76ae9311ddb4522954e5ea3385e5b36f5d6e1c"
+    },
+    {
+      "bytes": 1573,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1501/correct_form_seed11.json",
+      "role": "record",
+      "sha256": "141acb7734bd03d10236087b84dac839864bd76703b6ceb783a31c4632f83dab"
+    },
+    {
+      "bytes": 2709,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1501/correct_form_seed11.pt",
+      "role": "checkpoint",
+      "sha256": "e4b3d28920d023085c7fa8d2afa91705605e1df23e7d7cc66d230a67155574be"
+    },
+    {
+      "bytes": 1578,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1501/correct_form_seed23.json",
+      "role": "record",
+      "sha256": "30ce9de60d046b42529a3129b23645cfccfc50a0417260f623bc227e339709df"
+    },
+    {
+      "bytes": 2709,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1501/correct_form_seed23.pt",
+      "role": "checkpoint",
+      "sha256": "74ae92788b80858939d439a684577f7abb72cb84f031731b9b4fd9fa729bb4af"
+    },
+    {
+      "bytes": 1594,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1501/hybrid_orth_seed11.json",
+      "role": "record",
+      "sha256": "6e5975b4a63d9ad51f799e34c47e9f868d9f1bc8c7a9f5ff09d6fc937cfe50b5"
+    },
+    {
+      "bytes": 11095,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1501/hybrid_orth_seed11.pt",
+      "role": "checkpoint",
+      "sha256": "7cbd2c46e6098f5749d95620dd857d0318a23b7d6a82d543f2ee8ebcd69d581e"
+    },
+    {
+      "bytes": 1593,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1501/hybrid_orth_seed23.json",
+      "role": "record",
+      "sha256": "b8366eec8a0ca913693ad2f2124a59b083fca028e53256d672ead27b7b1c0c43"
+    },
+    {
+      "bytes": 11095,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1501/hybrid_orth_seed23.pt",
+      "role": "checkpoint",
+      "sha256": "28d76dca2ca87f00f5dc9962dd2c96ce505eed51a73beea02f6f4b0b6ac7de25"
+    },
+    {
+      "bytes": 1573,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1501/hybrid_seed11.json",
+      "role": "record",
+      "sha256": "c1cfb43b32dbd2996ac2628c09db72a667e400fb477150fc5b6bb86156f0f4d5"
+    },
+    {
+      "bytes": 6535,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1501/hybrid_seed11.pt",
+      "role": "checkpoint",
+      "sha256": "52ac8726d3b4bbe24dd573f3974892e0d7cf85529c3e330d3b6943bec365289b"
+    },
+    {
+      "bytes": 1566,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1501/hybrid_seed23.json",
+      "role": "record",
+      "sha256": "30e9c2cdcb493238c7a289df49a56d7705fe82a5b3be9e3b82d57f792e064415"
+    },
+    {
+      "bytes": 6535,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1501/hybrid_seed23.pt",
+      "role": "checkpoint",
+      "sha256": "f01f00e23f59f02af3da22073bc179f6e0b114ff6d2af2764490fb7c7eb13724"
+    },
+    {
+      "bytes": 1574,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1502/correct_form_seed11.json",
+      "role": "record",
+      "sha256": "95204a979a0d6f39675ac8f9ef6787007acff90289301312d359bdb86aaf3220"
+    },
+    {
+      "bytes": 2709,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1502/correct_form_seed11.pt",
+      "role": "checkpoint",
+      "sha256": "f56f8e72fed299092843f3835a6f04245d9637cf69c6a87fa2539bb18ab23d82"
+    },
+    {
+      "bytes": 1577,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1502/correct_form_seed23.json",
+      "role": "record",
+      "sha256": "d66b7bf1f5f6e53a8f2fdfa6fa95e042e1a654813b71ec3277fb278bf52fb92d"
+    },
+    {
+      "bytes": 2709,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1502/correct_form_seed23.pt",
+      "role": "checkpoint",
+      "sha256": "bcb5a723a54fa0dc983295d299a65e6dabab970eb31d7b07a61a771ce7bb95b2"
+    },
+    {
+      "bytes": 1594,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1502/hybrid_orth_seed11.json",
+      "role": "record",
+      "sha256": "7b1de2094532a3820428517c01330fc44d215664a00fb97e702b39fdee36f0e0"
+    },
+    {
+      "bytes": 11095,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1502/hybrid_orth_seed11.pt",
+      "role": "checkpoint",
+      "sha256": "e595d7dbcf38ed165cc4084e345220b3cbce48da62061bc2a232f3384206b682"
+    },
+    {
+      "bytes": 1593,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1502/hybrid_orth_seed23.json",
+      "role": "record",
+      "sha256": "511ba248c696da3969aff333fccb166f6693f1115a6a76da5f14478f3c774c88"
+    },
+    {
+      "bytes": 11095,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1502/hybrid_orth_seed23.pt",
+      "role": "checkpoint",
+      "sha256": "dd0dad58d25e8bf24408d62967ad7c7ce0f3398c6ec7397fbc5a98a867ab0b93"
+    },
+    {
+      "bytes": 1567,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1502/hybrid_seed11.json",
+      "role": "record",
+      "sha256": "4e3f2347901a0fc32a8c258c4393894f49f53a690d2b31a9586c47277ba6a1b9"
+    },
+    {
+      "bytes": 6535,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1502/hybrid_seed11.pt",
+      "role": "checkpoint",
+      "sha256": "45350900842953f9dbb3e1ead32183c8c2d4f3af45279ff3cca78d974f61aed3"
+    },
+    {
+      "bytes": 1568,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1502/hybrid_seed23.json",
+      "role": "record",
+      "sha256": "edbae6633f07f59574ab312b7dcbba97040086acf764793b0763b0f4f589dbb7"
+    },
+    {
+      "bytes": 6535,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1502/hybrid_seed23.pt",
+      "role": "checkpoint",
+      "sha256": "9feac1082d5f7043d733b12c22e145b7830df6e67f01d12e9cfb43ea2fe1d876"
+    },
+    {
+      "bytes": 1575,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1503/correct_form_seed11.json",
+      "role": "record",
+      "sha256": "7f7d856082744ba66be9ec7541248646e6f91f1d6219ea2c992e3f028d432ba7"
+    },
+    {
+      "bytes": 2709,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1503/correct_form_seed11.pt",
+      "role": "checkpoint",
+      "sha256": "f847795e79272fd748c741416e170efa263e021c54d1c42eb016be1d580e1168"
+    },
+    {
+      "bytes": 1574,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1503/correct_form_seed23.json",
+      "role": "record",
+      "sha256": "6bd2ac8555c00e1bb709145a47cde90276b93a96340d6ce101ad87ccc7a77999"
+    },
+    {
+      "bytes": 2709,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1503/correct_form_seed23.pt",
+      "role": "checkpoint",
+      "sha256": "574507493b5a702f1557fec648b3b7d2b0901db9818c766d36b530387e1f470b"
+    },
+    {
+      "bytes": 1593,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1503/hybrid_orth_seed11.json",
+      "role": "record",
+      "sha256": "46255b8f51286e958a7a936773821434e196055cb23d977e9a430291f227b05c"
+    },
+    {
+      "bytes": 11095,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1503/hybrid_orth_seed11.pt",
+      "role": "checkpoint",
+      "sha256": "8f8e3813f1a334e11d174687c0a2f2cb9d61d76317ac1b4bdc3576e0e8a3b8c6"
+    },
+    {
+      "bytes": 1595,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1503/hybrid_orth_seed23.json",
+      "role": "record",
+      "sha256": "f9ab93c62bed9edaa4155b767bca2fdb28e5b54c98c34235e5cf4e670bdbfea1"
+    },
+    {
+      "bytes": 11095,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1503/hybrid_orth_seed23.pt",
+      "role": "checkpoint",
+      "sha256": "2b5376bdd0b318b061aa6546797ff67c01b869a8a321f7be667a57024082b6a2"
+    },
+    {
+      "bytes": 1572,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1503/hybrid_seed11.json",
+      "role": "record",
+      "sha256": "7d285e9689e4a2c429fa832d6249bac4145de21bd25bd6d237d9b7c2d88f47a3"
+    },
+    {
+      "bytes": 6535,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1503/hybrid_seed11.pt",
+      "role": "checkpoint",
+      "sha256": "bd06afe2baea759757661e356cd0f2b0157cdabd906223ce7690a243613f0527"
+    },
+    {
+      "bytes": 1569,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1503/hybrid_seed23.json",
+      "role": "record",
+      "sha256": "4292941486b82983bc59873475e7f39d325539c029e16ebac8779c0a55ac53fb"
+    },
+    {
+      "bytes": 6535,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1503/hybrid_seed23.pt",
+      "role": "checkpoint",
+      "sha256": "e9cd4489886c874105f9924588565c1452d135f27afbdbf36caef8fec3b98349"
+    },
+    {
+      "bytes": 1573,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1504/correct_form_seed11.json",
+      "role": "record",
+      "sha256": "c2f8e9d6234084d34137a11516e6b3de921294cccd1a9ef82e8c078064553b68"
+    },
+    {
+      "bytes": 2709,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1504/correct_form_seed11.pt",
+      "role": "checkpoint",
+      "sha256": "5fab47772d46831a7d2874180fa87213ac5d4a8a5807eaa6505f1fb84ce68170"
+    },
+    {
+      "bytes": 1573,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1504/correct_form_seed23.json",
+      "role": "record",
+      "sha256": "3221f96887f04d6d01b31c7d39067066d769439d9841b215a33c33707e6f809d"
+    },
+    {
+      "bytes": 2709,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1504/correct_form_seed23.pt",
+      "role": "checkpoint",
+      "sha256": "5fbd05480af0dd746c29abec1adebc55b5ad3ab7fadaf581b7c586fe77ef4135"
+    },
+    {
+      "bytes": 1594,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1504/hybrid_orth_seed11.json",
+      "role": "record",
+      "sha256": "a48ce72f9bfb3d498ee5ae412326c500d5ce6d2158a2dc25892afecec2b2fde6"
+    },
+    {
+      "bytes": 11095,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1504/hybrid_orth_seed11.pt",
+      "role": "checkpoint",
+      "sha256": "3134d409efdc27d6f290fa96264102a6843b7561a8d06d87a407e2c9ea175e26"
+    },
+    {
+      "bytes": 1590,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1504/hybrid_orth_seed23.json",
+      "role": "record",
+      "sha256": "61327165db50ad575dc6a72785de3891fadbcdf5bf9e738153c65c9bae766eb6"
+    },
+    {
+      "bytes": 11095,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1504/hybrid_orth_seed23.pt",
+      "role": "checkpoint",
+      "sha256": "9e938cfc3c3d5315630aa62fac2533653c3d434d2a2fd2685c63296e3222570b"
+    },
+    {
+      "bytes": 1569,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1504/hybrid_seed11.json",
+      "role": "record",
+      "sha256": "3648603938f321f367e57ce92f0979cd16932e4aefe9fadda864cb1ac455a067"
+    },
+    {
+      "bytes": 6535,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1504/hybrid_seed11.pt",
+      "role": "checkpoint",
+      "sha256": "e66fca8ebdf0e94b15ee6388ca4ce240439d185630fca7a3723600de8259d0aa"
+    },
+    {
+      "bytes": 1570,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1504/hybrid_seed23.json",
+      "role": "record",
+      "sha256": "e704fdf82ce3042371edf7aa3b53f95ec981b4da7dd1ce58985bb2181cf81550"
+    },
+    {
+      "bytes": 6535,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1504/hybrid_seed23.pt",
+      "role": "checkpoint",
+      "sha256": "95ea84f49b852b1940ad0e815ed62ead0c3b2a425e899fae33551fdf8d722294"
+    },
+    {
+      "bytes": 1571,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1505/correct_form_seed11.json",
+      "role": "record",
+      "sha256": "f9430eb4511d5e85040b8acb16fe4ba7d10b1148fabb64db7201f83712494658"
+    },
+    {
+      "bytes": 2709,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1505/correct_form_seed11.pt",
+      "role": "checkpoint",
+      "sha256": "e6313105ad4905e406fd3f360f536f1e489e2f7a194e8de850217707f8a66627"
+    },
+    {
+      "bytes": 1573,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1505/correct_form_seed23.json",
+      "role": "record",
+      "sha256": "f8974b4380e2e337da002b4a4cbece04339a51b230f501202ba4c059eaee706b"
+    },
+    {
+      "bytes": 2709,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1505/correct_form_seed23.pt",
+      "role": "checkpoint",
+      "sha256": "05170f884d6e413c998a4c083d1df7b7eedaa9640e6b50e22bb435b810a0e894"
+    },
+    {
+      "bytes": 1594,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1505/hybrid_orth_seed11.json",
+      "role": "record",
+      "sha256": "246580aff8b9142c168323484e8876862dee82572e001b036e91885bab9dab07"
+    },
+    {
+      "bytes": 11095,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1505/hybrid_orth_seed11.pt",
+      "role": "checkpoint",
+      "sha256": "4a085cc7ec51b09efd1af5ebc8b3cbe65a2cf7f152cad82ed61a1a254740ccd4"
+    },
+    {
+      "bytes": 1594,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1505/hybrid_orth_seed23.json",
+      "role": "record",
+      "sha256": "0bdacc20159e9f634ed0cac662afcab55376e17b13494484ebb8f035b608cacb"
+    },
+    {
+      "bytes": 11095,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1505/hybrid_orth_seed23.pt",
+      "role": "checkpoint",
+      "sha256": "58b2f3f3e66c02ed7a3f17d6ee83ec0b91de29faab7cf7af355ca61c1c75d557"
+    },
+    {
+      "bytes": 1567,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1505/hybrid_seed11.json",
+      "role": "record",
+      "sha256": "4127673fd89031009a9bfd3e246329f107835fbc9cd56d00b840fddc4a561624"
+    },
+    {
+      "bytes": 6535,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1505/hybrid_seed11.pt",
+      "role": "checkpoint",
+      "sha256": "d7c49996b70b5e011f196f61c7c3885b7031a3f71af998215ca92df924b8bf56"
+    },
+    {
+      "bytes": 1562,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1505/hybrid_seed23.json",
+      "role": "record",
+      "sha256": "f79561bbd6afe6ef638b2be4c0f852853cbf651ebf7f715cdf850150a7d7b85a"
+    },
+    {
+      "bytes": 6535,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1505/hybrid_seed23.pt",
+      "role": "checkpoint",
+      "sha256": "68e600c0476bc282ac31b9a361deefcff5c9789a9a0e3f69f325f8e7cda09843"
+    },
+    {
+      "bytes": 1577,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1506/correct_form_seed11.json",
+      "role": "record",
+      "sha256": "bf6b543f33219443f77cb84432827c46e8174caf9402fce17213f42191e2d792"
+    },
+    {
+      "bytes": 2709,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1506/correct_form_seed11.pt",
+      "role": "checkpoint",
+      "sha256": "11591a258c55f2ae088fd60e9313fc03174185fdaec02297e5aff2b047735db6"
+    },
+    {
+      "bytes": 1574,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1506/correct_form_seed23.json",
+      "role": "record",
+      "sha256": "bb3c28bdc1c83cd35a44be4be535547a1bd38c3aea9f4c9714ebccd7ec0b20a3"
+    },
+    {
+      "bytes": 2709,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1506/correct_form_seed23.pt",
+      "role": "checkpoint",
+      "sha256": "d5770e9bb431baa97db155044f686878f942047bc64eda067ce995d4cb36bda4"
+    },
+    {
+      "bytes": 1594,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1506/hybrid_orth_seed11.json",
+      "role": "record",
+      "sha256": "129a01661a2ea5ed37ad2266755e755c342398717c39b0e411c3b1bc4d609ed8"
+    },
+    {
+      "bytes": 11095,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1506/hybrid_orth_seed11.pt",
+      "role": "checkpoint",
+      "sha256": "3fda341e75f5f63a3d256157492a397e6aadd15c8472e0b195588e0c4703df46"
+    },
+    {
+      "bytes": 1593,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1506/hybrid_orth_seed23.json",
+      "role": "record",
+      "sha256": "478517245011988be05f679a7012a2c2bf9de6f449fa030bf612197456c9022c"
+    },
+    {
+      "bytes": 11095,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1506/hybrid_orth_seed23.pt",
+      "role": "checkpoint",
+      "sha256": "c628dbbef3f145b0ab18c576038793fb6f6f6c1428667742747f540a3a2ee3a4"
+    },
+    {
+      "bytes": 1565,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1506/hybrid_seed11.json",
+      "role": "record",
+      "sha256": "8d211fe5f4f23d91a3bbe1793bc3106066a5efec78b09ceca2f428ad481b9144"
+    },
+    {
+      "bytes": 6535,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1506/hybrid_seed11.pt",
+      "role": "checkpoint",
+      "sha256": "87a2833904259079767c93d090f4c0ec652cb3bd97d47cc3db72a43c26827d82"
+    },
+    {
+      "bytes": 1571,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1506/hybrid_seed23.json",
+      "role": "record",
+      "sha256": "7092c00521f3d7e5f7e7b528bf9e726da2ab038049d6d4ddd0daffd11c763c8c"
+    },
+    {
+      "bytes": 6535,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1506/hybrid_seed23.pt",
+      "role": "checkpoint",
+      "sha256": "063080df84ecb470375e747822081a8ef6dfbb3eb04242c2ee1a0075f43bebe5"
+    },
+    {
+      "bytes": 1575,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1507/correct_form_seed11.json",
+      "role": "record",
+      "sha256": "c247147eeba0cd81771c80f4774e3bb761af79a7efb86b0fe7b1d148b0bf35af"
+    },
+    {
+      "bytes": 2709,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1507/correct_form_seed11.pt",
+      "role": "checkpoint",
+      "sha256": "b8f475147b0dc84f7feaaa292518ba646a90a9ddeaecb397081b530142dab932"
+    },
+    {
+      "bytes": 1580,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1507/correct_form_seed23.json",
+      "role": "record",
+      "sha256": "46850225307585489f7ab599905e333e1e368e9d27f97ea2ccb85f727cc09d61"
+    },
+    {
+      "bytes": 2709,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1507/correct_form_seed23.pt",
+      "role": "checkpoint",
+      "sha256": "67f30e84ce085acb70547989020fbd202164f047bf34c60823bf088b0496b91f"
+    },
+    {
+      "bytes": 1592,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1507/hybrid_orth_seed11.json",
+      "role": "record",
+      "sha256": "401e7300a8dd392a02da4c673bef31711a6ba739fe53b1e8b9372e5eef17459a"
+    },
+    {
+      "bytes": 11095,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1507/hybrid_orth_seed11.pt",
+      "role": "checkpoint",
+      "sha256": "1ada5e24f5f200c87b0c50a011c5f6ded2db50f919812132b542908ada9d8f17"
+    },
+    {
+      "bytes": 1593,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1507/hybrid_orth_seed23.json",
+      "role": "record",
+      "sha256": "f08905b425b2ff42e0122a7e5b39c4a18b7068321470b6005c6ddbf8e5870ddd"
+    },
+    {
+      "bytes": 11095,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1507/hybrid_orth_seed23.pt",
+      "role": "checkpoint",
+      "sha256": "8b1138df46b1cf1f4f5c7a8c11c5c2544df663062043a3d820ae33c73d4ead01"
+    },
+    {
+      "bytes": 1570,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1507/hybrid_seed11.json",
+      "role": "record",
+      "sha256": "10e3c763b84e224162e300bf7d95118ca68ad8d0ef42e0fcb1ee2f52d0384683"
+    },
+    {
+      "bytes": 6535,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1507/hybrid_seed11.pt",
+      "role": "checkpoint",
+      "sha256": "03b94956bddec993a8c9f4b1bdf16cf71f07aef7032dba58503a8efc83e34bbb"
+    },
+    {
+      "bytes": 1571,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1507/hybrid_seed23.json",
+      "role": "record",
+      "sha256": "b8717bb9d32feda4eccbf2362bdd22cb65eb520594436433d933ded388a2b404"
+    },
+    {
+      "bytes": 6535,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1507/hybrid_seed23.pt",
+      "role": "checkpoint",
+      "sha256": "ead3d0f2e5e21c4bdc3803f20f23b48a838a050296d290e4687d68c9e544ba39"
+    },
+    {
+      "bytes": 1574,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1508/correct_form_seed11.json",
+      "role": "record",
+      "sha256": "eda467fb1ee7a76c8bbd23659dd4a7152e9eaaeceef3a54e2acc1564e49cb189"
+    },
+    {
+      "bytes": 2709,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1508/correct_form_seed11.pt",
+      "role": "checkpoint",
+      "sha256": "c911866744aff5726bad6cc34ccee425f14ff9817a8a59fc933adf3a4a5dfa04"
+    },
+    {
+      "bytes": 1580,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1508/correct_form_seed23.json",
+      "role": "record",
+      "sha256": "cb614635b8917cff5929a143b66b1605ce158a9834a09b02a0c1283b54f26745"
+    },
+    {
+      "bytes": 2709,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1508/correct_form_seed23.pt",
+      "role": "checkpoint",
+      "sha256": "a376d2a54ec3d73b95ba6c2331b2be6647a6221fd00da8888a0f97550cbd79bc"
+    },
+    {
+      "bytes": 1592,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1508/hybrid_orth_seed11.json",
+      "role": "record",
+      "sha256": "860adc530897c1d6d2c9dcc4348c566afea4eaafce609fb9e9cb2c3fd7ea25a8"
+    },
+    {
+      "bytes": 11095,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1508/hybrid_orth_seed11.pt",
+      "role": "checkpoint",
+      "sha256": "981ff54941954a72bdb94dbf4f912d3e6e4a7c2119f92ff3dc7b2914ccc26e69"
+    },
+    {
+      "bytes": 1595,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1508/hybrid_orth_seed23.json",
+      "role": "record",
+      "sha256": "d2de16ef9dc5e90b65391bac1163ebdaf06a5aee520bd4deee10aa555debae2b"
+    },
+    {
+      "bytes": 11095,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1508/hybrid_orth_seed23.pt",
+      "role": "checkpoint",
+      "sha256": "fd18376f2cba81dba1b931fdef80efea570f36a4e06bd2b653c639f5db19b4ec"
+    },
+    {
+      "bytes": 1569,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1508/hybrid_seed11.json",
+      "role": "record",
+      "sha256": "99391f08af933de6e90244ee3f34f11005ad69f9f2469eb128a2b8e689a9027d"
+    },
+    {
+      "bytes": 6535,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1508/hybrid_seed11.pt",
+      "role": "checkpoint",
+      "sha256": "55d80e6766cb3d7ce0f29bad83355e0c70ed9e5f60e3342546b4b90461e98e7a"
+    },
+    {
+      "bytes": 1573,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1508/hybrid_seed23.json",
+      "role": "record",
+      "sha256": "c89db2356a3ab03e399aaec0d82da5f24a4d3984c393b23c845483918c577a77"
+    },
+    {
+      "bytes": 6535,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1508/hybrid_seed23.pt",
+      "role": "checkpoint",
+      "sha256": "59e7124ecb4b448ac6b9a64d2eefe40a1310ab89acd388098ab2fb642539a603"
+    },
+    {
+      "bytes": 1578,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1509/correct_form_seed11.json",
+      "role": "record",
+      "sha256": "2cc97c2c170a4251405585bb793e5c441ccefab9a626687a20fa0a7831b2d0b4"
+    },
+    {
+      "bytes": 2709,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1509/correct_form_seed11.pt",
+      "role": "checkpoint",
+      "sha256": "16247a794e719dce6bcaa6e84307b0e5810467fef7aadc2a3c255f8f1fca0320"
+    },
+    {
+      "bytes": 1575,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1509/correct_form_seed23.json",
+      "role": "record",
+      "sha256": "12a87457e4e7cf7567f6da1c17ec40a3674dafc2b262d12330c2defaa9daccad"
+    },
+    {
+      "bytes": 2709,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1509/correct_form_seed23.pt",
+      "role": "checkpoint",
+      "sha256": "7b3953b22e02c79003ee8e615f3bd6bcd1cd6a7cf25b0184772223977088e90f"
+    },
+    {
+      "bytes": 1596,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1509/hybrid_orth_seed11.json",
+      "role": "record",
+      "sha256": "145d147bf2daf353d40f59f14d39d76cda5ca3d46fe111c33a41d518114d212d"
+    },
+    {
+      "bytes": 11095,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1509/hybrid_orth_seed11.pt",
+      "role": "checkpoint",
+      "sha256": "cff921c1d8290b4ab90bdf359fd89861c164e1b3336ac8b9222242758c93e094"
+    },
+    {
+      "bytes": 1599,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1509/hybrid_orth_seed23.json",
+      "role": "record",
+      "sha256": "cde805066ad4cfa0491172094cb948cbef90bc5eda36300a28918214619ec1eb"
+    },
+    {
+      "bytes": 11095,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1509/hybrid_orth_seed23.pt",
+      "role": "checkpoint",
+      "sha256": "c0655b41011b980089e46bca274fb890706ce30f778912785d97f1cd096bb8e1"
+    },
+    {
+      "bytes": 1572,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1509/hybrid_seed11.json",
+      "role": "record",
+      "sha256": "d8f70078419d5a0ee614687095bfbcd92bbf1cb0bd1cb9efd9d0589d5e828363"
+    },
+    {
+      "bytes": 6535,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1509/hybrid_seed11.pt",
+      "role": "checkpoint",
+      "sha256": "0699e6e345ba46954e02783e4be1356e49cbd92ef984ed2453d9955e141481ab"
+    },
+    {
+      "bytes": 1566,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1509/hybrid_seed23.json",
+      "role": "record",
+      "sha256": "675d45616c7a94059e2d226aa131783eeb282f13d84659a602ae676434fb83b1"
+    },
+    {
+      "bytes": 6535,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1509/hybrid_seed23.pt",
+      "role": "checkpoint",
+      "sha256": "f183b1cc0f369948cf5885bc6a19b85c3ffcb4ed00d73b127384a915472b5d6e"
+    },
+    {
+      "bytes": 1577,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1510/correct_form_seed11.json",
+      "role": "record",
+      "sha256": "0f7704eaa4ccb24559901cb27379aa3438743d244022359cd35ca372d9800cec"
+    },
+    {
+      "bytes": 2709,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1510/correct_form_seed11.pt",
+      "role": "checkpoint",
+      "sha256": "0468c1f000e73a11da58df9dcce046267b05c2e6ea777fe8a872e07e3ebc3869"
+    },
+    {
+      "bytes": 1575,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1510/correct_form_seed23.json",
+      "role": "record",
+      "sha256": "49a8fd25da46fbb3398deb898112ee00d43c4b19cae4a620a3e159e8c656753f"
+    },
+    {
+      "bytes": 2709,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1510/correct_form_seed23.pt",
+      "role": "checkpoint",
+      "sha256": "3f8742328de281f848ecaadc956ab1af8c1af6b38db6cc137345f53c3e2b2b0c"
+    },
+    {
+      "bytes": 1587,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1510/hybrid_orth_seed11.json",
+      "role": "record",
+      "sha256": "fac34966a0536e12ac6900ebbbf6f6f1721605a1cce4f24547aa13cff02a9b3a"
+    },
+    {
+      "bytes": 11095,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1510/hybrid_orth_seed11.pt",
+      "role": "checkpoint",
+      "sha256": "1f8dcda9e821b2823ac1b98d25d2027041d52e9855b55457594164b659d754fe"
+    },
+    {
+      "bytes": 1590,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1510/hybrid_orth_seed23.json",
+      "role": "record",
+      "sha256": "7ddf610ca9d5460d1cdff0f7c666001034f7b9466a826327636e1e4dcf34b2de"
+    },
+    {
+      "bytes": 11095,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1510/hybrid_orth_seed23.pt",
+      "role": "checkpoint",
+      "sha256": "0d47a555f7d7bc51dc9a70b569b0d29c8cb144b32ebbc797262a1042ac907b68"
+    },
+    {
+      "bytes": 1567,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1510/hybrid_seed11.json",
+      "role": "record",
+      "sha256": "6db47b2e7b782746f85f4c0de7a021a5c8a5b360ca82424830a547066aa36517"
+    },
+    {
+      "bytes": 6535,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1510/hybrid_seed11.pt",
+      "role": "checkpoint",
+      "sha256": "442e6361df9b170d77d0352ddd4e3359c5aab35758a4c8fa08ef09fb1ce18cf8"
+    },
+    {
+      "bytes": 1573,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1510/hybrid_seed23.json",
+      "role": "record",
+      "sha256": "b529e52c183ecf67027b5ad281db4b84a5aeb60a39f75681aaa44d377a7460b4"
+    },
+    {
+      "bytes": 6535,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/checkpoints/1510/hybrid_seed23.pt",
+      "role": "checkpoint",
+      "sha256": "08e81630ec5f8296bec336c87daed61bd804b788ce8c96178c7c94d0fa7f8013"
+    },
+    {
+      "bytes": 894,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1501/manifest.json",
+      "role": "record",
+      "sha256": "1b6d55d9cc60da70b4ccc2db8ddf8c0d17e0ff7f08881a764884e7d49da7e908"
+    },
+    {
+      "bytes": 44747,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1501/ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "b5fa9b82929fa0dddc40834c8d2bb3f2ac79e6c1a7d4c861ef392011612ff87f"
+    },
+    {
+      "bytes": 44807,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1501/ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "dcc0eb3806489f5291d18e9e13b66e86177b167776983eb6f60b2c4bb79354b8"
+    },
+    {
+      "bytes": 44986,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1501/test.npz",
+      "role": "dataset",
+      "sha256": "b1305dc2c265575a1a4ee97afbe60b38b9a17d1aac92147a40c3502b7c93dc80"
+    },
+    {
+      "bytes": 124702,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1501/train.npz",
+      "role": "dataset",
+      "sha256": "9ce953ca8bb2016f2052ec88474ba64ac5f70ddc7cdf0365288db03125c9f4e3"
+    },
+    {
+      "bytes": 33955,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1501/val.npz",
+      "role": "dataset",
+      "sha256": "cc45f351eabf9017266d1dbc1460059bd12c404dbf2d2f4d345c8f68ce3cccf7"
+    },
+    {
+      "bytes": 894,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1502/manifest.json",
+      "role": "record",
+      "sha256": "422b24602b3b07bd1435238da62f005629fbefddfdcfe8245fdb5522dd38343e"
+    },
+    {
+      "bytes": 44781,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1502/ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "69ef3d4f300524f0962413d966843e056a00254781b5f4ee70cb20ec8456a185"
+    },
+    {
+      "bytes": 44659,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1502/ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "01fb392060c73683c5b1c4f24655d53e0a6c4fea488183d3f7fd155389ed7d7d"
+    },
+    {
+      "bytes": 44888,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1502/test.npz",
+      "role": "dataset",
+      "sha256": "854bff168e57c5899a3db4853403abb6deeaed286f9dde976b4a3995351bd554"
+    },
+    {
+      "bytes": 124790,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1502/train.npz",
+      "role": "dataset",
+      "sha256": "8b9be706a30969fbea4da6415c7280a37edae67a2363e39cae161d0f775b4a1b"
+    },
+    {
+      "bytes": 33930,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1502/val.npz",
+      "role": "dataset",
+      "sha256": "aa024eaa192cc11f6fec99ce78fe987feb5465c98e21e366ef3d60875eaa3644"
+    },
+    {
+      "bytes": 894,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1503/manifest.json",
+      "role": "record",
+      "sha256": "e243d1dff08784d827ff1bbcfc9c91829fa7eb8cc00731e412e3235bde454ce9"
+    },
+    {
+      "bytes": 44748,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1503/ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "b6c5e05cfceb7accb475dbd2956a3ba150f4fc70a920c0e5db35e00548d27a7c"
+    },
+    {
+      "bytes": 44682,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1503/ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "77b9fd4cc168ee84f86fbc5997813418571d6fead0ccc9661524a83a2a14e27e"
+    },
+    {
+      "bytes": 44881,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1503/test.npz",
+      "role": "dataset",
+      "sha256": "bbd2996f5e915298ddae42e59bf2f8c1bd8ae177b7c01cbac9de05f7951924ae"
+    },
+    {
+      "bytes": 124665,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1503/train.npz",
+      "role": "dataset",
+      "sha256": "34fac32bb2e0498340d31436bb09e5a8337097df8553c3f07f93d42471736f9f"
+    },
+    {
+      "bytes": 33972,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1503/val.npz",
+      "role": "dataset",
+      "sha256": "55c5e11ed6c9319f1e69200db0f6ce34af9f498c4bd08158adab57828dfc03fe"
+    },
+    {
+      "bytes": 894,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1504/manifest.json",
+      "role": "record",
+      "sha256": "032337b8d5a008f31a4aca6865074e36790cbda1fdf876474aaae420206b40d0"
+    },
+    {
+      "bytes": 44744,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1504/ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "1fb13e9f01af442a4a1e965f7e186817cf8d8df82a93b9bf84e4ce3507d9c551"
+    },
+    {
+      "bytes": 44813,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1504/ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "dca38a01c1b1ca8cecbd14f02a94467beab8846577f3a4590c4b9638b036378e"
+    },
+    {
+      "bytes": 44976,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1504/test.npz",
+      "role": "dataset",
+      "sha256": "ca69f44053587cc84df217f8651effa45dfee4a28b822f06dc81e7a6a96e71af"
+    },
+    {
+      "bytes": 124704,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1504/train.npz",
+      "role": "dataset",
+      "sha256": "a03ce3d91e49e7866404c4a366ef515a2b4bac3f5d6159494b8c1fde403dd533"
+    },
+    {
+      "bytes": 34009,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1504/val.npz",
+      "role": "dataset",
+      "sha256": "e282c0a7bcc421c6c55725821f322444501cc9596b02fd9bfc7585ad06df50d4"
+    },
+    {
+      "bytes": 894,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1505/manifest.json",
+      "role": "record",
+      "sha256": "38116e78a7261234aa1948cd054d1b45655194d3b9323eaa532efeca7c0bb6de"
+    },
+    {
+      "bytes": 44718,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1505/ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "4cc9c66460e256e686c6bcb421197ebeff06a1dc6cf9d70acba352ae9f59ef03"
+    },
+    {
+      "bytes": 44712,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1505/ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "3b7c110356528b40fd99afff5577eccaf89d0bb2c01038ad1f985b185a975171"
+    },
+    {
+      "bytes": 44895,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1505/test.npz",
+      "role": "dataset",
+      "sha256": "c4a7ef4d9a7c4c9d4c57381c149931be7cccd08f741acd6d51ff045a077105c9"
+    },
+    {
+      "bytes": 124696,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1505/train.npz",
+      "role": "dataset",
+      "sha256": "564e37a01103302045ae6402e1a98d110f5adb587eb8abe2051e24d5b8e9277c"
+    },
+    {
+      "bytes": 33993,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1505/val.npz",
+      "role": "dataset",
+      "sha256": "3e8da8e1ead78531f8ae134da9d3a503e519f49af8c1112fe3625b76ea2336e1"
+    },
+    {
+      "bytes": 894,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1506/manifest.json",
+      "role": "record",
+      "sha256": "9c3e2955a8c060e5d0ce017a1e555d705a9dda3a3dc440445030140b2a1c844a"
+    },
+    {
+      "bytes": 44849,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1506/ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "aa45202b1ffcb0235183c5b15f0ac1caf650c1bce9c3730f8c6f0ee4490782a1"
+    },
+    {
+      "bytes": 44836,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1506/ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "6faac564ee11dba3bdb86f30878e8bf3f37acb55d8211760811ddc9253d77626"
+    },
+    {
+      "bytes": 44920,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1506/test.npz",
+      "role": "dataset",
+      "sha256": "69686181494f672485c999d6a96367319eda80951df4d5a0856c2f8d21c18e1f"
+    },
+    {
+      "bytes": 124633,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1506/train.npz",
+      "role": "dataset",
+      "sha256": "e3b0f52f7413f9af52e45bf0f2798070be4ce238a2c22d2291e58b051f028da8"
+    },
+    {
+      "bytes": 33917,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1506/val.npz",
+      "role": "dataset",
+      "sha256": "beeb8636c5fda4d2662e831e222f78b6a4e5699f2f395cb273668229c4c5329b"
+    },
+    {
+      "bytes": 894,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1507/manifest.json",
+      "role": "record",
+      "sha256": "281d01179afedad23277e3721b7dad006d6dddc01ed0cc201c6e96a74890a93e"
+    },
+    {
+      "bytes": 44696,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1507/ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "b7597b397c8f6f76445e6a8aff74286861e88a8dff8c8dd6b3f7b2d7bd8596ff"
+    },
+    {
+      "bytes": 44700,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1507/ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "5a9a9b670269e09de8fee983675930641159fbd804145aab820b012b17814e18"
+    },
+    {
+      "bytes": 45036,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1507/test.npz",
+      "role": "dataset",
+      "sha256": "0aafa91411132fa6ce2c1bf429e7ca805b4345b4bc2c65544a393d2dcce5d446"
+    },
+    {
+      "bytes": 124736,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1507/train.npz",
+      "role": "dataset",
+      "sha256": "9a4f91baa4370c615f30847ca23d8d6bf8dea2763f0a13bc31861760c2d7196a"
+    },
+    {
+      "bytes": 33941,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1507/val.npz",
+      "role": "dataset",
+      "sha256": "b4252b7b10e045bac46b1fa4ca513a1f039b2a52159dae76b99308f93ed37777"
+    },
+    {
+      "bytes": 894,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1508/manifest.json",
+      "role": "record",
+      "sha256": "6ba013cfc5016c8a9682d4e38efb9dfe350f79264c7ea144fc56f3681c4de4bc"
+    },
+    {
+      "bytes": 44784,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1508/ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "56412413ca82ede26b7fb4911dc5df69c0a40533d436004344437d1d3402c085"
+    },
+    {
+      "bytes": 44838,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1508/ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "436552911c5f0702fccf281bd78d0621ce9655a1dbd8eb22402c0e4419ed453e"
+    },
+    {
+      "bytes": 44880,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1508/test.npz",
+      "role": "dataset",
+      "sha256": "6c565b811eb7f21cd7657c0071718024333b23a960b9b0c1c520613d64425e6a"
+    },
+    {
+      "bytes": 124746,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1508/train.npz",
+      "role": "dataset",
+      "sha256": "6c94f04db49fd64273a5713aa4266988ce7507de8b25d9296aa67d3b0a9008df"
+    },
+    {
+      "bytes": 33983,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1508/val.npz",
+      "role": "dataset",
+      "sha256": "d35638039345cfd318cd2cc9b5d621fb0b0a32965aebbe65adfef893fb64b977"
+    },
+    {
+      "bytes": 894,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1509/manifest.json",
+      "role": "record",
+      "sha256": "0682c34472ce05da5b549be14642d37c65a3b37709f236c7394b386c00f1d01a"
+    },
+    {
+      "bytes": 44647,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1509/ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "13f255f9133439f80003ed3004fc5d9aae268dfb3c523b81f1c76b64ab7861ba"
+    },
+    {
+      "bytes": 44753,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1509/ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "e5b41a0d6cb0ff51b396b11ad575b49ff0d930d50359112b8bede985f3eef8f5"
+    },
+    {
+      "bytes": 44867,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1509/test.npz",
+      "role": "dataset",
+      "sha256": "f63b883a36819fda20d44737c4a85fc70e960beb1636fc1a241d69087bf49f05"
+    },
+    {
+      "bytes": 124668,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1509/train.npz",
+      "role": "dataset",
+      "sha256": "8f72d6401e7f65308ae7a90f9732c78d92982dba04cb6e3cfcdd66d413b7bfbb"
+    },
+    {
+      "bytes": 33969,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1509/val.npz",
+      "role": "dataset",
+      "sha256": "2e901b3dda4a15b854ac27889dcbc75255a192b01ec12942c257921e0461eefc"
+    },
+    {
+      "bytes": 894,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1510/manifest.json",
+      "role": "record",
+      "sha256": "620fc25237572c78a67040331e8c6dfd359b7ccdc70c24f1de0b1fdb5e7d5b37"
+    },
+    {
+      "bytes": 44872,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1510/ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "ffc54a100e637b433e80e3f96ccc0d10de1b788fa15e35b9b4cfb4cc1f0b4b48"
+    },
+    {
+      "bytes": 44786,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1510/ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "73ac0819c697ab97570a1b1d155a409a7b31e9c198af03980b5a3d0e7db1e664"
+    },
+    {
+      "bytes": 45035,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1510/test.npz",
+      "role": "dataset",
+      "sha256": "1bace6da60032d635796b150d2e5892dda0657d472a5a84b1cf9cf1e74f6cb45"
+    },
+    {
+      "bytes": 124595,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1510/train.npz",
+      "role": "dataset",
+      "sha256": "7b70272a0e87d1ddf0138cd2c5c5284b8e5a93d081c89baf2e1bcac346bd9910"
+    },
+    {
+      "bytes": 34033,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/datasets/1510/val.npz",
+      "role": "dataset",
+      "sha256": "1bdb1ca83efd3d4e0df1ca474aef6a6894eeffe7bad5465be89bfc5919efbcd6"
+    },
+    {
+      "bytes": 3700,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/evaluations/1501/11/metrics_seed11.json",
+      "role": "record",
+      "sha256": "2d047c113bae05290aad0c50feb23de92e3f1df9908277d1eec9a648a1061c34"
+    },
+    {
+      "bytes": 3693,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/evaluations/1501/23/metrics_seed23.json",
+      "role": "record",
+      "sha256": "335c4e56cb091dddbc7a7a912a887e916f3d455af0a73782764ab56c323f57e1"
+    },
+    {
+      "bytes": 3695,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/evaluations/1502/11/metrics_seed11.json",
+      "role": "record",
+      "sha256": "135ce8e537c6d28d85ac01a4fa3f3380409255fe234d375d3a244fd44f956dd6"
+    },
+    {
+      "bytes": 3685,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/evaluations/1502/23/metrics_seed23.json",
+      "role": "record",
+      "sha256": "ad00fcc757e7f7b6db9d78a5d387ef19596d29fede0228c819557d88ccfcfb70"
+    },
+    {
+      "bytes": 3674,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/evaluations/1503/11/metrics_seed11.json",
+      "role": "record",
+      "sha256": "f6e374dc9c5aafb688c282684fdce6adc21347fef7636b27acbb79f4537cda08"
+    },
+    {
+      "bytes": 3701,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/evaluations/1503/23/metrics_seed23.json",
+      "role": "record",
+      "sha256": "f6788d0b562fe1bc9aad2c06494f365d607417fea55fc97e24495166ce3afb0f"
+    },
+    {
+      "bytes": 3687,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/evaluations/1504/11/metrics_seed11.json",
+      "role": "record",
+      "sha256": "a9fdba56a453dfdadfc22f17e4941d101fcb272cb74996b8f8a99017f62a7232"
+    },
+    {
+      "bytes": 3697,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/evaluations/1504/23/metrics_seed23.json",
+      "role": "record",
+      "sha256": "3230f98098d2dd4d88698f8fe2163b1815838cea82bc8b70f5df2f10ef33dce7"
+    },
+    {
+      "bytes": 3681,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/evaluations/1505/11/metrics_seed11.json",
+      "role": "record",
+      "sha256": "8d5c3d1f63475e585558cf46360188bae8f3ef96b0c0ae2128fac12b6d8756f3"
+    },
+    {
+      "bytes": 3697,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/evaluations/1505/23/metrics_seed23.json",
+      "role": "record",
+      "sha256": "36f51dcee1ff974480c309fc44c085aefa3cae407db30289310dddf83420ba9a"
+    },
+    {
+      "bytes": 3690,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/evaluations/1506/11/metrics_seed11.json",
+      "role": "record",
+      "sha256": "9c2f431c54976d3d67f27407977d1d455dbb1ca68a68f0a3a4503852aba30ba6"
+    },
+    {
+      "bytes": 3684,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/evaluations/1506/23/metrics_seed23.json",
+      "role": "record",
+      "sha256": "57521b1a6ff1bb184f188a9f2ccedd854b100301a658d08f79ebf47ed4064dda"
+    },
+    {
+      "bytes": 3681,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/evaluations/1507/11/metrics_seed11.json",
+      "role": "record",
+      "sha256": "6464fc1e0845b9fbbcf867b0847501b758f0940cc5808d8b7fc3e3dcabc37fb7"
+    },
+    {
+      "bytes": 3700,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/evaluations/1507/23/metrics_seed23.json",
+      "role": "record",
+      "sha256": "cae8fe160f9dbadd649539aa921bd79971ca6dd43061ba37201654aa2ecdb2ec"
+    },
+    {
+      "bytes": 3694,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/evaluations/1508/11/metrics_seed11.json",
+      "role": "record",
+      "sha256": "1a4cc41e99a64d7ec0c13b6963deabe103cd4a762666e31ecaa8a1d0a8f4413a"
+    },
+    {
+      "bytes": 3690,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/evaluations/1508/23/metrics_seed23.json",
+      "role": "record",
+      "sha256": "4da328d3023453aa86876e6a1ef6e09ce6c7c487470d39e2f8af3a78e0e45f71"
+    },
+    {
+      "bytes": 3694,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/evaluations/1509/11/metrics_seed11.json",
+      "role": "record",
+      "sha256": "936f11862188349703b0dde0ce8d402e89151794c0d382120903647d24daa4d5"
+    },
+    {
+      "bytes": 3688,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/evaluations/1509/23/metrics_seed23.json",
+      "role": "record",
+      "sha256": "91f0e32d93c03284a99d541474c4ac169364812c6a4261fa25b47b0c85babe94"
+    },
+    {
+      "bytes": 3692,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/evaluations/1510/11/metrics_seed11.json",
+      "role": "record",
+      "sha256": "feb5d4bd88d297412695ba50821108043dd574ae9aa3fe6af19360004372d7df"
+    },
+    {
+      "bytes": 3684,
+      "experiment": "duffing14",
+      "path": "external_bench/thesis_duffing_replication14/evaluations/1510/23/metrics_seed23.json",
+      "role": "record",
+      "sha256": "f0f1ec01cf289572c8c50c0a11b3a27c7d72cb8ffaeafe05338d4c3d76cdc7d2"
+    },
+    {
+      "bytes": 3232,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/ANALYSIS.json",
+      "role": "record",
+      "sha256": "a5f9a4c9ec91820f7a06856e69d3b6918edc31826d6c6a7d6fbaab34ddb242c0"
+    },
+    {
+      "bytes": 906,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/FROZEN_PROTOCOL.json",
+      "role": "record",
+      "sha256": "761a0e5dc4dff1f4d2047dc7c694825654228d5d2975af99709d1cab15e8b8c5"
+    },
+    {
+      "bytes": 15234,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281200/ALL_RESULTS.json",
+      "role": "record",
+      "sha256": "5dec657e1a272654b05223c46058d7acf0cba41b0743e30ed180ac5e6082df91"
+    },
+    {
+      "bytes": 1588,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281200/DATA_AUDIT.json",
+      "role": "record",
+      "sha256": "574e5fa37159adf7276da870cf0b0f3a20cd960ef37fbdbd2c05f6dd73d74eb6"
+    },
+    {
+      "bytes": 344,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281200/FROZEN_PROTOCOL.json",
+      "role": "record",
+      "sha256": "07eba813416317e6624a1560a77f132ec88290048857764fe90d68d7f7a83e97"
+    },
+    {
+      "bytes": 1119,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281200/TRAINING_AUDIT.json",
+      "role": "record",
+      "sha256": "407f2b48d1d14cd9cdcedd642be7e7027daf38e33e53f8a64bd2b15ebcd36daf"
+    },
+    {
+      "bytes": 144596,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281200/data/R2_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "d41e4ad34330920c795e88dd12f50c939010e1a603c8a83945c1d715f0b6875c"
+    },
+    {
+      "bytes": 191778,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281200/data/R2_ood_size.npz",
+      "role": "dataset",
+      "sha256": "7cbbb8d7a1c4dca2b59eb720ff1ed6d8d3746a141eb61736eac2abb7a65c451d"
+    },
+    {
+      "bytes": 192125,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281200/data/R2_ood_topology.npz",
+      "role": "dataset",
+      "sha256": "5219ce56f08e62f234db34281663ff849360a23be8c3222cc4948a7601e202ba"
+    },
+    {
+      "bytes": 144177,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281200/data/R2_test.npz",
+      "role": "dataset",
+      "sha256": "cbf7efb1028a9ca83b9e7a36e12e81558b85e86382deebb484cb4bc173a1d009"
+    },
+    {
+      "bytes": 431249,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281200/data/R2_train.npz",
+      "role": "dataset",
+      "sha256": "15ae3b33ee8788c2d1e3a16310278cf53fde8493f95b2cb7ba65392ff63b2aef"
+    },
+    {
+      "bytes": 144250,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281200/data/R2_val.npz",
+      "role": "dataset",
+      "sha256": "cef09e6730ac8c1837c984741abb45e420e2cd11d95c40ca7e703c109f8c08e8"
+    },
+    {
+      "bytes": 1124,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281200/data/manifest.json",
+      "role": "record",
+      "sha256": "a82ae5ec8b84ff4247e4b74d97c152d2cf26ed6731c04b377404c369091dc84e"
+    },
+    {
+      "bytes": 17242,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281200/oracle/coefficients.json",
+      "role": "record",
+      "sha256": "413ef62266ee93e3f0f27c8df8941ae8575c46852124bf6e8df57d24433c5ee7"
+    },
+    {
+      "bytes": 1627,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281200/results/R2/M0/seed_11/model.pt",
+      "role": "checkpoint",
+      "sha256": "80dc7f295e0e50d8a1a1e5c5310117e0ae55101800a7494cd1778bccc2e7cc82"
+    },
+    {
+      "bytes": 1541,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281200/results/R2/M0/seed_11/train_summary.json",
+      "role": "record",
+      "sha256": "d174b90af0ee229f4172498f83c6f335968f8a50eec080a6d4e8ccb3981b7d1b"
+    },
+    {
+      "bytes": 1627,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281200/results/R2/M0/seed_23/model.pt",
+      "role": "checkpoint",
+      "sha256": "45efbb39987e923c767a587f9b65440b79036aa0a5cf50326eb579c74b60e67d"
+    },
+    {
+      "bytes": 1535,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281200/results/R2/M0/seed_23/train_summary.json",
+      "role": "record",
+      "sha256": "9e8c86494a00e2688921352e70e1d1d3445680cfd997867a5a810b927586dd66"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281200/results/R2/M2/seed_11/model.pt",
+      "role": "checkpoint",
+      "sha256": "2f6782a9f2f54a6b1095b3e526118103c5c9bc6f5cc962e71cbec6686022b079"
+    },
+    {
+      "bytes": 1542,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281200/results/R2/M2/seed_11/train_summary.json",
+      "role": "record",
+      "sha256": "ddeda6e1529a9e4379bb973bcea171c1eebf3bd641e25add10bc1c2b2cdf7b3a"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281200/results/R2/M2/seed_23/model.pt",
+      "role": "checkpoint",
+      "sha256": "7fc117dea79506374a61bac36e6a585787e7d0a37081fda8674c4aadc4cc0bad"
+    },
+    {
+      "bytes": 1537,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281200/results/R2/M2/seed_23/train_summary.json",
+      "role": "record",
+      "sha256": "6b640f7c2cd6b55e738ff22c4546262c7ee920b0898878745143e739b5f49e1b"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281200/results/R2/M4/seed_11/model.pt",
+      "role": "checkpoint",
+      "sha256": "7cfc9ffb9aad6c1ececad22a341ab0b47b9b5df566fe7ff3b16eb7a9906479db"
+    },
+    {
+      "bytes": 1674,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281200/results/R2/M4/seed_11/train_summary.json",
+      "role": "record",
+      "sha256": "9c11d56c228c73cf5901f09f73f1df78f9f067f35c5036424bcabee38daac33c"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281200/results/R2/M4/seed_23/model.pt",
+      "role": "checkpoint",
+      "sha256": "49d2c0c6833681bf3cbf1d75a37c57aed8e2a5e387d30651df12e49a87bce0f2"
+    },
+    {
+      "bytes": 1666,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281200/results/R2/M4/seed_23/train_summary.json",
+      "role": "record",
+      "sha256": "fe30665be1c27f537e0483002a0b1542ac7bea7500944b0119a74f84c0356b40"
+    },
+    {
+      "bytes": 15178,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281201/ALL_RESULTS.json",
+      "role": "record",
+      "sha256": "223df79ceeee22803167090ac1a4415a6203f8714eb19deb905410d1da445123"
+    },
+    {
+      "bytes": 1587,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281201/DATA_AUDIT.json",
+      "role": "record",
+      "sha256": "6f262455ee42abfcacaf4580da2828cf059899763ebe07d3da3a8b1d47e3ecf6"
+    },
+    {
+      "bytes": 344,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281201/FROZEN_PROTOCOL.json",
+      "role": "record",
+      "sha256": "d7739a7fa06cc7a5f7ba0dea086eb9dec2c96d6225838e159bb109d7af5a54e7"
+    },
+    {
+      "bytes": 1121,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281201/TRAINING_AUDIT.json",
+      "role": "record",
+      "sha256": "c123f695ec6da69e464e564c80b6b0601059f158ab11f785b8bf32874fd93025"
+    },
+    {
+      "bytes": 144610,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281201/data/R2_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "e1bba5d208ba4cd5e8590563cfb7484f14f5820afb5a9cdae173b3e43dd75c71"
+    },
+    {
+      "bytes": 191838,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281201/data/R2_ood_size.npz",
+      "role": "dataset",
+      "sha256": "8b355523a1a6ea0c0153b33519432496b6939cc9b9a52bd6461c5e17fd442fcb"
+    },
+    {
+      "bytes": 192202,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281201/data/R2_ood_topology.npz",
+      "role": "dataset",
+      "sha256": "3ae26a179cb1ef50a4d24a0fe0de0006dc309f25cff421c2b3e3a2f486d17dff"
+    },
+    {
+      "bytes": 144199,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281201/data/R2_test.npz",
+      "role": "dataset",
+      "sha256": "822f9fe87db209f160a48b579e96491a79a1bb4918f67d415924a555bea10938"
+    },
+    {
+      "bytes": 431170,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281201/data/R2_train.npz",
+      "role": "dataset",
+      "sha256": "7007398be37e31f596a58fa31b48d693264fca8e2ec50b76644f40b42cadfdf3"
+    },
+    {
+      "bytes": 144243,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281201/data/R2_val.npz",
+      "role": "dataset",
+      "sha256": "edaaa0e1b2ea732e9658c15b6e1327f77b0acff7b3cb40111e3440f585d1eb18"
+    },
+    {
+      "bytes": 1124,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281201/data/manifest.json",
+      "role": "record",
+      "sha256": "fb0a38471cd6eaaf6eaeedc180a97a510df65e0381a3f86a52b174ff74f75354"
+    },
+    {
+      "bytes": 17242,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281201/oracle/coefficients.json",
+      "role": "record",
+      "sha256": "b7b23bb73f9583a7b1ff272d86c9e8e0d8627f34dae3891824f87d3f56d0745a"
+    },
+    {
+      "bytes": 1627,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281201/results/R2/M0/seed_11/model.pt",
+      "role": "checkpoint",
+      "sha256": "e28839f0f68f757219b89badb684ddaeee29dec17f98dd55a26eacc12c998a85"
+    },
+    {
+      "bytes": 1540,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281201/results/R2/M0/seed_11/train_summary.json",
+      "role": "record",
+      "sha256": "ee12b8b5f91e08bc10fbad800b637ddda55aec0d5761de0b5f695236a34e37f2"
+    },
+    {
+      "bytes": 1627,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281201/results/R2/M0/seed_23/model.pt",
+      "role": "checkpoint",
+      "sha256": "8be04a6173e8f2b55ceb97847eaa87f2143ab43064cc442630c816014189b20e"
+    },
+    {
+      "bytes": 1539,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281201/results/R2/M0/seed_23/train_summary.json",
+      "role": "record",
+      "sha256": "9784dd2122008dbd728e2344da85f80a0985f8552b1c2a2abd49626caa2ae64e"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281201/results/R2/M2/seed_11/model.pt",
+      "role": "checkpoint",
+      "sha256": "1c1da4ecee4895f25cb2a810b72b7c377e0a11fdf759794b6969e9a53183d48c"
+    },
+    {
+      "bytes": 1540,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281201/results/R2/M2/seed_11/train_summary.json",
+      "role": "record",
+      "sha256": "fcce9f89e6c6dcbfbfc928b8a9a2b3045729f3f5cee2969758d2f0dc11636db5"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281201/results/R2/M2/seed_23/model.pt",
+      "role": "checkpoint",
+      "sha256": "ec2bf7e3e905a8702be77eead79a1a249e656247a1318361770341aded6bb396"
+    },
+    {
+      "bytes": 1547,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281201/results/R2/M2/seed_23/train_summary.json",
+      "role": "record",
+      "sha256": "0f681903834f6c01d606ed945914306124ced6d0e48703790b62bf20a7d7bb69"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281201/results/R2/M4/seed_11/model.pt",
+      "role": "checkpoint",
+      "sha256": "9fe118df69c4d26b3e8d794b060ba4bf9eb3581324b26a7cda71b3f23e454b64"
+    },
+    {
+      "bytes": 1678,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281201/results/R2/M4/seed_11/train_summary.json",
+      "role": "record",
+      "sha256": "b5665ebdeae8790d592998e17974fb990bbf75106ccf38ccd7c3df7736827d07"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281201/results/R2/M4/seed_23/model.pt",
+      "role": "checkpoint",
+      "sha256": "da6a5001af2f3cbf08f4ed573368c878c448d76bbec74494b4685977b80f4186"
+    },
+    {
+      "bytes": 1675,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281201/results/R2/M4/seed_23/train_summary.json",
+      "role": "record",
+      "sha256": "f6bd1c48c87ca1a22613c4bd4f3794b055524d68e2636d4dc6af0e68c04c4220"
+    },
+    {
+      "bytes": 15214,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281202/ALL_RESULTS.json",
+      "role": "record",
+      "sha256": "c24fa5802b54b67ed911345542fb32453ccc420d67ea443d0ef78b610fe36dff"
+    },
+    {
+      "bytes": 1591,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281202/DATA_AUDIT.json",
+      "role": "record",
+      "sha256": "deb529787f2d39d859e1d3881585891a481dde5be3d3a1e514305f6cf719daeb"
+    },
+    {
+      "bytes": 344,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281202/FROZEN_PROTOCOL.json",
+      "role": "record",
+      "sha256": "1674516dd4d17de6517bd34c370ace01ef3aac97dd732a134c81277007aa027c"
+    },
+    {
+      "bytes": 1121,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281202/TRAINING_AUDIT.json",
+      "role": "record",
+      "sha256": "55f5cff30c6be20108f717506ab570411537fdb4d332871b53b0cbda614fb475"
+    },
+    {
+      "bytes": 144788,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281202/data/R2_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "02c5765fca09b1e80941c9900458fda3bd8d8d303b35ace3cc7a456d8834bf5d"
+    },
+    {
+      "bytes": 191979,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281202/data/R2_ood_size.npz",
+      "role": "dataset",
+      "sha256": "27ac607be72b230bc3a67a3c72b32213bcf98955c413508cbafc75d71485576f"
+    },
+    {
+      "bytes": 192365,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281202/data/R2_ood_topology.npz",
+      "role": "dataset",
+      "sha256": "8af908d3a48ed9d9040ec6ff97b4520445366a464b50871c94f5610280ba16a0"
+    },
+    {
+      "bytes": 144125,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281202/data/R2_test.npz",
+      "role": "dataset",
+      "sha256": "f960ca1104586eeb456f2296c1527b3a1688e034cc9bfa73ce07a01f6fe1a9a9"
+    },
+    {
+      "bytes": 431197,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281202/data/R2_train.npz",
+      "role": "dataset",
+      "sha256": "5fc93ccb106a362f2aa617484f37627d2aec9988819368564df54c60291cf756"
+    },
+    {
+      "bytes": 144134,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281202/data/R2_val.npz",
+      "role": "dataset",
+      "sha256": "6df8bf5a7450390b640f89d8142402b84f76b5b4895cbe4ce6da9cb8059bbe12"
+    },
+    {
+      "bytes": 1124,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281202/data/manifest.json",
+      "role": "record",
+      "sha256": "3f0277ebca21027a36144474e0fc2a7118067d0527e75381f308987a7dbab82f"
+    },
+    {
+      "bytes": 17231,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281202/oracle/coefficients.json",
+      "role": "record",
+      "sha256": "b29300e86d29aa537ff71a72768ffafa2f4f09ded854bc0c12474977bdb4fada"
+    },
+    {
+      "bytes": 1627,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281202/results/R2/M0/seed_11/model.pt",
+      "role": "checkpoint",
+      "sha256": "cab9d1f21e5ee8cbb9d4604ff3807858882c2444e30c2d86e8508f6e9ed00c47"
+    },
+    {
+      "bytes": 1537,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281202/results/R2/M0/seed_11/train_summary.json",
+      "role": "record",
+      "sha256": "7b81baa89fb8da2f7342a5cabc44a943eb39039de9ece915ff08da76f6f4a22b"
+    },
+    {
+      "bytes": 1627,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281202/results/R2/M0/seed_23/model.pt",
+      "role": "checkpoint",
+      "sha256": "f54b3c833bd6e2622ebf7e26d8209f08b87e2b4ba4fbd0d7e044ee2bff6ba2b7"
+    },
+    {
+      "bytes": 1538,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281202/results/R2/M0/seed_23/train_summary.json",
+      "role": "record",
+      "sha256": "df776dea4743aac681c50a845ddbd438eabcb83907b4cef5bd7c14dd65e4419a"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281202/results/R2/M2/seed_11/model.pt",
+      "role": "checkpoint",
+      "sha256": "f6742760f6a9b6ce6858501ee3fa81020b079e439425bc11973a04c2d711e885"
+    },
+    {
+      "bytes": 1546,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281202/results/R2/M2/seed_11/train_summary.json",
+      "role": "record",
+      "sha256": "862b2f4b1b70aa528fb5f614336aac07b5667e61714518130e823560dc3b18ff"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281202/results/R2/M2/seed_23/model.pt",
+      "role": "checkpoint",
+      "sha256": "bc3d987dd7b6828786999b405dc035083edb22ee239e59c92be117a2687e8fc3"
+    },
+    {
+      "bytes": 1545,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281202/results/R2/M2/seed_23/train_summary.json",
+      "role": "record",
+      "sha256": "a3b168d22b06a5791b293f306fc0ad710ac1283af239fcc8129ccdb3ae01f0ed"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281202/results/R2/M4/seed_11/model.pt",
+      "role": "checkpoint",
+      "sha256": "1a14fb57e6065559dea4dcec4da9c1cc8c02aa7b2146a70445f842e09f788957"
+    },
+    {
+      "bytes": 1685,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281202/results/R2/M4/seed_11/train_summary.json",
+      "role": "record",
+      "sha256": "e7c66f4168c49666000c15755609a0932c19787ac73cf335e3ee4f0f10d721c1"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281202/results/R2/M4/seed_23/model.pt",
+      "role": "checkpoint",
+      "sha256": "f1fc3692a247916abdb03d032270fbab1e1eb73fb6cf35271249ac1828e535d0"
+    },
+    {
+      "bytes": 1683,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281202/results/R2/M4/seed_23/train_summary.json",
+      "role": "record",
+      "sha256": "81bfa5131838a6e51939f47dbad99faa510e3ecac492e7adc19db25358990d60"
+    },
+    {
+      "bytes": 15209,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281203/ALL_RESULTS.json",
+      "role": "record",
+      "sha256": "ae0044e4b9c5c179d9c735139a2e8730a582fdc7c0a8a834321b5053360c026d"
+    },
+    {
+      "bytes": 1588,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281203/DATA_AUDIT.json",
+      "role": "record",
+      "sha256": "dcd60fa4a3c013d840b15ec010afa7c014a6421cb82b9ea6d9f57d0c0bac17d3"
+    },
+    {
+      "bytes": 344,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281203/FROZEN_PROTOCOL.json",
+      "role": "record",
+      "sha256": "306662bcb5f40ac00443c6d47c4587b2b4b81210aaac5a5a1132e7633dc22c78"
+    },
+    {
+      "bytes": 1119,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281203/TRAINING_AUDIT.json",
+      "role": "record",
+      "sha256": "3ef584ecc71c94fbb9c69749e9034cf8fa9ea4bf03a2b24327828fff346964a4"
+    },
+    {
+      "bytes": 144597,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281203/data/R2_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "0b0bbc98ad41f47d4dfda6eb2449282717607ccc25dcc4045ad7aecd92a99be9"
+    },
+    {
+      "bytes": 191872,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281203/data/R2_ood_size.npz",
+      "role": "dataset",
+      "sha256": "c4b35bd92f07a554f0613703688540c5ad9bf9a7ed0cbdafda87f6d0eac7958a"
+    },
+    {
+      "bytes": 192108,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281203/data/R2_ood_topology.npz",
+      "role": "dataset",
+      "sha256": "3969dae6980629563d4d8e0ca25720b37eabceb3d7c2cef88879909504aa3a5b"
+    },
+    {
+      "bytes": 144096,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281203/data/R2_test.npz",
+      "role": "dataset",
+      "sha256": "0371e710754a40762709439149bd15c3c40ff9496894ca83143aa88502144215"
+    },
+    {
+      "bytes": 431165,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281203/data/R2_train.npz",
+      "role": "dataset",
+      "sha256": "242d0a8cd3eecbaf92a7fd0b015799f5e59d5381f1f320321682ba62f789035e"
+    },
+    {
+      "bytes": 144262,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281203/data/R2_val.npz",
+      "role": "dataset",
+      "sha256": "ac11bc9d93180d6f37f05fd358155ab83a76ebd65a4413a95f1a74acf25f0c90"
+    },
+    {
+      "bytes": 1124,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281203/data/manifest.json",
+      "role": "record",
+      "sha256": "67eb4fccfdf150baf3fd161e60f41450dcd72fcc679423a06026d31107785e22"
+    },
+    {
+      "bytes": 17237,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281203/oracle/coefficients.json",
+      "role": "record",
+      "sha256": "da6c7f74e148bc0ff0b262ffafc8ec71e796cee541f56812a18be97f376d0db6"
+    },
+    {
+      "bytes": 1627,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281203/results/R2/M0/seed_11/model.pt",
+      "role": "checkpoint",
+      "sha256": "63f28c159dc0f7765c838054d97b882a31d7151616a7f50b2cc412e3eaa3a09f"
+    },
+    {
+      "bytes": 1541,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281203/results/R2/M0/seed_11/train_summary.json",
+      "role": "record",
+      "sha256": "ed707e147913ba84517a0c26f71d8569966117b1cac0e2db462f00c273fb7d03"
+    },
+    {
+      "bytes": 1627,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281203/results/R2/M0/seed_23/model.pt",
+      "role": "checkpoint",
+      "sha256": "718a87fc3d865790359d08f642f2fc4dec4ddca3fdd24e4bc9326ad0d38bd38b"
+    },
+    {
+      "bytes": 1547,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281203/results/R2/M0/seed_23/train_summary.json",
+      "role": "record",
+      "sha256": "634ba327d612eb9e8ba9f3edbb06bf18640436d327a085d0418618e9968548cf"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281203/results/R2/M2/seed_11/model.pt",
+      "role": "checkpoint",
+      "sha256": "28f1b7fda4456a71f3dc54d4e0d83e53688f72746bbffa003be3b9028fe31df3"
+    },
+    {
+      "bytes": 1540,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281203/results/R2/M2/seed_11/train_summary.json",
+      "role": "record",
+      "sha256": "afd9cc99e0171fceff29171840dd33bb797ec721458f187a06b63c8e999b9e8d"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281203/results/R2/M2/seed_23/model.pt",
+      "role": "checkpoint",
+      "sha256": "4cc82c294096d67b2e5e943e98ae31b7ea0bb8a5247ac28f9a5cb6d3eaddf8b2"
+    },
+    {
+      "bytes": 1540,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281203/results/R2/M2/seed_23/train_summary.json",
+      "role": "record",
+      "sha256": "e29fc5b03acc1bfb4ffac2ab01672a8667f0f8b1535b97db61b65570c5d7b8b9"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281203/results/R2/M4/seed_11/model.pt",
+      "role": "checkpoint",
+      "sha256": "17a4071e5f0510cf10242622ec5501317e4964cc431ecb748d577c695464a1a2"
+    },
+    {
+      "bytes": 1673,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281203/results/R2/M4/seed_11/train_summary.json",
+      "role": "record",
+      "sha256": "7eb2503b16bd71ee06dfda0456f7a148f5433fb2f794412d41a7ceeb13a6a802"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281203/results/R2/M4/seed_23/model.pt",
+      "role": "checkpoint",
+      "sha256": "c8ab0b8daeba9293cf7524245e6d4a7f5ab581bf7f41520b767f912568d3fdff"
+    },
+    {
+      "bytes": 1676,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281203/results/R2/M4/seed_23/train_summary.json",
+      "role": "record",
+      "sha256": "8f5722b8fb93237f0217a0ab901543169f514f2eb37178374200db5b22901a41"
+    },
+    {
+      "bytes": 15200,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281204/ALL_RESULTS.json",
+      "role": "record",
+      "sha256": "83aba152d7631e19101d94cafbfa2405bd0b36cbdd8753a335d625e3910d54a0"
+    },
+    {
+      "bytes": 1585,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281204/DATA_AUDIT.json",
+      "role": "record",
+      "sha256": "6b5d2c0e708e9093fd60491c3a3d5e0a2cf408214027b5fb60377a7d09df325a"
+    },
+    {
+      "bytes": 344,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281204/FROZEN_PROTOCOL.json",
+      "role": "record",
+      "sha256": "cd5fdbf6092bcb58ee1077c346f4f1209f94f15069ae8889063e23da410ce162"
+    },
+    {
+      "bytes": 1121,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281204/TRAINING_AUDIT.json",
+      "role": "record",
+      "sha256": "b70155c7976513e1a0626ccc4715bd51316debec55085f2d227cf642c178c3f0"
+    },
+    {
+      "bytes": 144867,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281204/data/R2_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "58e806eb4240e7bd16aa3c6b4b534a541ed039795ec05330ff02145938c95a9f"
+    },
+    {
+      "bytes": 191922,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281204/data/R2_ood_size.npz",
+      "role": "dataset",
+      "sha256": "c341b26ac18a0a5a1c296b8cb8f2af1e715f370040a250cdbf66522153a548e7"
+    },
+    {
+      "bytes": 192059,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281204/data/R2_ood_topology.npz",
+      "role": "dataset",
+      "sha256": "48538c10ef454bef7cef9f2e4cfdf6e5a604414ae50fb99f8f2def84e60b9645"
+    },
+    {
+      "bytes": 144234,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281204/data/R2_test.npz",
+      "role": "dataset",
+      "sha256": "21672d678b26fc1d6ba18268b314d4c13ad5f1d3fe47de86cd93a434ecdac25f"
+    },
+    {
+      "bytes": 431069,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281204/data/R2_train.npz",
+      "role": "dataset",
+      "sha256": "e6597dd479aa017f93556a6753a7a1988a3805152853ccdbeca73c2182b0da62"
+    },
+    {
+      "bytes": 144013,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281204/data/R2_val.npz",
+      "role": "dataset",
+      "sha256": "904b7772182f75dc6b0b193fbafae736b5d0dd8e43cf46a04a25492031d6c5fc"
+    },
+    {
+      "bytes": 1124,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281204/data/manifest.json",
+      "role": "record",
+      "sha256": "11876a64539a56b01c53ad815b8f2d360ce375f6ad425c55900541fba7a0289f"
+    },
+    {
+      "bytes": 17243,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281204/oracle/coefficients.json",
+      "role": "record",
+      "sha256": "7be2ddc701b3d7fb252581650e62e4a1c5e745181a12e26cd2ad769a3cc71374"
+    },
+    {
+      "bytes": 1627,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281204/results/R2/M0/seed_11/model.pt",
+      "role": "checkpoint",
+      "sha256": "8979ecb5947aeb527b14959aaf32c0cd117c85bad96dbf80ee007a19cb17489a"
+    },
+    {
+      "bytes": 1537,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281204/results/R2/M0/seed_11/train_summary.json",
+      "role": "record",
+      "sha256": "8fee6b72ed4495101733037df4c502d6c4fc17794f064c6f07c9387a7c757ecc"
+    },
+    {
+      "bytes": 1627,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281204/results/R2/M0/seed_23/model.pt",
+      "role": "checkpoint",
+      "sha256": "980e69a4dbf0e4d66a6e167fc4773a439a10bfdd889a157568a857e1b479ac04"
+    },
+    {
+      "bytes": 1539,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281204/results/R2/M0/seed_23/train_summary.json",
+      "role": "record",
+      "sha256": "b356cc7cfdbe538b333ff986ab97b79b3b2b145260b06ab198b15600491175a1"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281204/results/R2/M2/seed_11/model.pt",
+      "role": "checkpoint",
+      "sha256": "085b2d8ddf7fe1d5e72ac9a15871189cabee6281574f13d73ee3808f24a5a400"
+    },
+    {
+      "bytes": 1548,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281204/results/R2/M2/seed_11/train_summary.json",
+      "role": "record",
+      "sha256": "57fa50dce10f93fabcf08436aac425ece07e98bb36b11ba4c28203c9212dc08e"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281204/results/R2/M2/seed_23/model.pt",
+      "role": "checkpoint",
+      "sha256": "087d90346e85072d9258cfc083a496dfa0321b2252ee445cae01e89bf9e03037"
+    },
+    {
+      "bytes": 1546,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281204/results/R2/M2/seed_23/train_summary.json",
+      "role": "record",
+      "sha256": "7265565d00a5c703af77059232da64b0b8f69d5e9f7c842862f00617da86c5d4"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281204/results/R2/M4/seed_11/model.pt",
+      "role": "checkpoint",
+      "sha256": "04f8f6210263b6dc8b2c9d85f2475462647575a544b247495082234c661401b7"
+    },
+    {
+      "bytes": 1682,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281204/results/R2/M4/seed_11/train_summary.json",
+      "role": "record",
+      "sha256": "2a572969c1032f13437c3c0951ecfe52bd1a6bc0a82660e681475b7665ac0347"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281204/results/R2/M4/seed_23/model.pt",
+      "role": "checkpoint",
+      "sha256": "ae7d453e8a7ae21797facd567f326d29fd75725222911175b396e0172d2af4e3"
+    },
+    {
+      "bytes": 1683,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281204/results/R2/M4/seed_23/train_summary.json",
+      "role": "record",
+      "sha256": "402ea70a01b4e5cf83e3ea25712138b2676eb486016ef7a49b65df0c0b77eae3"
+    },
+    {
+      "bytes": 15218,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281205/ALL_RESULTS.json",
+      "role": "record",
+      "sha256": "4db9fef2ed07aab334b9539c1140aff1043210388aba477ab1828a6f7fa7c2ec"
+    },
+    {
+      "bytes": 1586,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281205/DATA_AUDIT.json",
+      "role": "record",
+      "sha256": "18794a41c23f50abfe5a926c4887542ca766f393dc7fbbc04f76e880ebc7bf2d"
+    },
+    {
+      "bytes": 344,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281205/FROZEN_PROTOCOL.json",
+      "role": "record",
+      "sha256": "61c147830542c46529ba13b1cf6dd4e85d52ad191dd8f5ba1fa0e6369f488552"
+    },
+    {
+      "bytes": 1118,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281205/TRAINING_AUDIT.json",
+      "role": "record",
+      "sha256": "f77e998f2e58b04a187590f38a9d4021559803ef866097aaa9f299c7f64c2268"
+    },
+    {
+      "bytes": 144553,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281205/data/R2_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "42a1b854f90b3b79dd36bc6002059318c71a70222d21e69f4c0e9c0066f6b097"
+    },
+    {
+      "bytes": 191833,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281205/data/R2_ood_size.npz",
+      "role": "dataset",
+      "sha256": "47e77b6b5de92bf42cc061024c0f7a947667566d2d9cad5cf275d3936828895c"
+    },
+    {
+      "bytes": 192162,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281205/data/R2_ood_topology.npz",
+      "role": "dataset",
+      "sha256": "cc483013b71c7707365ab5334f0d315f73d34158f40fff33a8c4c63e37cb8f7a"
+    },
+    {
+      "bytes": 144066,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281205/data/R2_test.npz",
+      "role": "dataset",
+      "sha256": "ef3a98d06a44302f0f52fd7748646a4bbde2cf47679f2f9d6fd066f21d99662c"
+    },
+    {
+      "bytes": 430985,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281205/data/R2_train.npz",
+      "role": "dataset",
+      "sha256": "d37f6fb9972989bc4790fb2dc53072d72c2f88c90359e4b210c7f95f283dc25a"
+    },
+    {
+      "bytes": 144164,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281205/data/R2_val.npz",
+      "role": "dataset",
+      "sha256": "b336208d9a7513154ef4108ee1b3c511770fddd03d853c6cafd3fb27c4c83f11"
+    },
+    {
+      "bytes": 1124,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281205/data/manifest.json",
+      "role": "record",
+      "sha256": "07f81e192665c14255c791ae7d4bd31890b9e863642adbd1c61387d37a6062da"
+    },
+    {
+      "bytes": 17250,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281205/oracle/coefficients.json",
+      "role": "record",
+      "sha256": "38614c9c978f70159d6b052cedf12309f71b6d68fb64bb4eb17102e721d17b5d"
+    },
+    {
+      "bytes": 1627,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281205/results/R2/M0/seed_11/model.pt",
+      "role": "checkpoint",
+      "sha256": "95d3b18f0028293dca9ffafdcf1da6f0111619005f3f5c55c487f56679cd8551"
+    },
+    {
+      "bytes": 1541,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281205/results/R2/M0/seed_11/train_summary.json",
+      "role": "record",
+      "sha256": "ed6e08f49d34d579a20155b9619d8899a96f4c04269bcf1732f0d9e199167f50"
+    },
+    {
+      "bytes": 1627,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281205/results/R2/M0/seed_23/model.pt",
+      "role": "checkpoint",
+      "sha256": "5b44963f79f015f3d9f0c642047be43414b34bba9d5fa5724c1e3efa8edd79a2"
+    },
+    {
+      "bytes": 1535,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281205/results/R2/M0/seed_23/train_summary.json",
+      "role": "record",
+      "sha256": "391c259d13b1bbac0f87c95b9b8e7dfa6b1acc247eaa6a814ffdf73db4780879"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281205/results/R2/M2/seed_11/model.pt",
+      "role": "checkpoint",
+      "sha256": "addc2a7d3dd321e05c7a339d1d86f13ca629bfff4e1a86110822fe99f1e45707"
+    },
+    {
+      "bytes": 1542,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281205/results/R2/M2/seed_11/train_summary.json",
+      "role": "record",
+      "sha256": "e8da9f847a547c3aef56f93fa095b80d03faa0333f6d5ede470af5a2354b26cc"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281205/results/R2/M2/seed_23/model.pt",
+      "role": "checkpoint",
+      "sha256": "4ca4cad6804daa1488bc1073e299947f4d8dfdd8e198e3966c99d8da1c348284"
+    },
+    {
+      "bytes": 1542,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281205/results/R2/M2/seed_23/train_summary.json",
+      "role": "record",
+      "sha256": "92cab7a79237c061ed1a7e37a1f35171d0af53da848d44b796df7aead973d87c"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281205/results/R2/M4/seed_11/model.pt",
+      "role": "checkpoint",
+      "sha256": "c89f0326b6f2207a96b2ff9002d8cd0c25544b0899adb51fd72d072a6d907dba"
+    },
+    {
+      "bytes": 1672,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281205/results/R2/M4/seed_11/train_summary.json",
+      "role": "record",
+      "sha256": "8c28441b22a416aabb44d7553162d80647dae0868d26a17169f03b396d61ca43"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281205/results/R2/M4/seed_23/model.pt",
+      "role": "checkpoint",
+      "sha256": "0bf1ff5e13e09d8756fed952ffedb6db3e4158776ecfc48b4e5175c00ce33f6e"
+    },
+    {
+      "bytes": 1681,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281205/results/R2/M4/seed_23/train_summary.json",
+      "role": "record",
+      "sha256": "589de816e5c9eaaf0e2efeb9b0755d8c0222f7a99861628fa3a07b075db95ba2"
+    },
+    {
+      "bytes": 15185,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281206/ALL_RESULTS.json",
+      "role": "record",
+      "sha256": "ce8cf9b2fa9dafac99e8b9388166077f091a00b7c2c26184015ee63a5578d9d2"
+    },
+    {
+      "bytes": 1586,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281206/DATA_AUDIT.json",
+      "role": "record",
+      "sha256": "0b6b568a251d1cb08705061abea8cb4dfbd52418b1d6a894a96015739ba6a7e6"
+    },
+    {
+      "bytes": 344,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281206/FROZEN_PROTOCOL.json",
+      "role": "record",
+      "sha256": "2abfa6081a193167ecba636560671a4f2c039959a22473e5db4f77c1f6070872"
+    },
+    {
+      "bytes": 1122,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281206/TRAINING_AUDIT.json",
+      "role": "record",
+      "sha256": "4d253a421e5b6e8dd619ac1b65c5e0919c8070d4e44679d0c912166bd50451e8"
+    },
+    {
+      "bytes": 144801,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281206/data/R2_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "7f6d2175aa37874dbe79a1c84963183c632712d18178e0ee1808d2b3668e9517"
+    },
+    {
+      "bytes": 191716,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281206/data/R2_ood_size.npz",
+      "role": "dataset",
+      "sha256": "2532b8881398ed12d602d4774b324dc0b583a155f8140f52a4079fd3e3d8f2e0"
+    },
+    {
+      "bytes": 192065,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281206/data/R2_ood_topology.npz",
+      "role": "dataset",
+      "sha256": "0a3e61270b08323888919df61e0f286130cb0273b37e817b9b8be12d80e9df59"
+    },
+    {
+      "bytes": 144288,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281206/data/R2_test.npz",
+      "role": "dataset",
+      "sha256": "f087f2203693a8c790c0ed74b642abe35ce3decceafaa3d4d6207216dc865829"
+    },
+    {
+      "bytes": 430901,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281206/data/R2_train.npz",
+      "role": "dataset",
+      "sha256": "213706cea70a8d281eb10bc1816297c05c7a44b6cb409f2a4c3ea375a350ec91"
+    },
+    {
+      "bytes": 144245,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281206/data/R2_val.npz",
+      "role": "dataset",
+      "sha256": "56dae030bbadf50b26ba18df3125e5c3286a9064441d8d6a9e54adaa9e22e368"
+    },
+    {
+      "bytes": 1124,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281206/data/manifest.json",
+      "role": "record",
+      "sha256": "067eee5f4a37a6722fae6abffd9dc902fe7495f9f8d908868f2e166f3f56f550"
+    },
+    {
+      "bytes": 17243,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281206/oracle/coefficients.json",
+      "role": "record",
+      "sha256": "e5abf7120c7350b6ae092b951fd632c1196ab0ed846f314339b19c3de7f428ee"
+    },
+    {
+      "bytes": 1627,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281206/results/R2/M0/seed_11/model.pt",
+      "role": "checkpoint",
+      "sha256": "7f491ea7173091e49c0fac0c8e2679aebef799042e1b5ed9f85cf370603a35b8"
+    },
+    {
+      "bytes": 1539,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281206/results/R2/M0/seed_11/train_summary.json",
+      "role": "record",
+      "sha256": "936b4ff4e33af253ce18d0ba0f697b1adab8ff94ef816095bc1b67dbbf2d755d"
+    },
+    {
+      "bytes": 1627,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281206/results/R2/M0/seed_23/model.pt",
+      "role": "checkpoint",
+      "sha256": "382d487612eb7385d73e98e6bf70453d87f3f18859ed0c56b5ad2b44af623f2a"
+    },
+    {
+      "bytes": 1535,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281206/results/R2/M0/seed_23/train_summary.json",
+      "role": "record",
+      "sha256": "342df0633aef97ceb5d870591701d3626b01bac1de679685921a1f937530a5d1"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281206/results/R2/M2/seed_11/model.pt",
+      "role": "checkpoint",
+      "sha256": "e32b756b76b977424376276aa948365998c9bd6b9e9b3a23903494b1d3a1f5a6"
+    },
+    {
+      "bytes": 1546,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281206/results/R2/M2/seed_11/train_summary.json",
+      "role": "record",
+      "sha256": "d37a7b12c2ffad4d070becb893dfdabf94cad5e647bf059ca15fa51bb721a34e"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281206/results/R2/M2/seed_23/model.pt",
+      "role": "checkpoint",
+      "sha256": "fb0be1058d1f7db43a10f4377d883d2975695f6c7a1b5d8c7ebe0aee5c751408"
+    },
+    {
+      "bytes": 1547,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281206/results/R2/M2/seed_23/train_summary.json",
+      "role": "record",
+      "sha256": "a72a6e95585fcf40a186b2071bab1bcb8f142c43d1c0c8c3d364c0431857aca1"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281206/results/R2/M4/seed_11/model.pt",
+      "role": "checkpoint",
+      "sha256": "9ccbbc2ad490ab616cd5cb268c44e5886fc9f2b527a71b01f9cfad0478451917"
+    },
+    {
+      "bytes": 1682,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281206/results/R2/M4/seed_11/train_summary.json",
+      "role": "record",
+      "sha256": "ab9913d29e4fa5387682a8fa79c219e8f7ba88bbf1bde5543c9161740e06d38f"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281206/results/R2/M4/seed_23/model.pt",
+      "role": "checkpoint",
+      "sha256": "d213fb214ee574830c7196e52b9fa146cc3a56fca8c40c12834d9e40c71ec9e9"
+    },
+    {
+      "bytes": 1680,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281206/results/R2/M4/seed_23/train_summary.json",
+      "role": "record",
+      "sha256": "94be0371d6d7a8790cb1af66931ac697b4612ce580e0fdaa46ccd3112923f214"
+    },
+    {
+      "bytes": 15207,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281207/ALL_RESULTS.json",
+      "role": "record",
+      "sha256": "3380a55b48275cfc45e041a84761ecf69481ecc96ceca56c35bd275726f8d706"
+    },
+    {
+      "bytes": 1586,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281207/DATA_AUDIT.json",
+      "role": "record",
+      "sha256": "7dad3b785c89e526b97700ef6f9aa91ae9d97b993be0ccdcb847d7dadd56431a"
+    },
+    {
+      "bytes": 344,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281207/FROZEN_PROTOCOL.json",
+      "role": "record",
+      "sha256": "b09fda57d68cb678ffb9821fbc1b232ce9917b966b79abda5d8a6f9ea6edfbee"
+    },
+    {
+      "bytes": 1116,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281207/TRAINING_AUDIT.json",
+      "role": "record",
+      "sha256": "d5d159de411353b02d6668f23a07efad868fd7f0bb2f862910389731590f78b2"
+    },
+    {
+      "bytes": 144785,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281207/data/R2_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "d308e323c42c13dc3a827f4ddbf967043a0679f7925ad640c37593ea6f19046b"
+    },
+    {
+      "bytes": 192109,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281207/data/R2_ood_size.npz",
+      "role": "dataset",
+      "sha256": "e105c6d30c1d2e770d74722d7740d42861c18b3cce2c85ccfc9b175e207bc4d7"
+    },
+    {
+      "bytes": 192023,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281207/data/R2_ood_topology.npz",
+      "role": "dataset",
+      "sha256": "9e773a0fe637e0b1f566c2ce75a96b916a2b7385b7e70832f806f63c6e5eef82"
+    },
+    {
+      "bytes": 144190,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281207/data/R2_test.npz",
+      "role": "dataset",
+      "sha256": "0fe35c5769e8ba2585e92ba6587d09c7fd3fe8bcae353da2a4bd8922d64e0f31"
+    },
+    {
+      "bytes": 431096,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281207/data/R2_train.npz",
+      "role": "dataset",
+      "sha256": "e1a2f32129aee63d39c950dd6b4c157ce250b6334154d29b2294f4b17c8fa6b4"
+    },
+    {
+      "bytes": 143924,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281207/data/R2_val.npz",
+      "role": "dataset",
+      "sha256": "a567ef4fe903e928abaed1cb8416e4837b081d43af37c33f487754ba4d91eb1a"
+    },
+    {
+      "bytes": 1124,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281207/data/manifest.json",
+      "role": "record",
+      "sha256": "1fec95558a8f9634554f94c1f02e5c1caf303ccad6c8b8316189f8d1e49bc6f6"
+    },
+    {
+      "bytes": 17242,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281207/oracle/coefficients.json",
+      "role": "record",
+      "sha256": "2e9781809fd867e3839276684326c11b08fac17e7c74cb7fb135479b8b9e111f"
+    },
+    {
+      "bytes": 1627,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281207/results/R2/M0/seed_11/model.pt",
+      "role": "checkpoint",
+      "sha256": "fe682d0c309343ebb489311e6118c05b235912bc465545c22917115e9ea25362"
+    },
+    {
+      "bytes": 1541,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281207/results/R2/M0/seed_11/train_summary.json",
+      "role": "record",
+      "sha256": "ad3558aa3619a71b178e729985d4fae42d15432c70d1052b9559df4b303784f1"
+    },
+    {
+      "bytes": 1627,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281207/results/R2/M0/seed_23/model.pt",
+      "role": "checkpoint",
+      "sha256": "8eb24a9ba0fb186c99c36728c54abfec54187b2612d8159acfcd78facd9883a8"
+    },
+    {
+      "bytes": 1540,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281207/results/R2/M0/seed_23/train_summary.json",
+      "role": "record",
+      "sha256": "6f48116c4cf04f63e3c4879607981ada425f54d9b81b963d42d2e8d7231fac1a"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281207/results/R2/M2/seed_11/model.pt",
+      "role": "checkpoint",
+      "sha256": "3624af2cde1583531e1bb4ef7c728b6641bbd7293422e61b42ad9b7b6aa53ddf"
+    },
+    {
+      "bytes": 1538,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281207/results/R2/M2/seed_11/train_summary.json",
+      "role": "record",
+      "sha256": "92ab9fa7ae3ea43f49aa6de1ec42aeaa5f369c7b69937bfd1cc57be3d8e147f3"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281207/results/R2/M2/seed_23/model.pt",
+      "role": "checkpoint",
+      "sha256": "ee75e78f79abfb9819bf80fbf1f6454c4b3c7a86113094eaeea7fb85f70bcf57"
+    },
+    {
+      "bytes": 1538,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281207/results/R2/M2/seed_23/train_summary.json",
+      "role": "record",
+      "sha256": "6be1355dd7c0b90619ad67e25bc39c49d9a397f52084c6cf00a81a1fe0c46e7e"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281207/results/R2/M4/seed_11/model.pt",
+      "role": "checkpoint",
+      "sha256": "ef8fbce987dfc263591990b0848d6a826f713a57ecec7a548dfec2921b7def07"
+    },
+    {
+      "bytes": 1677,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281207/results/R2/M4/seed_11/train_summary.json",
+      "role": "record",
+      "sha256": "0b06c65d4a7e27f076ecefeac3ba455a90b73b4dd4d66cbb373d29e7da76797e"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281207/results/R2/M4/seed_23/model.pt",
+      "role": "checkpoint",
+      "sha256": "18d20bfe531884757f365648e1d0e61b7c4bec71ea7742a4e94766828bcf490c"
+    },
+    {
+      "bytes": 1676,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281207/results/R2/M4/seed_23/train_summary.json",
+      "role": "record",
+      "sha256": "569a61208dc7aa39f0e4222c883a1509a9c98f3773c61484763c6541ea146416"
+    },
+    {
+      "bytes": 15190,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281208/ALL_RESULTS.json",
+      "role": "record",
+      "sha256": "cddb229830eea116a234c408a62bc61519620c4ae0efbedd7fdf77a2f93614df"
+    },
+    {
+      "bytes": 1591,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281208/DATA_AUDIT.json",
+      "role": "record",
+      "sha256": "40f88d880d326c8e6599302a21d00b98fc80316b4f2e8a5307ba42774205eee1"
+    },
+    {
+      "bytes": 344,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281208/FROZEN_PROTOCOL.json",
+      "role": "record",
+      "sha256": "2152936401be9105286c0cdbbeb7c22ea956535df6e5f48f8f2f503c22c4d811"
+    },
+    {
+      "bytes": 1121,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281208/TRAINING_AUDIT.json",
+      "role": "record",
+      "sha256": "6098df51d98ca4d1168d0f1235a30112192b58d6ae9af6288b40e314460c3232"
+    },
+    {
+      "bytes": 144576,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281208/data/R2_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "41c14cbe70597602013828be243207c08d35f06114669caa7b6040150574527c"
+    },
+    {
+      "bytes": 191701,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281208/data/R2_ood_size.npz",
+      "role": "dataset",
+      "sha256": "c0715058caadbdeb1e874af120b284ee506adbe2b352357697ef5966e9ce2ade"
+    },
+    {
+      "bytes": 192210,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281208/data/R2_ood_topology.npz",
+      "role": "dataset",
+      "sha256": "06f4978582325667441feacdc4d4629fe609bb5bff756349ad9571fd770b4647"
+    },
+    {
+      "bytes": 144260,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281208/data/R2_test.npz",
+      "role": "dataset",
+      "sha256": "e09ddc42146f3eb08828ff0381e06cb4ac4aa28d22f4fc95417a2e1cddca5daa"
+    },
+    {
+      "bytes": 431022,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281208/data/R2_train.npz",
+      "role": "dataset",
+      "sha256": "4275fd6f605aaac5d856fb2d0c3c642adcf2a4beba6cc982c3a24b41753ab930"
+    },
+    {
+      "bytes": 144102,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281208/data/R2_val.npz",
+      "role": "dataset",
+      "sha256": "4238d529f1549b330edbcdba15776a62abb7fce1106f93e719c627c34085336c"
+    },
+    {
+      "bytes": 1124,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281208/data/manifest.json",
+      "role": "record",
+      "sha256": "d52f24ee5841ff8ab31f16d6e37c4a4a9991462780ffa533cb3fc0f698608709"
+    },
+    {
+      "bytes": 17240,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281208/oracle/coefficients.json",
+      "role": "record",
+      "sha256": "9c30dde9e035a260fc985341951d25eaa1e4736b47a56aa078b0fe1637a33005"
+    },
+    {
+      "bytes": 1627,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281208/results/R2/M0/seed_11/model.pt",
+      "role": "checkpoint",
+      "sha256": "4fd280a2a84ce62dcea38917d6d741d4a08de38ed9ccb56aa064cf1de43f8c8e"
+    },
+    {
+      "bytes": 1540,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281208/results/R2/M0/seed_11/train_summary.json",
+      "role": "record",
+      "sha256": "2435d188179bc869df6f0572d2f42f3d039f6d8513abe4c22356a5eae1f4e051"
+    },
+    {
+      "bytes": 1627,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281208/results/R2/M0/seed_23/model.pt",
+      "role": "checkpoint",
+      "sha256": "2a208532c797e336e56b924d3243725de4065114b074ae5e7d0195c19dbac254"
+    },
+    {
+      "bytes": 1538,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281208/results/R2/M0/seed_23/train_summary.json",
+      "role": "record",
+      "sha256": "252e46fec040014337b6b88b327bb59cb9f94cf75def9a6700b251a34545860e"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281208/results/R2/M2/seed_11/model.pt",
+      "role": "checkpoint",
+      "sha256": "ac40c6108ccf70c91af0225abb287697f4ad0679d4ba1338aa73b60856f0c71e"
+    },
+    {
+      "bytes": 1545,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281208/results/R2/M2/seed_11/train_summary.json",
+      "role": "record",
+      "sha256": "c17b02014766a8aae0dae51f04c0c7b77aca46b5a5903c6806421237e60e0dd9"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281208/results/R2/M2/seed_23/model.pt",
+      "role": "checkpoint",
+      "sha256": "9f3567eea766d12a54e6ae724c44215ff3b5d266685ffa29862d3580b7a828ea"
+    },
+    {
+      "bytes": 1549,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281208/results/R2/M2/seed_23/train_summary.json",
+      "role": "record",
+      "sha256": "6d1c92e7835e5fe2d195459d2b2f65014ea476e5300422700055da0c763a97a3"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281208/results/R2/M4/seed_11/model.pt",
+      "role": "checkpoint",
+      "sha256": "d5ac5460148fe326ffcf01038a40c9c45e9931d6c2be7d6fb0ed438728d6b983"
+    },
+    {
+      "bytes": 1682,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281208/results/R2/M4/seed_11/train_summary.json",
+      "role": "record",
+      "sha256": "14d286de3a25b7ed2262ed9338887cc51f3799379c411cdf48582eb5959fb27d"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281208/results/R2/M4/seed_23/model.pt",
+      "role": "checkpoint",
+      "sha256": "843bbe80ccf862bd57e50bcf33b37b51ca1d78079c892547c833886fe9b61312"
+    },
+    {
+      "bytes": 1677,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281208/results/R2/M4/seed_23/train_summary.json",
+      "role": "record",
+      "sha256": "9fb5fcc40a3e5cb6ffc4295306e1941a478e518b78a7bb7f36458a54c45210d3"
+    },
+    {
+      "bytes": 15187,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281209/ALL_RESULTS.json",
+      "role": "record",
+      "sha256": "60fdcbfbe8df955091568b647ba0e6bbd593cd27f60f9b07ffd1b68b82df1fd1"
+    },
+    {
+      "bytes": 1590,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281209/DATA_AUDIT.json",
+      "role": "record",
+      "sha256": "e2a53fb7ff27e1b3e68393a1707f33aa68e1a8f769c54f969be9d4ee140c7811"
+    },
+    {
+      "bytes": 344,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281209/FROZEN_PROTOCOL.json",
+      "role": "record",
+      "sha256": "8f28937f798f44ddf644b51b20b1f80b078db93322ea4ee955208d1a348667df"
+    },
+    {
+      "bytes": 1119,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281209/TRAINING_AUDIT.json",
+      "role": "record",
+      "sha256": "2f9993ba42b11bddfb5922b39dbce8216139bdac34c2637de285577371c6a5a4"
+    },
+    {
+      "bytes": 144554,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281209/data/R2_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "2d198716a37668b2b592a339b337d67ec1f1b2f764862f7744cdd0f0b04645dc"
+    },
+    {
+      "bytes": 191828,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281209/data/R2_ood_size.npz",
+      "role": "dataset",
+      "sha256": "c36d3324c5b6e3e1940b7f13fbd64bed1ac56dcbcf524ac2316e385a3a9397a1"
+    },
+    {
+      "bytes": 192257,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281209/data/R2_ood_topology.npz",
+      "role": "dataset",
+      "sha256": "ee487b6bf1fbf356d0f7abb8f280dc8f447b625b8197a0797f8cc0c321bbf88a"
+    },
+    {
+      "bytes": 144112,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281209/data/R2_test.npz",
+      "role": "dataset",
+      "sha256": "53afe228c5d0002fc80dc48837140fe47b8a83236194b2c4a3be16a9d3cf657a"
+    },
+    {
+      "bytes": 430666,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281209/data/R2_train.npz",
+      "role": "dataset",
+      "sha256": "925776438160f169ae0fff70fccfa0a6201c3965d3b7045d9d481ec4acd63fb8"
+    },
+    {
+      "bytes": 144233,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281209/data/R2_val.npz",
+      "role": "dataset",
+      "sha256": "98958c603e8fc1759e88f1d5aebe6b007f164eb9c19e36b5adf3e0033b67356e"
+    },
+    {
+      "bytes": 1124,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281209/data/manifest.json",
+      "role": "record",
+      "sha256": "2d512d55b29bab5b337e7ab0642d45604e4705d37ae053f63c9f20e012c384c7"
+    },
+    {
+      "bytes": 17239,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281209/oracle/coefficients.json",
+      "role": "record",
+      "sha256": "6e551dd81399bea7bd3ca33614673018e6dccbb2af9e9932afc4f4be5a5adc97"
+    },
+    {
+      "bytes": 1627,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281209/results/R2/M0/seed_11/model.pt",
+      "role": "checkpoint",
+      "sha256": "61bf66717acc08d04f34416b68a6aa81e378d806c0067472dda31b38f898232e"
+    },
+    {
+      "bytes": 1539,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281209/results/R2/M0/seed_11/train_summary.json",
+      "role": "record",
+      "sha256": "a481fe92ce9f71d279f36fb4fca2ebfcbeac55c8fc3a12b7b53acd369cef3bfd"
+    },
+    {
+      "bytes": 1627,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281209/results/R2/M0/seed_23/model.pt",
+      "role": "checkpoint",
+      "sha256": "74f0586e1c4c8f021c5cf4e55ad892de1e2caa94031adf66d70a2e1c2dad5345"
+    },
+    {
+      "bytes": 1543,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281209/results/R2/M0/seed_23/train_summary.json",
+      "role": "record",
+      "sha256": "2cb6c2ad351baac6c9f53d194fd286cfa9ff6301d22eec7a85006d0639b9cae9"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281209/results/R2/M2/seed_11/model.pt",
+      "role": "checkpoint",
+      "sha256": "420961202626ce673e98c911f57869181f013c23b486710b24ca7a8f9629e6ca"
+    },
+    {
+      "bytes": 1547,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281209/results/R2/M2/seed_11/train_summary.json",
+      "role": "record",
+      "sha256": "5c97aad3318abef140497e8d3c7fde845af73c4c1e4c0ffc16c10c58c569338f"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281209/results/R2/M2/seed_23/model.pt",
+      "role": "checkpoint",
+      "sha256": "8301b5642173148c8f4a19a9fb564bcfc5fe0cde85773d8d4a1a28c47433ec7e"
+    },
+    {
+      "bytes": 1546,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281209/results/R2/M2/seed_23/train_summary.json",
+      "role": "record",
+      "sha256": "c98c0e87099d9fd177afcecbcdcdb1a4a6ba0db938da0567b8ccf50e60850b52"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281209/results/R2/M4/seed_11/model.pt",
+      "role": "checkpoint",
+      "sha256": "2e6240aa84924f13670ffc90fccb59f7761d8399e65c7446bd12fca59d9a98a1"
+    },
+    {
+      "bytes": 1675,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281209/results/R2/M4/seed_11/train_summary.json",
+      "role": "record",
+      "sha256": "8f9ff1e124847d9f8cdfa35e71abac6977da481b166396a91d09e479df06c379"
+    },
+    {
+      "bytes": 4279,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281209/results/R2/M4/seed_23/model.pt",
+      "role": "checkpoint",
+      "sha256": "5408f1d0fd7f48599846cbf634765fbe979e92591604dafe0e78cf24641e8a42"
+    },
+    {
+      "bytes": 1677,
+      "experiment": "graph15",
+      "path": "external_bench/graph_replication15/draws/281209/results/R2/M4/seed_23/train_summary.json",
+      "role": "record",
+      "sha256": "53d21abb1ccef0c773ab2ade685bd4cfc8238777aa112d2cdc8edcd287e9a39b"
+    },
+    {
+      "bytes": 18481,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1501_11_correct_form_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "d512043ebc554caf17e5a879eba626ea2756c5f59a7c3a093281296e4ba9bbd8"
+    },
+    {
+      "bytes": 18440,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1501_11_correct_form_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "7fbdfccc0c7bfb191e88d439cd939c860ae4012c29729b3b4f4642dbcd900043"
+    },
+    {
+      "bytes": 18522,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1501_11_correct_form_test.npz",
+      "role": "dataset",
+      "sha256": "0ad5d9cd2cecd4810b0f796b1fbcc302b34ed4b41c795cbf6cdf9c8269082534"
+    },
+    {
+      "bytes": 18493,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1501_11_hybrid_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "961ecee44597d87a1f02e310ce5777dfe96a590b746cb96e05d2a2e23381bee7"
+    },
+    {
+      "bytes": 18464,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1501_11_hybrid_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "17ef800678c365a6087024e0692e26ea84c83b5822a187ba9642b657afce1986"
+    },
+    {
+      "bytes": 18480,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1501_11_hybrid_orth_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "f590ab4763f1a0ae34a360bb9afd67b5bbed7e9c2a4cf1bac9c90ad4e00a7a71"
+    },
+    {
+      "bytes": 18457,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1501_11_hybrid_orth_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "6a3814fed6ae8fd56b5354784df8f34bf87515b3bb6f90c6911f589a3e75485f"
+    },
+    {
+      "bytes": 18520,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1501_11_hybrid_orth_test.npz",
+      "role": "dataset",
+      "sha256": "3acff8e8ed6eee0a0b1677ea52af3acdcbb1e59e3810c7d2daba1a5e2222fbd4"
+    },
+    {
+      "bytes": 18526,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1501_11_hybrid_test.npz",
+      "role": "dataset",
+      "sha256": "211e1169b445b46343df42deb3e91f69a371d8d542a3b94432b72bfde08d4212"
+    },
+    {
+      "bytes": 18469,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1501_23_correct_form_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "2a3795d4024c40cd902bb796e616b382d473155f8f71627eb2daec1f34c75dcd"
+    },
+    {
+      "bytes": 18442,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1501_23_correct_form_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "8891ae16be0e4d2e10125d2100e8b7c2a258b1c303c4df376689deb765c28e40"
+    },
+    {
+      "bytes": 18523,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1501_23_correct_form_test.npz",
+      "role": "dataset",
+      "sha256": "82ba8443ec20c3831012eab2ec9f947aa956d05a4a3aa6c3319bf7b5f5c0d659"
+    },
+    {
+      "bytes": 18494,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1501_23_hybrid_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "6ac6f0623f8894b1d27581ded5925d06e062743b3dac155875983211265ecde1"
+    },
+    {
+      "bytes": 18463,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1501_23_hybrid_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "413db61489f2ae15a6972b5ffed95bc668756389fa5815f00ee1842fca548a05"
+    },
+    {
+      "bytes": 18492,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1501_23_hybrid_orth_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "fa2230eee1b58ef508df3da5eb76d6d45467acd42c17e5c3b5a51fc4227c7026"
+    },
+    {
+      "bytes": 18466,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1501_23_hybrid_orth_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "17a8adf5cba1d4fa15757ddefa1d2588462f408f14b70c78d718eea76f3eb489"
+    },
+    {
+      "bytes": 18525,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1501_23_hybrid_orth_test.npz",
+      "role": "dataset",
+      "sha256": "e793b678f687800647bb9f611d5c741f6db1c598aa1c12726760a801e5ae47ca"
+    },
+    {
+      "bytes": 18531,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1501_23_hybrid_test.npz",
+      "role": "dataset",
+      "sha256": "a22b8a378c2708565d8b9c02c41110f32fd74ff37d6139c88e12d61680950e2d"
+    },
+    {
+      "bytes": 18472,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1502_11_correct_form_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "aac0d17ae5ff82cd648899e880bf211183b9b85fe1bbf19149a930eed8409e7b"
+    },
+    {
+      "bytes": 18463,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1502_11_correct_form_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "c09d3d2f918e5cee3318e5c0fc7aadfd726163e8d475bfd6efe2f6df53fcf70f"
+    },
+    {
+      "bytes": 18444,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1502_11_correct_form_test.npz",
+      "role": "dataset",
+      "sha256": "49615649503bb16b4fffb35ebb30066760efebf4d6de894bc26c68f4c63184de"
+    },
+    {
+      "bytes": 18475,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1502_11_hybrid_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "e4a13935becda14174e13eb3d2c34c4f30ef1a3f39e0b2a3fed3ace257622d0c"
+    },
+    {
+      "bytes": 18452,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1502_11_hybrid_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "e46ac78f3b97b15b75798cb30c0fe09494f0145f74f402e66c60a73dd55cab8a"
+    },
+    {
+      "bytes": 18477,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1502_11_hybrid_orth_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "05908155baf17c89cbe04748b5ca726d73ea314fde2b1aa837b1369c636ba07f"
+    },
+    {
+      "bytes": 18452,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1502_11_hybrid_orth_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "21c25596b887bdeffc0cd7064bde4bbcfafa6672e928ffd014de7a7a6c3dd38a"
+    },
+    {
+      "bytes": 18450,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1502_11_hybrid_orth_test.npz",
+      "role": "dataset",
+      "sha256": "aa7476ad390cffb97296a2b1fc76a98cec1570d598be823a41b24abc8878ee6b"
+    },
+    {
+      "bytes": 18461,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1502_11_hybrid_test.npz",
+      "role": "dataset",
+      "sha256": "24d21d16df19fc61a3d8c3beb48330729e7c6935f4999c7275169323d19b315d"
+    },
+    {
+      "bytes": 18471,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1502_23_correct_form_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "ba63919d994700c0ab183a44f3868448e4751874de4d08cab6d67939ffd51168"
+    },
+    {
+      "bytes": 18475,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1502_23_correct_form_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "d85903620cd68f742022fb356d90f0ff52fa7d5db90690e7d7d0aa5e92ec330b"
+    },
+    {
+      "bytes": 18452,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1502_23_correct_form_test.npz",
+      "role": "dataset",
+      "sha256": "b7d3e02b1e4e3237d55f7d3b1d2d51b3bc87afaef57396d226528cf3d828e5ec"
+    },
+    {
+      "bytes": 18478,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1502_23_hybrid_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "7fbbc8d7b4b771d2194c02a872ff750dde902fd009823cf1d51fecda2973e803"
+    },
+    {
+      "bytes": 18467,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1502_23_hybrid_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "fb47f429e918d4af7668d4e09263a4f426a96fab0e0f94d52313081766b5dc15"
+    },
+    {
+      "bytes": 18486,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1502_23_hybrid_orth_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "81ab16cbe82d5c4797c1636c40823b9f80fa3b811b9ff9ceb6c0f9de5cd2d87c"
+    },
+    {
+      "bytes": 18446,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1502_23_hybrid_orth_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "4152d5845f8ed124cdb877d7fff9b2d01d881735586498ebffef52a7dfc44458"
+    },
+    {
+      "bytes": 18457,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1502_23_hybrid_orth_test.npz",
+      "role": "dataset",
+      "sha256": "ccfc2fc12d514f0156d343c05601b457c3ac26e459ea362aae7252f29b3d1748"
+    },
+    {
+      "bytes": 18448,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1502_23_hybrid_test.npz",
+      "role": "dataset",
+      "sha256": "9124e6064592f140b97ba9852d293784d7ea8975873c90fdb7f0283afaf29ec8"
+    },
+    {
+      "bytes": 18452,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1503_11_correct_form_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "86cfb37286237c7be77bfe15ac409e599db40a9756cab9b6c36a76b8c7ffda34"
+    },
+    {
+      "bytes": 18392,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1503_11_correct_form_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "025ce22c5a8d6f91dfd1b6f5ce4130d54b8c76ac37a05be5aa745ec239961995"
+    },
+    {
+      "bytes": 18453,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1503_11_correct_form_test.npz",
+      "role": "dataset",
+      "sha256": "b3ba73ac94442b29f8e68dd87913e2ca82df41a0815a38f71222593248829a85"
+    },
+    {
+      "bytes": 18473,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1503_11_hybrid_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "3dd5048728c84918ccb34ff996df6eb30183ef4a1afa5a39f9ffedf7012deb67"
+    },
+    {
+      "bytes": 18390,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1503_11_hybrid_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "4f4794ae76a55d1fa6db032a9f67c4da2fdcb742d01f12e024843a76542e5a3c"
+    },
+    {
+      "bytes": 18477,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1503_11_hybrid_orth_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "bf105f7a1e393d80afabe61507d74308e09c3eb5a2f3a450637d25ec3e02700f"
+    },
+    {
+      "bytes": 18388,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1503_11_hybrid_orth_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "e1a007021e4437cb792dc43c79efc178c199455c9a82f333e933da1630e34b41"
+    },
+    {
+      "bytes": 18448,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1503_11_hybrid_orth_test.npz",
+      "role": "dataset",
+      "sha256": "6a2659e39316451526be6235a379e9459b3d38a406340db8ef25b448d576225b"
+    },
+    {
+      "bytes": 18449,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1503_11_hybrid_test.npz",
+      "role": "dataset",
+      "sha256": "b709a74846bc1b0141dc341dc39603954796e748376d32ef5987d7469fbaacba"
+    },
+    {
+      "bytes": 18457,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1503_23_correct_form_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "753033be9c77545d89d2d1a009c59a274364e772f9c0af9939bc61f1c3c3a40d"
+    },
+    {
+      "bytes": 18386,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1503_23_correct_form_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "2523e61ab1532602bd36c59bf9214c2f7fea964362bf7147d6b10e28e6a0aa91"
+    },
+    {
+      "bytes": 18460,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1503_23_correct_form_test.npz",
+      "role": "dataset",
+      "sha256": "ecaefcf2a575317bfcde70a00008e414f38435824a4aa559f370552aeb4c5620"
+    },
+    {
+      "bytes": 18471,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1503_23_hybrid_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "a8f5d3c226cb41964175ea32038cb371408e6ecb3d1e06b39cea64a0b1399cd4"
+    },
+    {
+      "bytes": 18399,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1503_23_hybrid_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "9cb808d696872c12a942f351ba4d9d915bcd2356c160b7a65668506485ea1607"
+    },
+    {
+      "bytes": 18462,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1503_23_hybrid_orth_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "7f4ac556ff4776590e08cdee3c905628536f09a14d7735ec4851073209fdade3"
+    },
+    {
+      "bytes": 18385,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1503_23_hybrid_orth_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "fd9eb46d301b838bbd4217d9b3a799c89ed7a280eaa19fe94a61c27dd487e100"
+    },
+    {
+      "bytes": 18456,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1503_23_hybrid_orth_test.npz",
+      "role": "dataset",
+      "sha256": "df20b8117890239654c83e18d3d6044296950ee4f3ae4d21589c7c042c4d1c97"
+    },
+    {
+      "bytes": 18451,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1503_23_hybrid_test.npz",
+      "role": "dataset",
+      "sha256": "67ddbf14501e9f7551def464478336a1fe8cb12251667c10b8cb364afaa6e3dc"
+    },
+    {
+      "bytes": 18435,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1504_11_correct_form_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "6a5fc01cff11d34053432b7fa3db683cd7402cf59645918a10ffcf3495903f99"
+    },
+    {
+      "bytes": 18502,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1504_11_correct_form_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "af9623852e8f64ceb5cbae3b3b0e7cc9394d53d7bea15d6b3ba2cbca2cc6cafb"
+    },
+    {
+      "bytes": 18474,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1504_11_correct_form_test.npz",
+      "role": "dataset",
+      "sha256": "8cc110d015b3a682d863032a8a5c445f201b185a166af579d841699a1f556401"
+    },
+    {
+      "bytes": 18454,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1504_11_hybrid_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "e3df08b41504e9e077c32837399c9c94efd879a20a77afaabdfb83012a46d164"
+    },
+    {
+      "bytes": 18507,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1504_11_hybrid_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "35102918530210920925b5b32280fb55682a09738726684e1985c83a13d3e721"
+    },
+    {
+      "bytes": 18448,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1504_11_hybrid_orth_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "273abb643eda6c45f35a57bd63e44e3ecabeab3d664eeebb66e82770b608bb24"
+    },
+    {
+      "bytes": 18502,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1504_11_hybrid_orth_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "63f7122528b630afeade39cd44da4d61ef55d9f766956e5f0d33a52ff46e5fd2"
+    },
+    {
+      "bytes": 18466,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1504_11_hybrid_orth_test.npz",
+      "role": "dataset",
+      "sha256": "e4b484682478ea7a6f0a9face3568b304b57600fd4284babe0a93def7dc56bca"
+    },
+    {
+      "bytes": 18459,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1504_11_hybrid_test.npz",
+      "role": "dataset",
+      "sha256": "54ab8c3d3dc14dc479d68fa6764d1199a0df1cec64c9bef062ff30d83aaf5fd5"
+    },
+    {
+      "bytes": 18437,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1504_23_correct_form_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "85865633bff19cdac49549be8687ddbef98e96f9f294cf7284cb2340b9d40af2"
+    },
+    {
+      "bytes": 18508,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1504_23_correct_form_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "d9924b80c761816dda7c092cc89716906bd2a4415a948affed738bddf7922232"
+    },
+    {
+      "bytes": 18470,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1504_23_correct_form_test.npz",
+      "role": "dataset",
+      "sha256": "10c017c27927b162c5406d2f66a25afd88fb0370cb57ebbee8a6501ae0141580"
+    },
+    {
+      "bytes": 18450,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1504_23_hybrid_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "35ef722dde7c5493b5d482bed482d5edcc1a75385a9e7fd12ee3655a73abe6c1"
+    },
+    {
+      "bytes": 18490,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1504_23_hybrid_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "f2e4f83813adfdbd4e1722e4d6275ba175b61262e3f295b503118f165f51a72f"
+    },
+    {
+      "bytes": 18448,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1504_23_hybrid_orth_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "8955e859a57b8ed0f0987ba7ae215c53568e850cb079b6326eff37da45efd058"
+    },
+    {
+      "bytes": 18512,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1504_23_hybrid_orth_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "94c071d1022447575fa832a4c7fd69b3551680635a0411938ba68705db5d8cf5"
+    },
+    {
+      "bytes": 18477,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1504_23_hybrid_orth_test.npz",
+      "role": "dataset",
+      "sha256": "dc06201f35bff7a25c0854aa46161fc42538c311390a0e21e6b8d45a0471fb61"
+    },
+    {
+      "bytes": 18480,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1504_23_hybrid_test.npz",
+      "role": "dataset",
+      "sha256": "1d4f7978b4eabc403fe55e3ef8019e8cbccee8489f22c539511453c53b9a3198"
+    },
+    {
+      "bytes": 18453,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1505_11_correct_form_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "035aa926cc8271941c0a8a71eb1ae5f535eb1044404ff8e4d4ef7e3a6cb99818"
+    },
+    {
+      "bytes": 18448,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1505_11_correct_form_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "36fd147bc0cf0c96b3deae308d4915de3478fb20886708ee59abe869e85f2b5c"
+    },
+    {
+      "bytes": 18540,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1505_11_correct_form_test.npz",
+      "role": "dataset",
+      "sha256": "8794419ae9634cbd86514698eaaa5e8626db98b5f2c85496856a85ad279d145a"
+    },
+    {
+      "bytes": 18465,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1505_11_hybrid_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "1dfc2be361150787e0bade43ea04840eb614ff3af2e174bb3f82c5a1ef17e7ec"
+    },
+    {
+      "bytes": 18428,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1505_11_hybrid_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "72fef7cf2d721d88cf476a93c1f17c058bcae6ba73a52735c94ab2780a28c5d1"
+    },
+    {
+      "bytes": 18455,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1505_11_hybrid_orth_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "6e384fffa65ef4b116dfdc6564639ee3ce242a02b06ed772006322a1e39f33ba"
+    },
+    {
+      "bytes": 18446,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1505_11_hybrid_orth_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "adf8ffa54a26ce9afd704eb31389e735e9e7a13486df5dd41db93e306f8321ba"
+    },
+    {
+      "bytes": 18542,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1505_11_hybrid_orth_test.npz",
+      "role": "dataset",
+      "sha256": "d16a01ac6643d10d84e2c7fd15983aaeb1f4c056a79578bf6d9f0e3ece0662f2"
+    },
+    {
+      "bytes": 18555,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1505_11_hybrid_test.npz",
+      "role": "dataset",
+      "sha256": "ad439eb17403f8893ea2dde15d78325df1e1cc7941259ae24ad0e22674fab3a1"
+    },
+    {
+      "bytes": 18453,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1505_23_correct_form_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "d9eec7f560ade111a2bc22ee2b8c2d50676a1f29dee196c04a76045432b199e7"
+    },
+    {
+      "bytes": 18418,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1505_23_correct_form_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "936fbd4bff3dfab87b2926fe17df9adec0180f60a48985f25bdc66990a37c84b"
+    },
+    {
+      "bytes": 18535,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1505_23_correct_form_test.npz",
+      "role": "dataset",
+      "sha256": "f7b8ce88697b6a0e6099e8aed810dd5b6b18a292d9c2fdb73ac1706f980bfd9a"
+    },
+    {
+      "bytes": 18457,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1505_23_hybrid_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "3c85d1c276529769f474b5302dd0e5f95cd7c43fbf6f7e9f159228cf058cfd89"
+    },
+    {
+      "bytes": 18434,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1505_23_hybrid_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "9bd11a5df40f1d4259e908cada810da38baa46db2ecebeab6595306ef1571293"
+    },
+    {
+      "bytes": 18452,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1505_23_hybrid_orth_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "4f3eac2babf5c4cbbf331578b4240c3403b4e332fc6d633b1a11dde010461160"
+    },
+    {
+      "bytes": 18423,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1505_23_hybrid_orth_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "adbbe28252bd37939e7c258bee6adb23c901263574d91a341f84d4bb72c919b5"
+    },
+    {
+      "bytes": 18537,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1505_23_hybrid_orth_test.npz",
+      "role": "dataset",
+      "sha256": "bd2097cc549e1114e1eb75272e5fba7696c04273bb8c4cf715dad6b336217205"
+    },
+    {
+      "bytes": 18556,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1505_23_hybrid_test.npz",
+      "role": "dataset",
+      "sha256": "df473682e0f7a6842eb42755bf0b9ef226ea18bb94d40a1bd21590ba0f945dea"
+    },
+    {
+      "bytes": 18475,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1506_11_correct_form_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "9d9769d73df51e1cbfd60d9272db30adfa7e76ac46cf9427136d2a1b1d5cd4a3"
+    },
+    {
+      "bytes": 18501,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1506_11_correct_form_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "23c1035a8274b1161e017cc9a9435a5aed27bd51c8ce2ab0c82b871f2662c3bf"
+    },
+    {
+      "bytes": 18490,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1506_11_correct_form_test.npz",
+      "role": "dataset",
+      "sha256": "d87b1e6ee2745794cf5c4435b8f789c5ef184b0add28cf9e079641ac7bca176e"
+    },
+    {
+      "bytes": 18492,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1506_11_hybrid_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "d00a8652e48f1bd945bed849e734dbe8e332aa16026e6c047a98b408bbbbba3e"
+    },
+    {
+      "bytes": 18525,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1506_11_hybrid_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "61fae5e4662e43d039730f19e86f538f98b7cb75a9409f114938ff3ae5940e50"
+    },
+    {
+      "bytes": 18485,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1506_11_hybrid_orth_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "81062323bc5b398708cdce36aa2ae33561ed9652b2e0596286c20e6bab969ffa"
+    },
+    {
+      "bytes": 18523,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1506_11_hybrid_orth_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "509563050148af97f51e24b39db718a6496e8437a27e928a839c6ad8fd604554"
+    },
+    {
+      "bytes": 18477,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1506_11_hybrid_orth_test.npz",
+      "role": "dataset",
+      "sha256": "5658800e10ab05ac705991408337259838b3f1bd03586227b14b2f779b99d7c0"
+    },
+    {
+      "bytes": 18471,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1506_11_hybrid_test.npz",
+      "role": "dataset",
+      "sha256": "430db6d1cd9df1309436ff008d79d178286bb8381c1c422f9349b1765df1d998"
+    },
+    {
+      "bytes": 18476,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1506_23_correct_form_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "f1ccdbd5726d96940843b4dd611a8f7952d058fe03b5d50ac7e6ff3ee828b694"
+    },
+    {
+      "bytes": 18522,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1506_23_correct_form_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "bdf9aecba91239ce7ddb97d7e9bef65fe1b3e6eb69b319ebb691a37359f9a386"
+    },
+    {
+      "bytes": 18488,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1506_23_correct_form_test.npz",
+      "role": "dataset",
+      "sha256": "d029a143fccf63e6847b0d1ba567e11d99d0c81de80199135c9dedfcd793ef44"
+    },
+    {
+      "bytes": 18488,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1506_23_hybrid_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "392c77df07edab4e487d34fc192339422d25c6d20bb5e011e6c84f8958078dc4"
+    },
+    {
+      "bytes": 18536,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1506_23_hybrid_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "5c3453b165e5ba126b7c4276b6060640472ac887afdab7dea5e494267e5f840d"
+    },
+    {
+      "bytes": 18485,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1506_23_hybrid_orth_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "51e1825a3a74d214517ebc3af9e101a98970c530a226bed5fa814f8ec917cb1a"
+    },
+    {
+      "bytes": 18527,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1506_23_hybrid_orth_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "92bfe24078664f1d784c22756dbda91922d9b61c62b1257375c740d541a2590b"
+    },
+    {
+      "bytes": 18466,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1506_23_hybrid_orth_test.npz",
+      "role": "dataset",
+      "sha256": "bb933348b6750e621163d161c21704dd0923dd360e657800e713be2d72f7d1df"
+    },
+    {
+      "bytes": 18473,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1506_23_hybrid_test.npz",
+      "role": "dataset",
+      "sha256": "efb90be4b0bc853d9f52a717d14d5084c30498dd63cad4ecd389d07a9a343194"
+    },
+    {
+      "bytes": 18467,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1507_11_correct_form_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "5fd74debf3c8ca2e5e03b5ec23b5004e55bb926956afedde759282ded76ab225"
+    },
+    {
+      "bytes": 18433,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1507_11_correct_form_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "b624a734eff396f94d04aaba1d8cad0a65e6d994c504dbeb5fd604688aef8026"
+    },
+    {
+      "bytes": 18537,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1507_11_correct_form_test.npz",
+      "role": "dataset",
+      "sha256": "4a394b82fdecca960f5f645a94d92474d00e6c09eeb5fb37d09ef68564f2db28"
+    },
+    {
+      "bytes": 18484,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1507_11_hybrid_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "bced2f5935a9d4a1099026a7d701038a022e9b080db330b3a03302841ab92f57"
+    },
+    {
+      "bytes": 18459,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1507_11_hybrid_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "c6134712e228a446d035c66d71f1ec8e5569f6b90ddcb0046876bcd07d1dcf7d"
+    },
+    {
+      "bytes": 18479,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1507_11_hybrid_orth_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "1db6563b7f698e6b3bf4a9a2ddb979759d9e8d799f9504f8c48f758aff2ba998"
+    },
+    {
+      "bytes": 18461,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1507_11_hybrid_orth_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "22f62adaf976166c393643a7b96e52d7d21da293cfc86df4d9be3b9de69d083b"
+    },
+    {
+      "bytes": 18543,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1507_11_hybrid_orth_test.npz",
+      "role": "dataset",
+      "sha256": "44cc546afffbaf8fc1bee60d2e1f968f0a8091957dea042def3f3117efcae447"
+    },
+    {
+      "bytes": 18543,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1507_11_hybrid_test.npz",
+      "role": "dataset",
+      "sha256": "71b8d2a2f86d62d86c35da856e16865de24d571a35b396cb9ae6ffdc75f6b3b7"
+    },
+    {
+      "bytes": 18471,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1507_23_correct_form_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "6b5a42ca7a9407e76d295cd5bdb085f92f2ffd8fefeff05c40eb030ddd50dbc1"
+    },
+    {
+      "bytes": 18442,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1507_23_correct_form_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "940b61c2ba15dee5b9078a5b0e96ef7e9fee900d0a686df80ed4c9c72bc112b1"
+    },
+    {
+      "bytes": 18534,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1507_23_correct_form_test.npz",
+      "role": "dataset",
+      "sha256": "3554b7a41d6db36e2fee831123e03b1c5f7aae651e37c70c6f865c9152cbb652"
+    },
+    {
+      "bytes": 18487,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1507_23_hybrid_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "57519ceb9faca511480ee95b19e90c4bd7a62b76fe6282eac0d289cd32bbd46b"
+    },
+    {
+      "bytes": 18444,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1507_23_hybrid_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "3165252eea686edcd44932f47c5b15aa29dc8875054308d0bf30af7fb0b2717e"
+    },
+    {
+      "bytes": 18465,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1507_23_hybrid_orth_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "1aa46ef4065ea16339f26c31d56ea1548d6dd701837ea4d13fddff75ac9aa961"
+    },
+    {
+      "bytes": 18461,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1507_23_hybrid_orth_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "49d8f7aae4c920d429fb0089d62844e703ef15aaad5e7ef44cc0a3d5eae73535"
+    },
+    {
+      "bytes": 18536,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1507_23_hybrid_orth_test.npz",
+      "role": "dataset",
+      "sha256": "1339a395863c64ec3a977e9bfadeec06a573833bd9ba6291a7c67ff58d958ff2"
+    },
+    {
+      "bytes": 18545,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1507_23_hybrid_test.npz",
+      "role": "dataset",
+      "sha256": "527c52e29e90efd9dbb3384668b43e144d0ae1465be60eb6f21a1c493a8e7c64"
+    },
+    {
+      "bytes": 18496,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1508_11_correct_form_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "63a02261db024436bac7516fc72d5cb894a12a8fda650e7e6674fb1245b45279"
+    },
+    {
+      "bytes": 18479,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1508_11_correct_form_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "82a96eb8f2285a4fec300ecec65797c9c24ae48e8658d69a2a009adee4b4bfc0"
+    },
+    {
+      "bytes": 18474,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1508_11_correct_form_test.npz",
+      "role": "dataset",
+      "sha256": "8c36179d68503a39e0428929e2d6b5e159499a79b3e7f47153dc61abe1a27c7b"
+    },
+    {
+      "bytes": 18481,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1508_11_hybrid_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "742bf5d4d6ae28091d401d4960636f912cb104ffc5f0b685a50d75a9886a238c"
+    },
+    {
+      "bytes": 18477,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1508_11_hybrid_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "743c0cd3522da7cd8419800eb223302aa82fd9ac775cadfcede78f1ba171166d"
+    },
+    {
+      "bytes": 18490,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1508_11_hybrid_orth_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "19ab1bab8d59c88b95212d86bf645b047fb03ce4f0edf0bbe0b14e3c625a30ce"
+    },
+    {
+      "bytes": 18485,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1508_11_hybrid_orth_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "7c20cfd74526209d7ebec1cc5bf09b6ac7f5c7bdae54d805d923b4c626eeeac6"
+    },
+    {
+      "bytes": 18466,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1508_11_hybrid_orth_test.npz",
+      "role": "dataset",
+      "sha256": "1f37cdda7aade178efb128992b6113836d96422b8dcfc29cdb5a37f615ae8a44"
+    },
+    {
+      "bytes": 18486,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1508_11_hybrid_test.npz",
+      "role": "dataset",
+      "sha256": "801c3855cb665e847a27083b1ca2bb401d3d3e4a0f9faadb778fac9645d36da7"
+    },
+    {
+      "bytes": 18501,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1508_23_correct_form_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "e2d2b6ee47f3e17556995765b80ddcc169a45bcd1b5e5f58d29249e1b4b15490"
+    },
+    {
+      "bytes": 18478,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1508_23_correct_form_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "9e7e53df439238dc59fe00080168ac53cf29ef459339cf57ba1d7143eff8ec21"
+    },
+    {
+      "bytes": 18474,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1508_23_correct_form_test.npz",
+      "role": "dataset",
+      "sha256": "8f19f6fdb352079cd7ef9184e8654f6da15e8365f7167f84a0d444ddfff8a9ae"
+    },
+    {
+      "bytes": 18478,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1508_23_hybrid_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "75031d20d9cf67e6a37ceabc9aee6bdd865a169bcee5a4a2955944a0e0b64775"
+    },
+    {
+      "bytes": 18467,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1508_23_hybrid_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "eac94715f8f81bf5f8c3995da5c86c82b3e93bb6fb73a438c05beb98d3806801"
+    },
+    {
+      "bytes": 18491,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1508_23_hybrid_orth_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "a76a36ae4532e7bcf60fa85533a9b5c574cbfb3c63798b35342e7471aab26922"
+    },
+    {
+      "bytes": 18479,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1508_23_hybrid_orth_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "418a6f6d9fb29b262cafe97f1bb4826cf99be3d12d270113d1d31bb2b1e5c4b9"
+    },
+    {
+      "bytes": 18464,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1508_23_hybrid_orth_test.npz",
+      "role": "dataset",
+      "sha256": "f0f4bd6acf6666cd6be20ef63af17201cb16f2395208fbcf469711652e34d227"
+    },
+    {
+      "bytes": 18471,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1508_23_hybrid_test.npz",
+      "role": "dataset",
+      "sha256": "b42a1a8a5762ce1cc51a4111aff024cd849c64e3a93b5e26f0511ebe4bfd084d"
+    },
+    {
+      "bytes": 18438,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1509_11_correct_form_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "7fc4e0fef226b53616275837f8b0b80ace4dd77834a10ff4360aefdcda37bd38"
+    },
+    {
+      "bytes": 18463,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1509_11_correct_form_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "04fd9f7ad494bf0924b2fcee5e356156df70390ffc29dc86400057ee8a07a9c7"
+    },
+    {
+      "bytes": 18527,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1509_11_correct_form_test.npz",
+      "role": "dataset",
+      "sha256": "905dcd363b2cb84309bedce02775714b7d52895936533ba3b1336ff21170d860"
+    },
+    {
+      "bytes": 18456,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1509_11_hybrid_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "03dbcc44ca1c96ff0e0bb1c9b0045735d720937c36118bca17795d92cbe761e6"
+    },
+    {
+      "bytes": 18483,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1509_11_hybrid_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "7b23b18e10a120a9b51bee7fb111ab209362265d3e7f654f5c2962f7bb5d5764"
+    },
+    {
+      "bytes": 18451,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1509_11_hybrid_orth_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "c769acf434e7cb5de679f97315f034005fa84813023bcf4e5647f7cd81647392"
+    },
+    {
+      "bytes": 18476,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1509_11_hybrid_orth_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "0282903e8d67cdcf1ad79076daf769734a842d23c4f9ad522755572b2d6fc944"
+    },
+    {
+      "bytes": 18520,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1509_11_hybrid_orth_test.npz",
+      "role": "dataset",
+      "sha256": "bb1b491307e5e1b8a59f4525034272bff1b2b5382157e75b2c7cf691942ea1cb"
+    },
+    {
+      "bytes": 18516,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1509_11_hybrid_test.npz",
+      "role": "dataset",
+      "sha256": "d6e9f4704905a6704aca93d3066cd5383d9d7234297fc3e1adb2352d0192c854"
+    },
+    {
+      "bytes": 18440,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1509_23_correct_form_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "824ef91a3b7c9262e771bbadc36db5dedc23a18eed079f0784acc5adceaf3b01"
+    },
+    {
+      "bytes": 18474,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1509_23_correct_form_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "21932d50c18c27191efb5ec78fb2947a611c637d2e54a53db205797472abb1f7"
+    },
+    {
+      "bytes": 18527,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1509_23_correct_form_test.npz",
+      "role": "dataset",
+      "sha256": "1ee9213169d43016b72cde2a96b7a247a9aca7c737e7470a85fe772114be61ec"
+    },
+    {
+      "bytes": 18434,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1509_23_hybrid_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "960dcf62dcdc4f55018378674b69ba83c619c17754d51040b91b65e127051aec"
+    },
+    {
+      "bytes": 18487,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1509_23_hybrid_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "3ecc92bcf8f9d61324cbc9f2a4cd43fa85dc9c61bf8814c234205a848b88cdf1"
+    },
+    {
+      "bytes": 18429,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1509_23_hybrid_orth_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "21f1840d180c6513f136bb5f5ac6ffbe09b8c4db4e85aad4acd6cbf550714c9a"
+    },
+    {
+      "bytes": 18481,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1509_23_hybrid_orth_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "9d0f9bbbad68a39ebe9814277fe4707cefd345b093f12dbd77785150847c1c95"
+    },
+    {
+      "bytes": 18531,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1509_23_hybrid_orth_test.npz",
+      "role": "dataset",
+      "sha256": "f4b970df0d6a01ae69fb44693a89bc9a9263077f2ff7890463cf20e68a72b265"
+    },
+    {
+      "bytes": 18523,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1509_23_hybrid_test.npz",
+      "role": "dataset",
+      "sha256": "5dd4e35cc93fb2089accbc32f457d1342490c57fbe704e6a066460654bbe7b9a"
+    },
+    {
+      "bytes": 18443,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1510_11_correct_form_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "5c6070ab76c53a75394d1a11c1766777fb0cb7c3ca277747215660d0a88f99cd"
+    },
+    {
+      "bytes": 18460,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1510_11_correct_form_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "16931f094e769bc2589cdaa6ada931fd891a968dcc016b39f9890d7e52e68282"
+    },
+    {
+      "bytes": 18559,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1510_11_correct_form_test.npz",
+      "role": "dataset",
+      "sha256": "cc52fbf31e74ec3874556b35fc9cfea958bbb295e71c14da48f3711b2eeeab8c"
+    },
+    {
+      "bytes": 18447,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1510_11_hybrid_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "18e29f1674c53f54130f15763154cfbb82a3b9140bd89ac7219aaabe9d8f6adc"
+    },
+    {
+      "bytes": 18458,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1510_11_hybrid_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "3c2f40bedac6662044177de887a2c1b740f5d780a765250411b9dc6945be285e"
+    },
+    {
+      "bytes": 18442,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1510_11_hybrid_orth_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "8e12310097eea4a0452b5e576ac511479abaabb9367d1055f73c1a6d4d670313"
+    },
+    {
+      "bytes": 18470,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1510_11_hybrid_orth_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "0c92db3894b36572f03459336139175477e0e0c731c7843a38b44c720b10b537"
+    },
+    {
+      "bytes": 18573,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1510_11_hybrid_orth_test.npz",
+      "role": "dataset",
+      "sha256": "72f231daf01dec67440621d56e794e187706cd04e53906fe7cf2e53d510e5cfe"
+    },
+    {
+      "bytes": 18573,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1510_11_hybrid_test.npz",
+      "role": "dataset",
+      "sha256": "a05bb54ec79367f9396adb983b231bfb4b80478b9a8d39c095e5dfed3e1b67ea"
+    },
+    {
+      "bytes": 18440,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1510_23_correct_form_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "8be71cc91d692b7e3a1009c794c48eaad187627e96ce7d014faec8c852cc0393"
+    },
+    {
+      "bytes": 18459,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1510_23_correct_form_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "347100d08725f97d06f2feb2fbcbd44a844bf55268b9e524bb47e7c8a3eadb2c"
+    },
+    {
+      "bytes": 18567,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1510_23_correct_form_test.npz",
+      "role": "dataset",
+      "sha256": "91d616bf0de8a26c7ab4f8205e0d3b47b42ab7755dc4702aaecfe9bf1f8f3bcd"
+    },
+    {
+      "bytes": 18438,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1510_23_hybrid_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "9887cd1c599794623dc89665611846e5e6483e5ac554d16f9e43445fc67b353d"
+    },
+    {
+      "bytes": 18460,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1510_23_hybrid_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "e002dc37bebb6a641a68433a5318d6abbbdc818754bde7533f523185b0fee4e7"
+    },
+    {
+      "bytes": 18452,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1510_23_hybrid_orth_ood_excitation.npz",
+      "role": "dataset",
+      "sha256": "f11d9810ce79ea5b9ac600e13fed3fd8fba70cf0f19b3c788c7c73510d10d819"
+    },
+    {
+      "bytes": 18464,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1510_23_hybrid_orth_ood_parameters.npz",
+      "role": "dataset",
+      "sha256": "02138aee6fd8eb487800cec786063671f52df10c803b70379f94834c501f5283"
+    },
+    {
+      "bytes": 18558,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1510_23_hybrid_orth_test.npz",
+      "role": "dataset",
+      "sha256": "3234ab32cd8740c6a0297438d6fb13633d6e1eb07f7ea1328a9e96f92befe5a2"
+    },
+    {
+      "bytes": 18558,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/1510_23_hybrid_test.npz",
+      "role": "dataset",
+      "sha256": "02eba94b5ef91595bf35f2052a92a9beeae169267352a8a66dc22642230ed4eb"
+    },
+    {
+      "bytes": 103350,
+      "experiment": "duffing_predictions",
+      "path": "evidence_release/phase14_predictions_v1/PREDICTION_EXPORT_MANIFEST.json",
+      "role": "record",
+      "sha256": "ca39194fe39482a3d6e1b110ecdca4813fae736d92f7c3a98aeaf3cfab753568"
+    }
+  ],
+  "checks": {
+    "duffing14": {
+      "audit_trajectories": 2100,
+      "dataset_split_files": 50,
+      "evaluation_records": 180,
+      "primary": {
+        "correct_form": 0.013043359573930501,
+        "hybrid": 0.02020147945731878,
+        "hybrid_orth": 0.016652875393629075
+      },
+      "protocol": "PHASE14_INDEPENDENT_DRAWS_V1",
+      "training_records": 60
+    },
+    "duffing_predictions": {
+      "exports": 180,
+      "status": "verified"
+    },
+    "graph15": {
+      "audit_trajectories": 1280,
+      "cross_solver_checks": 120,
+      "dataset_split_files": 60,
+      "evaluation_records": 240,
+      "max_cross_solver_abs_error": 5.786957379960711e-08,
+      "primary": {
+        "M0": 0.06630300227552652,
+        "M2": 0.03870028089731932,
+        "M4": 0.03872475940734148
+      },
+      "protocol": "GRAPH_REPLICATION15_V1",
+      "training_records": 60
+    }
+  },
+  "limitations": [
+    "Does not verify official external or physical data.",
+    "Recomputes aggregates and hashes; does not rerun model training."
+  ],
+  "schema_version": "1.0",
+  "source_scope": "local synthetic experiments only",
+  "status": "verified"
+}

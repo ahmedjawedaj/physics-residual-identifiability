@@ -1,0 +1,33 @@
+{
+  "protocol": "local source-equation nonzero initial-state test",
+  "not_official_stuttgart": true,
+  "prefix": 40,
+  "steps_ahead": 30,
+  "iterations": 85,
+  "substeps_fit": 2,
+  "substeps_eval": 4,
+  "state_prior": 1e-05,
+  "learning_rate": 0.3,
+  "metrics": {
+    "train": {
+      "inferred_state_forecast_rmse": 0.09773700684309006,
+      "zero_state_forecast_rmse": 0.16944190859794617,
+      "persistence_rmse": 0.5484169125556946,
+      "prefix_observation_fit_rmse": 0.0172172412276268,
+      "fit_loss_first": 0.07513918727636337,
+      "fit_loss_final": 0.0003232607850804925,
+      "initial_state_rmse_oracle_only": 0.39133184057589276,
+      "true_initial_state_oracle_forecast_rmse": 1.2387226888677105e-05
+    },
+    "test": {
+      "inferred_state_forecast_rmse": 0.08823026716709137,
+      "zero_state_forecast_rmse": 0.1795371174812317,
+      "persistence_rmse": 0.6347329616546631,
+      "prefix_observation_fit_rmse": 0.015716318041086197,
+      "fit_loss_first": 0.078060083091259,
+      "fit_loss_final": 0.00025202735560014844,
+      "initial_state_rmse_oracle_only": 0.36751398055040485,
+      "true_initial_state_oracle_forecast_rmse": 9.968780432245694e-06
+    }
+  }
+}

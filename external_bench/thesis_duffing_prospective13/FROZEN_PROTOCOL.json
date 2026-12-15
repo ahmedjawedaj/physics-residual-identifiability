@@ -1,0 +1,29 @@
+{
+  "id": "PHASE13_PROSPECTIVE_DUFFING_V1",
+  "dataset_seeds": [
+    1401,
+    1402,
+    1403,
+    1404,
+    1405
+  ],
+  "optimizer_seeds": [
+    11,
+    23
+  ],
+  "model_families": [
+    "hybrid",
+    "hybrid_orth",
+    "correct_form"
+  ],
+  "updates": 160,
+  "window": 10,
+  "batch": 32,
+  "n_anchor": 512,
+  "forecast": 35,
+  "initialization": "observed_noisy_state",
+  "training_inputs": "observed_state_and_external_force_ONLY",
+  "checkpoints_selected": "validation_window_MSE_only",
+  "dataset_source": "LOCAL_SYNTHETIC_DUFFING_NOT_OFFICIAL_STUTTGART",
+  "note": "No post-hoc hyperparameter selection on test sets. Entire result is confirmatory for this frozen configuration."
+}

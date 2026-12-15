@@ -1,0 +1,340 @@
+{
+  "source": "locally generated Duffing; no real-world external-data results",
+  "exploratory_original_draws": {
+    "test": {
+      "datasets": 5,
+      "alternative_mean": 0.017898623552173375,
+      "control_mean": 0.02143801301717758,
+      "mean_difference": -0.0035393894650042057,
+      "paired_dataset_differences": [
+        -0.005028396844863892,
+        -0.0020269230008125305,
+        -0.004897059872746468,
+        0.000623960979282856,
+        -0.006368528585880995
+      ],
+      "wins_lower_error": 4,
+      "relative_mean_improvement_pct": 16.50987646181672,
+      "exact_two_sided_signflip_p": 0.125,
+      "95pct_cluster_bootstrap_interval_for_mean_difference": [
+        -0.005538182146847248,
+        -0.0013047137297689914
+      ]
+    },
+    "ood_excitation": {
+      "datasets": 5,
+      "alternative_mean": 0.12531306147575377,
+      "control_mean": 0.15885021761059762,
+      "mean_difference": -0.03353715613484383,
+      "paired_dataset_differences": [
+        -0.048601265996694565,
+        -0.03412426635622978,
+        -0.022198088467121124,
+        -0.030553020536899567,
+        -0.032209139317274094
+      ],
+      "wins_lower_error": 5,
+      "relative_mean_improvement_pct": 21.1124395290765,
+      "exact_two_sided_signflip_p": 0.0625,
+      "95pct_cluster_bootstrap_interval_for_mean_difference": [
+        -0.04204441532492638,
+        -0.02658553421497345
+      ]
+    },
+    "ood_parameters": {
+      "datasets": 5,
+      "alternative_mean": 0.2398475468158722,
+      "control_mean": 0.27267365604639054,
+      "mean_difference": -0.03282610923051834,
+      "paired_dataset_differences": [
+        -0.04975344240665436,
+        -0.022735662758350372,
+        -0.021366804838180542,
+        -0.031350359320640564,
+        -0.03892427682876587
+      ],
+      "wins_lower_error": 5,
+      "relative_mean_improvement_pct": 12.038606775028383,
+      "exact_two_sided_signflip_p": 0.0625,
+      "95pct_cluster_bootstrap_interval_for_mean_difference": [
+        -0.04218405336141586,
+        -0.02391105890274048
+      ]
+    }
+  },
+  "prospective_frozen_draws": {
+    "test": {
+      "datasets": 5,
+      "alternative_mean": 0.016391705814749004,
+      "control_mean": 0.020814372319728137,
+      "mean_difference": -0.004422666504979134,
+      "paired_dataset_differences": [
+        -0.00478697195649147,
+        -0.003065451979637146,
+        -0.004387483932077885,
+        -0.005101524293422699,
+        -0.004771900363266468
+      ],
+      "wins_lower_error": 5,
+      "relative_mean_improvement_pct": 21.2481377629018,
+      "exact_two_sided_signflip_p": 0.0625,
+      "95pct_cluster_bootstrap_interval_for_mean_difference": [
+        -0.004909778572618961,
+        -0.0037370728328824042
+      ]
+    },
+    "ood_excitation": {
+      "datasets": 5,
+      "alternative_mean": 0.10698347091674805,
+      "control_mean": 0.14795845299959182,
+      "mean_difference": -0.04097498208284378,
+      "paired_dataset_differences": [
+        -0.03252377361059189,
+        -0.03726290166378021,
+        -0.0329129621386528,
+        -0.06482794508337975,
+        -0.037347327917814255
+      ],
+      "wins_lower_error": 5,
+      "relative_mean_improvement_pct": 27.693572926824807,
+      "exact_two_sided_signflip_p": 0.0625,
+      "95pct_cluster_bootstrap_interval_for_mean_difference": [
+        -0.05294882506132126,
+        -0.033566322177648544
+      ]
+    },
+    "ood_parameters": {
+      "datasets": 5,
+      "alternative_mean": 0.20096543431282043,
+      "control_mean": 0.23832423388957977,
+      "mean_difference": -0.03735879957675934,
+      "paired_dataset_differences": [
+        -0.020343661308288574,
+        -0.034547850489616394,
+        -0.03147973120212555,
+        -0.06816920638084412,
+        -0.03225354850292206
+      ],
+      "wins_lower_error": 5,
+      "relative_mean_improvement_pct": 15.6756192884977,
+      "exact_two_sided_signflip_p": 0.0625,
+      "95pct_cluster_bootstrap_interval_for_mean_difference": [
+        -0.05380294322967529,
+        -0.025411713123321533
+      ]
+    }
+  },
+  "prospective_orth_vs_correct_form": {
+    "test": {
+      "datasets": 5,
+      "alternative_mean": 0.016391705814749004,
+      "control_mean": 0.012674015946686268,
+      "mean_difference": 0.0037176898680627347,
+      "paired_dataset_differences": [
+        0.005501329433172941,
+        0.007678647059947252,
+        0.002302281092852354,
+        0.0008937688544392586,
+        0.002212422899901867
+      ],
+      "wins_lower_error": 0,
+      "relative_mean_improvement_pct": -29.333163881924573,
+      "exact_two_sided_signflip_p": 0.0625,
+      "95pct_cluster_bootstrap_interval_for_mean_difference": [
+        0.001702932920306921,
+        0.006149938702583313
+      ]
+    },
+    "ood_excitation": {
+      "datasets": 5,
+      "alternative_mean": 0.10698347091674805,
+      "control_mean": 0.042194046452641486,
+      "mean_difference": 0.06478942446410656,
+      "paired_dataset_differences": [
+        0.09435133077204227,
+        0.10023664124310017,
+        0.034896014258265495,
+        0.04067700728774071,
+        0.053786128759384155
+      ],
+      "wins_lower_error": 0,
+      "relative_mean_improvement_pct": -153.5511047437133,
+      "exact_two_sided_signflip_p": 0.0625,
+      "95pct_cluster_bootstrap_interval_for_mean_difference": [
+        0.04098643437027931,
+        0.0885924145579338
+      ]
+    },
+    "ood_parameters": {
+      "datasets": 5,
+      "alternative_mean": 0.20096543431282043,
+      "control_mean": 0.15612696409225463,
+      "mean_difference": 0.04483847022056579,
+      "paired_dataset_differences": [
+        0.06191214174032211,
+        0.08358986675739288,
+        0.01972678303718567,
+        0.017891980707645416,
+        0.0410715788602829
+      ],
+      "wins_lower_error": 0,
+      "relative_mean_improvement_pct": -28.71923532316365,
+      "exact_two_sided_signflip_p": 0.0625,
+      "95pct_cluster_bootstrap_interval_for_mean_difference": [
+        0.023261821269989012,
+        0.06648170500993729
+      ]
+    }
+  },
+  "prospective_k_estimates": {
+    "hybrid": 0.8641831576824188,
+    "hybrid_orth": 1.2871000051498414,
+    "correct_form": 1.17617928981781
+  },
+  "physical_k_true": 1.1,
+  "prospective_orthogonality_and_oracle_projection": [
+    {
+      "dataset_seed": 1401,
+      "optimizer_seed": 11,
+      "oracle_projection_k_on_measured_anchors": 1.3032706141471864,
+      "model_fitted_k": 1.3016389371153003,
+      "anchor_residual_orthogonality": 3.0902731484871993e-09
+    },
+    {
+      "dataset_seed": 1401,
+      "optimizer_seed": 23,
+      "oracle_projection_k_on_measured_anchors": 1.2942795217037202,
+      "model_fitted_k": 1.2803545222594945,
+      "anchor_residual_orthogonality": 1.1538460853444121e-08
+    },
+    {
+      "dataset_seed": 1402,
+      "optimizer_seed": 11,
+      "oracle_projection_k_on_measured_anchors": 1.3052630782127381,
+      "model_fitted_k": 1.2857283905950503,
+      "anchor_residual_orthogonality": 3.74962016991276e-09
+    },
+    {
+      "dataset_seed": 1402,
+      "optimizer_seed": 23,
+      "oracle_projection_k_on_measured_anchors": 1.2893716901540757,
+      "model_fitted_k": 1.2924532751701412,
+      "anchor_residual_orthogonality": 8.5025275708972e-09
+    },
+    {
+      "dataset_seed": 1403,
+      "optimizer_seed": 11,
+      "oracle_projection_k_on_measured_anchors": 1.3137711942195893,
+      "model_fitted_k": 1.3138126162633719,
+      "anchor_residual_orthogonality": -4.7192528995765315e-08
+    },
+    {
+      "dataset_seed": 1403,
+      "optimizer_seed": 23,
+      "oracle_projection_k_on_measured_anchors": 1.2789600849151612,
+      "model_fitted_k": 1.2388681764811533,
+      "anchor_residual_orthogonality": 0.0
+    },
+    {
+      "dataset_seed": 1404,
+      "optimizer_seed": 11,
+      "oracle_projection_k_on_measured_anchors": 1.3152664959430695,
+      "model_fitted_k": 1.3002298488924127,
+      "anchor_residual_orthogonality": -4.451507606972882e-08
+    },
+    {
+      "dataset_seed": 1404,
+      "optimizer_seed": 23,
+      "oracle_projection_k_on_measured_anchors": 1.3059410959482194,
+      "model_fitted_k": 1.3086471767621701,
+      "anchor_residual_orthogonality": -4.0532885492439163e-08
+    },
+    {
+      "dataset_seed": 1405,
+      "optimizer_seed": 11,
+      "oracle_projection_k_on_measured_anchors": 1.2974708735942841,
+      "model_fitted_k": 1.2456084210043967,
+      "anchor_residual_orthogonality": -7.391544598611688e-10
+    },
+    {
+      "dataset_seed": 1405,
+      "optimizer_seed": 23,
+      "oracle_projection_k_on_measured_anchors": 1.2880317181348802,
+      "model_fitted_k": 1.3036587656989678,
+      "anchor_residual_orthogonality": 0.0
+    }
+  ],
+  "historical_orthogonality_and_oracle_projection": [
+    {
+      "dataset_seed": 1301,
+      "optimizer_seed": 11,
+      "oracle_projection_k_on_measured_anchors": 1.296637198328972,
+      "model_fitted_k": 1.3004042737518242,
+      "anchor_residual_orthogonality": -8.722966349239414e-09
+    },
+    {
+      "dataset_seed": 1301,
+      "optimizer_seed": 23,
+      "oracle_projection_k_on_measured_anchors": 1.3187409102916718,
+      "model_fitted_k": 1.2920174392305308,
+      "anchor_residual_orthogonality": 6.887360681773202e-10
+    },
+    {
+      "dataset_seed": 1302,
+      "optimizer_seed": 11,
+      "oracle_projection_k_on_measured_anchors": 1.300486645102501,
+      "model_fitted_k": 1.2795378680791236,
+      "anchor_residual_orthogonality": 1.4729600872342985e-09
+    },
+    {
+      "dataset_seed": 1302,
+      "optimizer_seed": 23,
+      "oracle_projection_k_on_measured_anchors": 1.2804881542921067,
+      "model_fitted_k": 1.292397810283081,
+      "anchor_residual_orthogonality": 2.6293644594943544e-08
+    },
+    {
+      "dataset_seed": 1303,
+      "optimizer_seed": 11,
+      "oracle_projection_k_on_measured_anchors": 1.2996572315692902,
+      "model_fitted_k": 1.2979277445624677,
+      "anchor_residual_orthogonality": 3.1584541204665584e-08
+    },
+    {
+      "dataset_seed": 1303,
+      "optimizer_seed": 23,
+      "oracle_projection_k_on_measured_anchors": 1.298495090007782,
+      "model_fitted_k": 1.2906177282403546,
+      "anchor_residual_orthogonality": 4.0548273072538166e-10
+    },
+    {
+      "dataset_seed": 1304,
+      "optimizer_seed": 11,
+      "oracle_projection_k_on_measured_anchors": 1.28883815407753,
+      "model_fitted_k": 1.2852942095180158,
+      "anchor_residual_orthogonality": 4.768387018572184e-09
+    },
+    {
+      "dataset_seed": 1304,
+      "optimizer_seed": 23,
+      "oracle_projection_k_on_measured_anchors": 1.3027587443590165,
+      "model_fitted_k": 1.2751135038276016,
+      "anchor_residual_orthogonality": -3.1519618026720764e-09
+    },
+    {
+      "dataset_seed": 1305,
+      "optimizer_seed": 11,
+      "oracle_projection_k_on_measured_anchors": 1.271982616186142,
+      "model_fitted_k": 1.2927922404543937,
+      "anchor_residual_orthogonality": 6.376972727650809e-09
+    },
+    {
+      "dataset_seed": 1305,
+      "optimizer_seed": 23,
+      "oracle_projection_k_on_measured_anchors": 1.2909199655056,
+      "model_fitted_k": 1.2953022440303377,
+      "anchor_residual_orthogonality": 4.875069592458203e-08
+    }
+  ],
+  "statistical_disclaimer": "n=5 independent prospective draws. Exact two-sided paired sign-flip p cannot be smaller than 0.0625 when all 5 effects have same sign. Bootstrap CIs are descriptive; no trial-level p-values."
+}

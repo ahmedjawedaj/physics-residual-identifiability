@@ -1,0 +1,15 @@
+{
+ "purpose": "Pilot neural force-strength ablation with identical model budgets and fixed beta",
+ "physics": {"R1": {"c": [0.05,0.30]}, "R2": {"beta": [0.10,0.40]}},
+ "data_seed": 1401,
+ "train_model_seed": 11,
+ "models": ["M2","M4","P25"],
+ "beta_P25": {"R1": 10.0, "R2": 1.0},
+ "lambda_M4": 0.01,
+ "training_trajectories": 24,
+ "validation_trajectories": 8,
+ "sealed_test_trajectories": 12,
+ "iterations": 180,
+ "metrics": ["position_rmse_200", "velocity_rmse_200", "fitted_k", "node_force_projection_oracle"],
+ "limitation": "Single data/optimizer seed, diagnostic pilot only; excludes force-strength from train input to prevent oracle leakage"
+}

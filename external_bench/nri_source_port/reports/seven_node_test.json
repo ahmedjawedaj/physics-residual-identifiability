@@ -1,0 +1,98 @@
+{
+  "source": "locally_reconstructed_NRI_SpringSim",
+  "training_nodes": 5,
+  "test_nodes": 7,
+  "training_after_holdout": false,
+  "test_count": 24,
+  "results": [
+    {
+      "seed": 2026,
+      "model": "M0",
+      "node_count": 7,
+      "test_n": 24,
+      "position_rmse": 5.8665016695158556e-05,
+      "velocity_rmse": 3.65518280887045e-05
+    },
+    {
+      "seed": 2026,
+      "model": "M1",
+      "node_count": 7,
+      "test_n": 24,
+      "position_rmse": 0.00028700052644126117,
+      "velocity_rmse": 0.0009278985671699047
+    },
+    {
+      "seed": 2026,
+      "model": "M2",
+      "node_count": 7,
+      "test_n": 24,
+      "position_rmse": 6.535382271977141e-05,
+      "velocity_rmse": 0.0002526619064155966
+    },
+    {
+      "seed": 11,
+      "model": "M0",
+      "node_count": 7,
+      "test_n": 24,
+      "position_rmse": 5.852583490195684e-05,
+      "velocity_rmse": 3.662397284642793e-05
+    },
+    {
+      "seed": 11,
+      "model": "M1",
+      "node_count": 7,
+      "test_n": 24,
+      "position_rmse": 0.0002473480417393148,
+      "velocity_rmse": 0.0006901433225721121
+    },
+    {
+      "seed": 11,
+      "model": "M2",
+      "node_count": 7,
+      "test_n": 24,
+      "position_rmse": 7.84922085586004e-05,
+      "velocity_rmse": 0.00024424411822110415
+    },
+    {
+      "seed": 22,
+      "model": "M0",
+      "node_count": 7,
+      "test_n": 24,
+      "position_rmse": 5.833808609168045e-05,
+      "velocity_rmse": 3.6737186746904626e-05
+    },
+    {
+      "seed": 22,
+      "model": "M1",
+      "node_count": 7,
+      "test_n": 24,
+      "position_rmse": 0.00018184579676017165,
+      "velocity_rmse": 0.0005604477482847869
+    },
+    {
+      "seed": 22,
+      "model": "M2",
+      "node_count": 7,
+      "test_n": 24,
+      "position_rmse": 6.335804937407374e-05,
+      "velocity_rmse": 0.0001215739466715604
+    }
+  ],
+  "summary": [
+    {
+      "model": "M0",
+      "position_rmse_mean": 5.850964589626528e-05,
+      "velocity_rmse_mean": 3.663766256067902e-05
+    },
+    {
+      "model": "M1",
+      "position_rmse_mean": 0.0002387314549802492,
+      "velocity_rmse_mean": 0.0007261632126756012
+    },
+    {
+      "model": "M2",
+      "position_rmse_mean": 6.906802688414852e-05,
+      "velocity_rmse_mean": 0.00020615999043608704
+    }
+  ]
+}

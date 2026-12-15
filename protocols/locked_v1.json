@@ -1,0 +1,69 @@
+{
+  "frozen_at": "2026-11-09",
+  "source": "Cycle7 checkpoint archive kept untouched",
+  "data_seeds": [
+    901,
+    902,
+    903,
+    904,
+    905
+  ],
+  "physical_regimes": [
+    "R0",
+    "R1",
+    "R2",
+    "R3"
+  ],
+  "base_reference": "6-node chain normalized unit masses",
+  "N_train": 24,
+  "N_val": 8,
+  "N_test": 12,
+  "sample_times": 201,
+  "end_time": 10.0,
+  "fresh_models": [
+    "O1",
+    "B5",
+    "M0",
+    "M2",
+    "M4"
+  ],
+  "legacy_checkpoint_seed": 11,
+  "primary_outcomes": [
+    "position_rmse_200",
+    "velocity_rmse_200"
+  ],
+  "stress_factors": {
+    "regimes": [
+      "R1",
+      "R2"
+    ],
+    "amplitudes": [
+      0.25,
+      0.55,
+      1.1
+    ],
+    "damping": [
+      0.05,
+      0.15,
+      0.3
+    ],
+    "cubic": [
+      0.1,
+      0.25,
+      0.4
+    ],
+    "noise": [
+      0,
+      0.005,
+      0.02
+    ]
+  },
+  "restrictions": [
+    "No tuning based on new test data",
+    "O1 has privileged correct basis, fitted coefficients from trajectories only",
+    "R3 reports k+delta_k only",
+    "Published regularization algorithms are not claimed to be reproduced"
+  ],
+  "status": "researcher-authored after Cycle7 exploratory results, prior to fresh data generation",
+  "external_blinding": false
+}

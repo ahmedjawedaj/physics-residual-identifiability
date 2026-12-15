@@ -1,0 +1,98 @@
+[
+  {
+    "regime": "R1",
+    "force_parameter": "c",
+    "force_strength": 0.05,
+    "method": "M2",
+    "fitted_k": 0.7536805272102356,
+    "best_validation": 1.02258913810734e-06
+  },
+  {
+    "regime": "R1",
+    "force_parameter": "c",
+    "force_strength": 0.05,
+    "method": "M4",
+    "fitted_k": 0.8259372115135193,
+    "best_validation": 1.0275431606032726e-05
+  },
+  {
+    "regime": "R1",
+    "force_parameter": "c",
+    "force_strength": 0.05,
+    "method": "P25",
+    "fitted_k": 0.9932864308357239,
+    "best_validation": 2.973156643104602e-07
+  },
+  {
+    "regime": "R1",
+    "force_parameter": "c",
+    "force_strength": 0.3,
+    "method": "M2",
+    "fitted_k": 0.7506705522537231,
+    "best_validation": 2.245170083329621e-06
+  },
+  {
+    "regime": "R1",
+    "force_parameter": "c",
+    "force_strength": 0.3,
+    "method": "M4",
+    "fitted_k": 0.8037817478179932,
+    "best_validation": 3.761147125184531e-05
+  },
+  {
+    "regime": "R1",
+    "force_parameter": "c",
+    "force_strength": 0.3,
+    "method": "P25",
+    "fitted_k": 0.8705711364746094,
+    "best_validation": 6.8022236483500365e-06
+  },
+  {
+    "regime": "R2",
+    "force_parameter": "beta",
+    "force_strength": 0.1,
+    "method": "M2",
+    "fitted_k": 0.7540110349655151,
+    "best_validation": 2.5729525929089427e-06
+  },
+  {
+    "regime": "R2",
+    "force_parameter": "beta",
+    "force_strength": 0.1,
+    "method": "M4",
+    "fitted_k": 0.8391827940940857,
+    "best_validation": 1.463608942723719e-05
+  },
+  {
+    "regime": "R2",
+    "force_parameter": "beta",
+    "force_strength": 0.1,
+    "method": "P25",
+    "fitted_k": 1.0326404571533203,
+    "best_validation": 2.83764881518304e-07
+  },
+  {
+    "regime": "R2",
+    "force_parameter": "beta",
+    "force_strength": 0.4,
+    "method": "M2",
+    "fitted_k": 0.7607240676879883,
+    "best_validation": 1.90262403473677e-05
+  },
+  {
+    "regime": "R2",
+    "force_parameter": "beta",
+    "force_strength": 0.4,
+    "method": "M4",
+    "fitted_k": 0.847516655921936,
+    "best_validation": 2.4764432244713436e-05
+  },
+  {
+    "regime": "R2",
+    "force_parameter": "beta",
+    "force_strength": 0.4,
+    "method": "P25",
+    "fitted_k": 1.12896728515625,
+    "best_validation": 6.742350085649681e-07
+  }
+]

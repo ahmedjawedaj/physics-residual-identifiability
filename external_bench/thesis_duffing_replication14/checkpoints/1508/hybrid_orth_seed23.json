@@ -1,0 +1,62 @@
+{
+  "config": {
+    "kind": "hybrid_orth",
+    "seed": 23,
+    "updates": 160,
+    "win": 10,
+    "batch": 32,
+    "n_anchor": 512,
+    "train_sha": "6c94f04db49fd64273a5713aa4266988ce7507de8b25d9296aa67d3b0a9008df",
+    "val_sha": "d35638039345cfd318cd2cc9b5d621fb0b0a32965aebbe65adfef893fb64b977"
+  },
+  "sha256": "fd18376f2cba81dba1b931fdef80efea570f36a4e06bd2b653c639f5db19b4ec",
+  "best_validation_mse": 0.0003246267733629793,
+  "best_step": 159,
+  "history": [
+    {
+      "step": 0,
+      "training_loss": 0.0017489752499386668,
+      "validation_loss": 0.0029356623417697847
+    },
+    {
+      "step": 20,
+      "training_loss": 0.0010140025988221169,
+      "validation_loss": 0.0015864518791204318
+    },
+    {
+      "step": 40,
+      "training_loss": 0.000602418091148138,
+      "validation_loss": 0.0009061875607585534
+    },
+    {
+      "step": 60,
+      "training_loss": 0.00045004606363363564,
+      "validation_loss": 0.0004883860019617714
+    },
+    {
+      "step": 80,
+      "training_loss": 0.00028388944338075817,
+      "validation_loss": 0.00033692598663037643
+    },
+    {
+      "step": 100,
+      "training_loss": 0.00026966113364323974,
+      "validation_loss": 0.0003316933216410689
+    },
+    {
+      "step": 120,
+      "training_loss": 0.0002827839052770287,
+      "validation_loss": 0.0003279062584624626
+    },
+    {
+      "step": 140,
+      "training_loss": 0.00023951905313879251,
+      "validation_loss": 0.0003267159190727398
+    },
+    {
+      "step": 159,
+      "training_loss": 0.00030276243342086673,
+      "validation_loss": 0.0003246267733629793
+    }
+  ]
+}

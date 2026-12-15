@@ -1,0 +1,170 @@
+[
+  {
+    "regime": "R1",
+    "metric": "position_rmse_200",
+    "M2": {
+      "mean": 0.00021573930959372468,
+      "lower_95": 0.0001520428389388447,
+      "upper_95": 0.000294604679220356,
+      "n_independent_data_seeds": 5,
+      "method": "percentile bootstrap, cluster = training data seed",
+      "caveat": "Only five independent data seeds; intervals are exploratory and can understate tail uncertainty."
+    },
+    "M4": {
+      "mean": 0.0017832381495585046,
+      "lower_95": 0.0017169260419905186,
+      "upper_95": 0.0018529021413996815,
+      "n_independent_data_seeds": 5,
+      "method": "percentile bootstrap, cluster = training data seed",
+      "caveat": "Only five independent data seeds; intervals are exploratory and can understate tail uncertainty."
+    },
+    "paired_M4_minus_M2": {
+      "mean": 0.0015674988399647794,
+      "lower_95": 0.001511258672690019,
+      "upper_95": 0.001623220506007783,
+      "n_independent_data_seeds": 5,
+      "method": "percentile bootstrap, cluster = training data seed",
+      "caveat": "Only five independent data seeds; intervals are exploratory and can understate tail uncertainty."
+    }
+  },
+  {
+    "regime": "R1",
+    "metric": "velocity_rmse_200",
+    "M2": {
+      "mean": 0.0002262539482520272,
+      "lower_95": 0.00015657705565293628,
+      "upper_95": 0.00029682485765079034,
+      "n_independent_data_seeds": 5,
+      "method": "percentile bootstrap, cluster = training data seed",
+      "caveat": "Only five independent data seeds; intervals are exploratory and can understate tail uncertainty."
+    },
+    "M4": {
+      "mean": 0.0013661085239922008,
+      "lower_95": 0.0012918417962888876,
+      "upper_95": 0.001466455791766445,
+      "n_independent_data_seeds": 5,
+      "method": "percentile bootstrap, cluster = training data seed",
+      "caveat": "Only five independent data seeds; intervals are exploratory and can understate tail uncertainty."
+    },
+    "paired_M4_minus_M2": {
+      "mean": 0.0011398545757401735,
+      "lower_95": 0.0010289513923150179,
+      "upper_95": 0.0012872787662975803,
+      "n_independent_data_seeds": 5,
+      "method": "percentile bootstrap, cluster = training data seed",
+      "caveat": "Only five independent data seeds; intervals are exploratory and can understate tail uncertainty."
+    }
+  },
+  {
+    "regime": "R1",
+    "metric": "fitted_k",
+    "M2": {
+      "mean": 0.7537806431452434,
+      "lower_95": 0.7528742869695028,
+      "upper_95": 0.7547810316085816,
+      "n_independent_data_seeds": 5,
+      "method": "percentile bootstrap, cluster = training data seed",
+      "caveat": "Only five independent data seeds; intervals are exploratory and can understate tail uncertainty."
+    },
+    "M4": {
+      "mean": 0.8134783029556274,
+      "lower_95": 0.8083747744560241,
+      "upper_95": 0.8185818314552307,
+      "n_independent_data_seeds": 5,
+      "method": "percentile bootstrap, cluster = training data seed",
+      "caveat": "Only five independent data seeds; intervals are exploratory and can understate tail uncertainty."
+    },
+    "paired_M4_minus_M2": {
+      "mean": 0.05969765981038413,
+      "lower_95": 0.05459059476852417,
+      "upper_95": 0.0651322722434998,
+      "n_independent_data_seeds": 5,
+      "method": "percentile bootstrap, cluster = training data seed",
+      "caveat": "Only five independent data seeds; intervals are exploratory and can understate tail uncertainty."
+    }
+  },
+  {
+    "regime": "R2",
+    "metric": "position_rmse_200",
+    "M2": {
+      "mean": 0.009118194070955118,
+      "lower_95": 0.003973885237549742,
+      "upper_95": 0.017601650937770805,
+      "n_independent_data_seeds": 5,
+      "method": "percentile bootstrap, cluster = training data seed",
+      "caveat": "Only five independent data seeds; intervals are exploratory and can understate tail uncertainty."
+    },
+    "M4": {
+      "mean": 0.010431084937105577,
+      "lower_95": 0.0062199197709560386,
+      "upper_95": 0.017575728148221968,
+      "n_independent_data_seeds": 5,
+      "method": "percentile bootstrap, cluster = training data seed",
+      "caveat": "Only five independent data seeds; intervals are exploratory and can understate tail uncertainty."
+    },
+    "paired_M4_minus_M2": {
+      "mean": 0.0013128908661504586,
+      "lower_95": -0.00013228710740804587,
+      "upper_95": 0.0027374943563093735,
+      "n_independent_data_seeds": 5,
+      "method": "percentile bootstrap, cluster = training data seed",
+      "caveat": "Only five independent data seeds; intervals are exploratory and can understate tail uncertainty."
+    }
+  },
+  {
+    "regime": "R2",
+    "metric": "velocity_rmse_200",
+    "M2": {
+      "mean": 0.009768946484352153,
+      "lower_95": 0.004827049809197585,
+      "upper_95": 0.01864452248749634,
+      "n_independent_data_seeds": 5,
+      "method": "percentile bootstrap, cluster = training data seed",
+      "caveat": "Only five independent data seeds; intervals are exploratory and can understate tail uncertainty."
+    },
+    "M4": {
+      "mean": 0.010829087750365337,
+      "lower_95": 0.006046434119343758,
+      "upper_95": 0.018759198828289907,
+      "n_independent_data_seeds": 5,
+      "method": "percentile bootstrap, cluster = training data seed",
+      "caveat": "Only five independent data seeds; intervals are exploratory and can understate tail uncertainty."
+    },
+    "paired_M4_minus_M2": {
+      "mean": 0.0010601412660131856,
+      "lower_95": 7.17627039800094e-05,
+      "upper_95": 0.0019506951794028282,
+      "n_independent_data_seeds": 5,
+      "method": "percentile bootstrap, cluster = training data seed",
+      "caveat": "Only five independent data seeds; intervals are exploratory and can understate tail uncertainty."
+    }
+  },
+  {
+    "regime": "R2",
+    "metric": "fitted_k",
+    "M2": {
+      "mean": 0.7585135420163472,
+      "lower_95": 0.7579546292622885,
+      "upper_95": 0.7590309341748556,
+      "n_independent_data_seeds": 5,
+      "method": "percentile bootstrap, cluster = training data seed",
+      "caveat": "Only five independent data seeds; intervals are exploratory and can understate tail uncertainty."
+    },
+    "M4": {
+      "mean": 0.8231190045674642,
+      "lower_95": 0.8129741907119751,
+      "upper_95": 0.8332638184229533,
+      "n_independent_data_seeds": 5,
+      "method": "percentile bootstrap, cluster = training data seed",
+      "caveat": "Only five independent data seeds; intervals are exploratory and can understate tail uncertainty."
+    },
+    "paired_M4_minus_M2": {
+      "mean": 0.06460546255111692,
+      "lower_95": 0.054154256979624414,
+      "upper_95": 0.07505666812260943,
+      "n_independent_data_seeds": 5,
+      "method": "percentile bootstrap, cluster = training data seed",
+      "caveat": "Only five independent data seeds; intervals are exploratory and can understate tail uncertainty."
+    }
+  }
+]

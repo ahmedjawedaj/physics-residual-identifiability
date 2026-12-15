@@ -1,0 +1,18 @@
+{
+  "id": "GRAPH_REPLICATION15_DRAW_V1",
+  "iterations": 120,
+  "optimizer_seeds": [
+    11,
+    23
+  ],
+  "primary_metric": "50_step_position_rmse_on_ordinary_test",
+  "seed": 281206,
+  "source": "locally_generated_synthetic_scalar_graph_not_physical",
+  "steps": 201,
+  "time_end": 10.0,
+  "train_models": [
+    "M0",
+    "M2",
+    "M4"
+  ]
+}

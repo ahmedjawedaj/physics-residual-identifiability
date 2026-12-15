@@ -1,0 +1,23 @@
+{
+  "source": "LOCAL_SYNTHETIC_STUTTGART_EQUATIONS_NOT_OFFICIAL_RELEASE",
+  "archive": "external_bench/stage7_archive_fixture/local_only.zip",
+  "total_csv": 208,
+  "ID_counts": {
+    "train": 100,
+    "val": 24,
+    "test": 24
+  },
+  "OOD_counts": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+  ],
+  "warning": "Never describe this fixture as downloaded Stuttgart data."
+}

@@ -1,0 +1,1325 @@
+{
+  "protocol": "SHARED_PHYSICS18_V1",
+  "artifacts": [
+    {
+      "path": "ALL_RESULTS.json",
+      "bytes": 72504,
+      "sha256": "9b555e0d120029d6cd8a29fc555d1a04096755b77fa1e14a915528548c9b1f5f"
+    },
+    {
+      "path": "ANALYSIS.json",
+      "bytes": 2457,
+      "sha256": "f70c812b536fb46bfe1f82da33dd38f4b9d2d3d6fa75084eaaae4cd282467a7c"
+    },
+    {
+      "path": "FROZEN_PROTOCOL.json",
+      "bytes": 636,
+      "sha256": "75a3b5f9bca776bf6ab9e6209e3e53767775c0b92a7b985f83d38e7e476d9de0"
+    },
+    {
+      "path": "TRAINING_AUDIT.json",
+      "bytes": 7091,
+      "sha256": "a29746527f1d32925f8b2392068e706d4e4304ff87d3bbacff08c8cfb13bfd2a"
+    },
+    {
+      "path": "draws/281400/FROZEN_PROTOCOL.json",
+      "bytes": 338,
+      "sha256": "f80d8fa4eac31c154192ec0d9ded22b402dc5000aed54016b2f9ac0455246bb3"
+    },
+    {
+      "path": "draws/281400/SHARED_PHYSICS_TRAINING.json",
+      "bytes": 1195,
+      "sha256": "3aa917cd739cb8b99f82448f41bae6cbd6442131919b0aa78a7792d61408a2bd"
+    },
+    {
+      "path": "draws/281400/data/R2_ood_parameters.npz",
+      "bytes": 144597,
+      "sha256": "e012e637faff9a221de0c857fdc8ab7a680c3cfc09fb6963ae3c1122bd1bf9a5"
+    },
+    {
+      "path": "draws/281400/data/R2_ood_size.npz",
+      "bytes": 191998,
+      "sha256": "22795194f2a258411769e994e3dc86e38940941e27338ca54dfcd9795eb0aa4d"
+    },
+    {
+      "path": "draws/281400/data/R2_ood_topology.npz",
+      "bytes": 192130,
+      "sha256": "ab711e4d796e856d2d7021f562cb480e15b13fa65025d905014bd952b56598b4"
+    },
+    {
+      "path": "draws/281400/data/R2_test.npz",
+      "bytes": 144090,
+      "sha256": "62fb9b47f223135ee3395f39e7d2c01a617f471c3c8df4b6040f49b94f1605ea"
+    },
+    {
+      "path": "draws/281400/data/R2_train.npz",
+      "bytes": 430655,
+      "sha256": "f7e0ae8a790bd5c7ffb50d435e9307db858c907f5fc03f50905ca8f06a9b1e1a"
+    },
+    {
+      "path": "draws/281400/data/R2_val.npz",
+      "bytes": 143938,
+      "sha256": "47f6b8a0edf56c4f5e56a3438b42c841d50408ff3cbfb5b89c3d4bcb7e04e329"
+    },
+    {
+      "path": "draws/281400/data/manifest.json",
+      "bytes": 1118,
+      "sha256": "057b52c9426e7f529329e19c9aef48e3fe0da356baeedb1a32c4d8db3b8e946f"
+    },
+    {
+      "path": "draws/281400/oracle/coefficients.json",
+      "bytes": 17239,
+      "sha256": "ad548568051df8aa54c8ddb92cd26c32787caf652d8a4f7d5b6b8dd50997ade8"
+    },
+    {
+      "path": "draws/281400/results/R2/M2/seed_11/model.pt",
+      "bytes": 4279,
+      "sha256": "38c22850747a749fc5e273412df35697076c350b090d64559618c1cf1e487855"
+    },
+    {
+      "path": "draws/281400/results/R2/M2/seed_11/train_summary.json",
+      "bytes": 1539,
+      "sha256": "4a9464601bf5304323d8cd1bf22b886b167761e8e72050e0c556fcc2a0b53009"
+    },
+    {
+      "path": "draws/281400/results/R2/M2/seed_23/model.pt",
+      "bytes": 4279,
+      "sha256": "9a8a9ef122863da744c894cf99940b25f38e5de3e4988b59f1ced6ddac0d1632"
+    },
+    {
+      "path": "draws/281400/results/R2/M2/seed_23/train_summary.json",
+      "bytes": 1542,
+      "sha256": "a992190b54eb51d00d4835459c273df86960c704e03bb750cffe14dc1a200a37"
+    },
+    {
+      "path": "draws/281401/FROZEN_PROTOCOL.json",
+      "bytes": 338,
+      "sha256": "123519461213b506a624f5a731925426ba9b3dbbd153447d83483a5d8ac311c0"
+    },
+    {
+      "path": "draws/281401/SHARED_PHYSICS_TRAINING.json",
+      "bytes": 1194,
+      "sha256": "aa94492bb3d877fa02a1061a415fbe7f57960bbc8b15120ac7339d92c11a4f62"
+    },
+    {
+      "path": "draws/281401/data/R2_ood_parameters.npz",
+      "bytes": 144507,
+      "sha256": "3b734b9235b166d87707a32fd1664947cd8154908e91543414b2b123605333ce"
+    },
+    {
+      "path": "draws/281401/data/R2_ood_size.npz",
+      "bytes": 192019,
+      "sha256": "1e6cf616a4518d7c2acf4bd22055d6558f481155ecd5e7f38d2a7d148d05bee8"
+    },
+    {
+      "path": "draws/281401/data/R2_ood_topology.npz",
+      "bytes": 192170,
+      "sha256": "4045fc9ab80e3fe023074ef8f65f39d2da614ee3e47c74e9b6effcb7b6b2bd96"
+    },
+    {
+      "path": "draws/281401/data/R2_test.npz",
+      "bytes": 144270,
+      "sha256": "43fc54b1478087d2de2d9971c441990bb7cbe4829b89e27fb960fa90ea24665e"
+    },
+    {
+      "path": "draws/281401/data/R2_train.npz",
+      "bytes": 430923,
+      "sha256": "85f209eccd9595cf1321bd58cbd3a2cb12be60b280d0fa5ada8ad2d78259e9f4"
+    },
+    {
+      "path": "draws/281401/data/R2_val.npz",
+      "bytes": 144204,
+      "sha256": "ee5b6e3ba1fc4f95e151042304b9c4611b36ab7197ff811b483d53111c2ef1f1"
+    },
+    {
+      "path": "draws/281401/data/manifest.json",
+      "bytes": 1118,
+      "sha256": "4c5c797112067afafec646a0a7eb761a43970445777592fc9348c6762f08684e"
+    },
+    {
+      "path": "draws/281401/oracle/coefficients.json",
+      "bytes": 17236,
+      "sha256": "fe7b8919f5067eb1f228ad7a4de02e5869e5f5edf7d70a9687ea694663ccfe66"
+    },
+    {
+      "path": "draws/281401/results/R2/M2/seed_11/model.pt",
+      "bytes": 4279,
+      "sha256": "df213e5d30e539196b9a98b81c976e50da84461af0783cd2c4a63f2d9a93ec86"
+    },
+    {
+      "path": "draws/281401/results/R2/M2/seed_11/train_summary.json",
+      "bytes": 1541,
+      "sha256": "d70ba254dd56414af7f3f3f98d393ba6cb4da02a345b8721260a9b9ffd775a19"
+    },
+    {
+      "path": "draws/281401/results/R2/M2/seed_23/model.pt",
+      "bytes": 4279,
+      "sha256": "6390004a4e1425f3dc97924c6414863043448044ea2bc8469f7c87165b0d5f09"
+    },
+    {
+      "path": "draws/281401/results/R2/M2/seed_23/train_summary.json",
+      "bytes": 1541,
+      "sha256": "6d5de7c1820bda568129aa1cea8092c52c3150285844dc678c10294ce91e23ab"
+    },
+    {
+      "path": "draws/281402/FROZEN_PROTOCOL.json",
+      "bytes": 338,
+      "sha256": "29e6c8c492223a18525b61f757b46d458b3b61d456a0e9bee30d602aaad7fa0a"
+    },
+    {
+      "path": "draws/281402/SHARED_PHYSICS_TRAINING.json",
+      "bytes": 1194,
+      "sha256": "95a9afee07413167ca8deb0d6a50ee4b8663554c6fe3fa82ebd33ae415e1665b"
+    },
+    {
+      "path": "draws/281402/data/R2_ood_parameters.npz",
+      "bytes": 144814,
+      "sha256": "e30697c1c97a1d124b6e6fbac874ab0d6d94d2b074919760435b2bdc9595eb4b"
+    },
+    {
+      "path": "draws/281402/data/R2_ood_size.npz",
+      "bytes": 191695,
+      "sha256": "62da71532caa7bdd234b1154496527b10ac1e5eb59344451ab9360c58f0772b4"
+    },
+    {
+      "path": "draws/281402/data/R2_ood_topology.npz",
+      "bytes": 192099,
+      "sha256": "3e3f597698dfe65fd103b2dc41e97ea08462a320cdc5378643fafa23a0e31e8b"
+    },
+    {
+      "path": "draws/281402/data/R2_test.npz",
+      "bytes": 144286,
+      "sha256": "22399acb73a9d58be9fcfc5d7a44bba5b00b9a5b493de557a5d7255d7576f606"
+    },
+    {
+      "path": "draws/281402/data/R2_train.npz",
+      "bytes": 430866,
+      "sha256": "290f60c5c71bf6215ac4b96ad4f1101828ad695e295491b81f33f2057bd5cc35"
+    },
+    {
+      "path": "draws/281402/data/R2_val.npz",
+      "bytes": 144405,
+      "sha256": "bfbd6de461b691363d0a8b96f5693ccc0dd17b57aeb38089d64d10570c9695ee"
+    },
+    {
+      "path": "draws/281402/data/manifest.json",
+      "bytes": 1118,
+      "sha256": "2e8e73a0eae210dcfad3a0961e040324ab78b4100ccef101f7180561e81ca956"
+    },
+    {
+      "path": "draws/281402/oracle/coefficients.json",
+      "bytes": 17233,
+      "sha256": "7e88fdce303df94d8d4656ae7cbc2f0c6d832dc39915b8f719ed6d60fe25b13e"
+    },
+    {
+      "path": "draws/281402/results/R2/M2/seed_11/model.pt",
+      "bytes": 4279,
+      "sha256": "21f5d30c9b138fbe5e68ec6707f5af69788fa8bdceb9b54f32bcd9c8499e5cb6"
+    },
+    {
+      "path": "draws/281402/results/R2/M2/seed_11/train_summary.json",
+      "bytes": 1545,
+      "sha256": "639c14f3760a0172a8da7a2d7eda9b38e66b3298c82ec2b3a876f00e214288ae"
+    },
+    {
+      "path": "draws/281402/results/R2/M2/seed_23/model.pt",
+      "bytes": 4279,
+      "sha256": "7edfb3013e949f49f0edc384a407fe5184616076452ba3388df8f88ab503c28c"
+    },
+    {
+      "path": "draws/281402/results/R2/M2/seed_23/train_summary.json",
+      "bytes": 1546,
+      "sha256": "b843ce2e0bdea5eafb67d50091accd8e00bc1789ad14cf608943e933c42627f9"
+    },
+    {
+      "path": "draws/281403/FROZEN_PROTOCOL.json",
+      "bytes": 338,
+      "sha256": "d57ca8c866e55572669a204014d40d7d493cd755104afaf5614bd894c4146336"
+    },
+    {
+      "path": "draws/281403/SHARED_PHYSICS_TRAINING.json",
+      "bytes": 1196,
+      "sha256": "4c4990b0a4908a507c88703075ddd24383093b7165ead5b796556db735edae71"
+    },
+    {
+      "path": "draws/281403/data/R2_ood_parameters.npz",
+      "bytes": 144657,
+      "sha256": "d0b792803d10a135c44ff829aca7ca2b1a0d426fe9e512cd49ee1957904c2e1c"
+    },
+    {
+      "path": "draws/281403/data/R2_ood_size.npz",
+      "bytes": 192037,
+      "sha256": "e2e8748713f0ac8eace2acd3e6a546cefb74e6b249a4430fe1fdc17aefffe3c7"
+    },
+    {
+      "path": "draws/281403/data/R2_ood_topology.npz",
+      "bytes": 192334,
+      "sha256": "0b0adb75995087b3628596c2b5e2d8f0385e2da62b9ffa1c7f21dbe121076e52"
+    },
+    {
+      "path": "draws/281403/data/R2_test.npz",
+      "bytes": 144199,
+      "sha256": "3fe0b41a385d635ec05af9a615876361b391586897d99fb98a45b207e1d360a2"
+    },
+    {
+      "path": "draws/281403/data/R2_train.npz",
+      "bytes": 431066,
+      "sha256": "4e52d59c03dc1ee8080f21fc9304a25271a85162fbf665cc36d1771511afb02b"
+    },
+    {
+      "path": "draws/281403/data/R2_val.npz",
+      "bytes": 144217,
+      "sha256": "b98e97ec56eab700f98b97f63bc4e6e67c04439d24296f025246cde414353b17"
+    },
+    {
+      "path": "draws/281403/data/manifest.json",
+      "bytes": 1118,
+      "sha256": "330dfab72ab81d614438054c3ef14006d721cc13dd2bc0d8386b921a28eb3eab"
+    },
+    {
+      "path": "draws/281403/oracle/coefficients.json",
+      "bytes": 17240,
+      "sha256": "ea3386ca1735f323556e58925eebbb98851c5b94d48e4543a85a40b92899f599"
+    },
+    {
+      "path": "draws/281403/results/R2/M2/seed_11/model.pt",
+      "bytes": 4279,
+      "sha256": "39a7eecf8f5aa0763fe277ae7dfb6c9389813fdea25ddfe64eb0df3fbbd77f8c"
+    },
+    {
+      "path": "draws/281403/results/R2/M2/seed_11/train_summary.json",
+      "bytes": 1547,
+      "sha256": "f6a7643252c0043af61e8a089377ac4fcf75bf188e2bcc1e3c4d6207d72d7fcf"
+    },
+    {
+      "path": "draws/281403/results/R2/M2/seed_23/model.pt",
+      "bytes": 4279,
+      "sha256": "71a37dbf8153cc95c3e0fd48e24305b7069c3b56425822c6d81648ea8019d73d"
+    },
+    {
+      "path": "draws/281403/results/R2/M2/seed_23/train_summary.json",
+      "bytes": 1544,
+      "sha256": "e9c77ca7d998bb28fbfc131c7f4ca55b68d28ff676c3af8605d88dfa4d5482e6"
+    },
+    {
+      "path": "draws/281404/FROZEN_PROTOCOL.json",
+      "bytes": 338,
+      "sha256": "cdfc05b57bbda72cabf90660b7af5c52850da5ef16a794520b3d1ab4abba763a"
+    },
+    {
+      "path": "draws/281404/SHARED_PHYSICS_TRAINING.json",
+      "bytes": 1197,
+      "sha256": "991c713cca72e6cc476d4e2ab522e4c1064bda3ef56b212302385be243bdc645"
+    },
+    {
+      "path": "draws/281404/data/R2_ood_parameters.npz",
+      "bytes": 144608,
+      "sha256": "44f0ff42b81ae30de7ae8514ad32e8e22cdddbb9561cc37a8b91e2226d951d10"
+    },
+    {
+      "path": "draws/281404/data/R2_ood_size.npz",
+      "bytes": 191741,
+      "sha256": "2325124f56b65074befba0ce07eecac4654cecbeee4d5cd53542b5c171f185a4"
+    },
+    {
+      "path": "draws/281404/data/R2_ood_topology.npz",
+      "bytes": 192107,
+      "sha256": "25dfdb0a12e8acdaef2ac46e08ed1b2d7ea9dc2144352a343f08b849e09d728a"
+    },
+    {
+      "path": "draws/281404/data/R2_test.npz",
+      "bytes": 144153,
+      "sha256": "ae63c911586ab8eb0b073d19f66ef698bf66858fe301468ee453478a876a59f1"
+    },
+    {
+      "path": "draws/281404/data/R2_train.npz",
+      "bytes": 430855,
+      "sha256": "53d59ba1442bb83b7a5f89e303b9fdf2ccc3ffd5ce58b58b1f1fa170e457fd5e"
+    },
+    {
+      "path": "draws/281404/data/R2_val.npz",
+      "bytes": 144202,
+      "sha256": "0c4677d53bff3c1343db97e0a3841be4fc9a824144779eaae1af9c4492a3576b"
+    },
+    {
+      "path": "draws/281404/data/manifest.json",
+      "bytes": 1118,
+      "sha256": "89134d90793c4ae675a87a7f419783dd5e1707dd4a4321a50a91823eed36a456"
+    },
+    {
+      "path": "draws/281404/oracle/coefficients.json",
+      "bytes": 17246,
+      "sha256": "5c933504ad80529b2d47142cd410469790a31fff67239f11b7bfa44a2ee215cc"
+    },
+    {
+      "path": "draws/281404/results/R2/M2/seed_11/model.pt",
+      "bytes": 4279,
+      "sha256": "74f00ea9eb0cd47c6bb6e6ff3b79c97a3f6fd818294084774ccd05cfd27e0b34"
+    },
+    {
+      "path": "draws/281404/results/R2/M2/seed_11/train_summary.json",
+      "bytes": 1543,
+      "sha256": "e1db977d0a62f89c3cac5493eb188e05708d5b757c321862a02388a1b2ebc2e7"
+    },
+    {
+      "path": "draws/281404/results/R2/M2/seed_23/model.pt",
+      "bytes": 4279,
+      "sha256": "8f5c9b47bbc2acd466b79bfd5cf70a53f17a0ca5c15f21986280d1bdab20729f"
+    },
+    {
+      "path": "draws/281404/results/R2/M2/seed_23/train_summary.json",
+      "bytes": 1541,
+      "sha256": "949424d880dfde9fb767005cde9d3e94016e41dd9b37c55ca601be4662c3a02b"
+    },
+    {
+      "path": "draws/281405/FROZEN_PROTOCOL.json",
+      "bytes": 338,
+      "sha256": "ed19aeb7dbaad35ee29e09a3bb905ecc8a8b22b1d5100bafd527510f0bd54783"
+    },
+    {
+      "path": "draws/281405/SHARED_PHYSICS_TRAINING.json",
+      "bytes": 1197,
+      "sha256": "8ea95fb33ed949a20f10520d90d2381e385ff9528caa00ce26c839ea2b402215"
+    },
+    {
+      "path": "draws/281405/data/R2_ood_parameters.npz",
+      "bytes": 144707,
+      "sha256": "889b96e16d7798fdd2a0deeb703f1c52f64d7cf97e5fae94674c51bcb6529175"
+    },
+    {
+      "path": "draws/281405/data/R2_ood_size.npz",
+      "bytes": 191857,
+      "sha256": "8894f592331746e3816c4179ac6c2f698362f0428089eb2c38a51ca077e44bff"
+    },
+    {
+      "path": "draws/281405/data/R2_ood_topology.npz",
+      "bytes": 192282,
+      "sha256": "e332f310e1817bc86c11548ab849d4d06d0e3e863fa7c5117cad040489e7b12e"
+    },
+    {
+      "path": "draws/281405/data/R2_test.npz",
+      "bytes": 144160,
+      "sha256": "1d8cd03538c25f9fe6e4563684bb8b1316c94e33f458efe537266bedcf087093"
+    },
+    {
+      "path": "draws/281405/data/R2_train.npz",
+      "bytes": 430991,
+      "sha256": "9679d4203c3ae22723b8f1bfc94d0804eb41ce2ad706197fc026d362d8cfd28f"
+    },
+    {
+      "path": "draws/281405/data/R2_val.npz",
+      "bytes": 144171,
+      "sha256": "6b2b291e21482782990794804524ac0ac23f2b8e4e271a2166e7342fb74bc549"
+    },
+    {
+      "path": "draws/281405/data/manifest.json",
+      "bytes": 1118,
+      "sha256": "b3e394fedb385a6581461eec856245cd81d68a7c462507e02d7be137e4de6cd8"
+    },
+    {
+      "path": "draws/281405/oracle/coefficients.json",
+      "bytes": 17240,
+      "sha256": "82522be8ac9a6a7c94c56ba43d1ba4eff48b542e8d3dc5039fa5ddff03d16689"
+    },
+    {
+      "path": "draws/281405/results/R2/M2/seed_11/model.pt",
+      "bytes": 4279,
+      "sha256": "069985af2175149a452bef04c0b3773db33006bd3c831a0660fe0e16d35738cb"
+    },
+    {
+      "path": "draws/281405/results/R2/M2/seed_11/train_summary.json",
+      "bytes": 1549,
+      "sha256": "948e77b96ab436c5c2e31dff634674f287bb3a2621200a93982634efdd343888"
+    },
+    {
+      "path": "draws/281405/results/R2/M2/seed_23/model.pt",
+      "bytes": 4279,
+      "sha256": "47411b169aacdd833fbf86acf1320cce65e0236275f3f77bd1d0641651a429db"
+    },
+    {
+      "path": "draws/281405/results/R2/M2/seed_23/train_summary.json",
+      "bytes": 1546,
+      "sha256": "4129ea477c6c5234c2a71d9bf6f53e22960ffa2956885129258885dd864eb3c3"
+    },
+    {
+      "path": "draws/281406/FROZEN_PROTOCOL.json",
+      "bytes": 338,
+      "sha256": "f002830063f701d7ac801ee765c75229c8dfc7f5ee4bc129c4779d32cf1a8fb0"
+    },
+    {
+      "path": "draws/281406/SHARED_PHYSICS_TRAINING.json",
+      "bytes": 1197,
+      "sha256": "9eed6b322fd8ceb381fb8493a8f2e3fefca739f83d06424bafdb20234daeb1b5"
+    },
+    {
+      "path": "draws/281406/data/R2_ood_parameters.npz",
+      "bytes": 144730,
+      "sha256": "9d229a43fd9f2a2e993b0b43262d0c890fc16a22ec6f831216be2d14a3644560"
+    },
+    {
+      "path": "draws/281406/data/R2_ood_size.npz",
+      "bytes": 191991,
+      "sha256": "433c8438cb592cc21a90cfd7371f850d43fffb201e9558499d9b4ef4b8c714f6"
+    },
+    {
+      "path": "draws/281406/data/R2_ood_topology.npz",
+      "bytes": 192239,
+      "sha256": "15caa12855bc0b8561b9d142b2163550a6d197b8126376ad02b26e00f2b846a4"
+    },
+    {
+      "path": "draws/281406/data/R2_test.npz",
+      "bytes": 144237,
+      "sha256": "504d19231f5dd51e1be14ca1c31c07f71b0348cee369ccadad64c39497ec2128"
+    },
+    {
+      "path": "draws/281406/data/R2_train.npz",
+      "bytes": 430865,
+      "sha256": "411fa0c9e6dcdcc28fe000d0ae396b10daaba53574b243aeff75f9e7cc6a0e55"
+    },
+    {
+      "path": "draws/281406/data/R2_val.npz",
+      "bytes": 144233,
+      "sha256": "c74dc01ec6587cb5768f65c5680e7edeb1d3c3ac58600adff68223416519196e"
+    },
+    {
+      "path": "draws/281406/data/manifest.json",
+      "bytes": 1118,
+      "sha256": "1ddfa9265d3d2fc4d083f98cb4d47455f1a60623e3b2f5edf5bbff817918a579"
+    },
+    {
+      "path": "draws/281406/oracle/coefficients.json",
+      "bytes": 17247,
+      "sha256": "9dd6ddff1fc508f56c940e21ff00681c97648b9bba26407bb86670ae159f2481"
+    },
+    {
+      "path": "draws/281406/results/R2/M2/seed_11/model.pt",
+      "bytes": 4279,
+      "sha256": "44f803018a3353679969a252fc8f6608667bfd30c36c839aee8a4d2a8f2bed44"
+    },
+    {
+      "path": "draws/281406/results/R2/M2/seed_11/train_summary.json",
+      "bytes": 1545,
+      "sha256": "1c09973df9127c10db05c347c367ed92d876080b132b68c643dc15f838e26eb4"
+    },
+    {
+      "path": "draws/281406/results/R2/M2/seed_23/model.pt",
+      "bytes": 4279,
+      "sha256": "11a48595d6ae41ac2d2fe649cf93d8075fc2b2b53a119b4e9d406fdebe7edf38"
+    },
+    {
+      "path": "draws/281406/results/R2/M2/seed_23/train_summary.json",
+      "bytes": 1550,
+      "sha256": "1ed178aaae1e20a90ece7ac7fa0cd5b98ab152585cf6f78b98ea912666e069f6"
+    },
+    {
+      "path": "draws/281407/FROZEN_PROTOCOL.json",
+      "bytes": 338,
+      "sha256": "9b282b10f08d2075895cbf1a0aaff9f9ce52341bcc116191829d978bc49b5f94"
+    },
+    {
+      "path": "draws/281407/SHARED_PHYSICS_TRAINING.json",
+      "bytes": 1198,
+      "sha256": "0b150bd5adcc1fcbaad9f610a5fd99b4e7c21ce1290ae1238e25a609e4e4f2c0"
+    },
+    {
+      "path": "draws/281407/data/R2_ood_parameters.npz",
+      "bytes": 144537,
+      "sha256": "70c3a8885f8dcef995a706f2c7b304ef7b67f9dd64aa4105302835cbe6ac2e62"
+    },
+    {
+      "path": "draws/281407/data/R2_ood_size.npz",
+      "bytes": 192075,
+      "sha256": "438af0b72476f63ee3106bbd7234e9672f472c0246d2c8f04fd5ca7479aafdf0"
+    },
+    {
+      "path": "draws/281407/data/R2_ood_topology.npz",
+      "bytes": 192163,
+      "sha256": "6eff2f9d53ef2642f0bfcdaca68cfcf6681ebb6ed7fe597ea814f2b3688b92d4"
+    },
+    {
+      "path": "draws/281407/data/R2_test.npz",
+      "bytes": 144343,
+      "sha256": "f99d86c93a9b421b772894ec3e56017033b78d3c1a8f403c37b405eb7ac74cc3"
+    },
+    {
+      "path": "draws/281407/data/R2_train.npz",
+      "bytes": 430891,
+      "sha256": "63458af4ad6d6c4f4022e77a97ddcdfe503567c04f0775ccefb42d2e2f8872fe"
+    },
+    {
+      "path": "draws/281407/data/R2_val.npz",
+      "bytes": 144247,
+      "sha256": "1c41b5ec94ae05410a07fa034bf531f98263306bebb14a25c5c34220bb386f36"
+    },
+    {
+      "path": "draws/281407/data/manifest.json",
+      "bytes": 1118,
+      "sha256": "5ec94a15c02e0c3b531cc094e43d966f25181156693c2dbf7e235a0e675aa7ff"
+    },
+    {
+      "path": "draws/281407/oracle/coefficients.json",
+      "bytes": 17240,
+      "sha256": "fedb6a39469b4245bc70992885ebee7f0bbf142fb238a9e9eaa05cd89d279321"
+    },
+    {
+      "path": "draws/281407/results/R2/M2/seed_11/model.pt",
+      "bytes": 4279,
+      "sha256": "d576d4e4808cc5d24471e002816f9bba4687b2764a6d945bf7a5d0d2bb9bbc3d"
+    },
+    {
+      "path": "draws/281407/results/R2/M2/seed_11/train_summary.json",
+      "bytes": 1546,
+      "sha256": "331b240b7541f0fca70a7292896121e1fb92a5f7079ff8f244b4363fc55dad55"
+    },
+    {
+      "path": "draws/281407/results/R2/M2/seed_23/model.pt",
+      "bytes": 4279,
+      "sha256": "dd22e396528ebf72a865e62598e915d1bb7a8eaf6f837e82fce7743006221fce"
+    },
+    {
+      "path": "draws/281407/results/R2/M2/seed_23/train_summary.json",
+      "bytes": 1546,
+      "sha256": "bc24b7feebaa2f203566a284ebefddc7b2cb0d307ed0c87fa471fb590e69a6dd"
+    },
+    {
+      "path": "draws/281408/FROZEN_PROTOCOL.json",
+      "bytes": 338,
+      "sha256": "ab6957c8aba0ecdab59cbebe1f5ad4fd1ef21f2f0231d2d06e2135d64854e163"
+    },
+    {
+      "path": "draws/281408/SHARED_PHYSICS_TRAINING.json",
+      "bytes": 1197,
+      "sha256": "71b6f4a6c9167e7c8668257b414dbb421b68f286182a091613004ba2a2506a95"
+    },
+    {
+      "path": "draws/281408/data/R2_ood_parameters.npz",
+      "bytes": 144575,
+      "sha256": "f0a45f897fb8d83b2f0df9d58a567e283d926f03ef2e1015647eab368ee05ac6"
+    },
+    {
+      "path": "draws/281408/data/R2_ood_size.npz",
+      "bytes": 191883,
+      "sha256": "b941ab0043f4c5dd4e1678b4ba67dc986bfa416bba5e6bcb764e6e11a431b0ae"
+    },
+    {
+      "path": "draws/281408/data/R2_ood_topology.npz",
+      "bytes": 192053,
+      "sha256": "37834ff2bd982a2846c39b494f6e4069dd7a88af8d3093e13cdd2e89d9249073"
+    },
+    {
+      "path": "draws/281408/data/R2_test.npz",
+      "bytes": 144385,
+      "sha256": "fd4a175bc0e898238fc3225cb8c5dac0e0fe85e88bcd0dc1126986cc1fb9fa39"
+    },
+    {
+      "path": "draws/281408/data/R2_train.npz",
+      "bytes": 430904,
+      "sha256": "e091c01aa26802409503695c109fb1d11b0752fbee957b16e9e1ffdefa13b482"
+    },
+    {
+      "path": "draws/281408/data/R2_val.npz",
+      "bytes": 144078,
+      "sha256": "107ca564ed72b3fc3644c7f2795f174145bfcb3d33624c2a4e827523ed6640a4"
+    },
+    {
+      "path": "draws/281408/data/manifest.json",
+      "bytes": 1118,
+      "sha256": "fac6dc32781cbb9ad2790017d4fffc58a5bd6d82bf67d1a3c3053403552cfcb7"
+    },
+    {
+      "path": "draws/281408/oracle/coefficients.json",
+      "bytes": 17230,
+      "sha256": "bfba3244fa3bcf3a6f8bb6fd7686789a3e3673812dea4e252652b04482277963"
+    },
+    {
+      "path": "draws/281408/results/R2/M2/seed_11/model.pt",
+      "bytes": 4279,
+      "sha256": "c67e3e7d903dfa6301b66d418d7a3f8745e86ddba9494961cbae37c47ab34438"
+    },
+    {
+      "path": "draws/281408/results/R2/M2/seed_11/train_summary.json",
+      "bytes": 1541,
+      "sha256": "b7939af61a1cd698ebc65b9c7a21bdf56833dccda6af4b9f86a8b73eaf8d69ed"
+    },
+    {
+      "path": "draws/281408/results/R2/M2/seed_23/model.pt",
+      "bytes": 4279,
+      "sha256": "45459bf7b1912fe5c30ccbe724a43f4fd56d03231b8afc74ced63b3079432693"
+    },
+    {
+      "path": "draws/281408/results/R2/M2/seed_23/train_summary.json",
+      "bytes": 1545,
+      "sha256": "0c3c819bae59b70435c10661e20b6ca790852275875072506894c917f74d4ba4"
+    },
+    {
+      "path": "draws/281409/FROZEN_PROTOCOL.json",
+      "bytes": 338,
+      "sha256": "0543c509e2509a2b89e5f8dc96453669a28b96527b9c80a542eb70b854cfdc88"
+    },
+    {
+      "path": "draws/281409/SHARED_PHYSICS_TRAINING.json",
+      "bytes": 1199,
+      "sha256": "3b1020efe065a46e69c38878e983cc813ca568a927e3def1590d13341d5fd7af"
+    },
+    {
+      "path": "draws/281409/data/R2_ood_parameters.npz",
+      "bytes": 144624,
+      "sha256": "a3cf5dce843a1c47daca17e7bb4116d25f0d1c58b6106ad68a10944d8afa3fff"
+    },
+    {
+      "path": "draws/281409/data/R2_ood_size.npz",
+      "bytes": 191843,
+      "sha256": "335b82a5eddb17dc1eb7a21c828eddcbfb37a3c2153ad46bde04f1c3e17c2a59"
+    },
+    {
+      "path": "draws/281409/data/R2_ood_topology.npz",
+      "bytes": 192366,
+      "sha256": "df661752213c32219ba015e579359f415e889187a8a26a4c358540d3ecdf352e"
+    },
+    {
+      "path": "draws/281409/data/R2_test.npz",
+      "bytes": 144035,
+      "sha256": "ee589046f400194d569eba9ea193d5dad8487868db96e560c219b24e43442f7c"
+    },
+    {
+      "path": "draws/281409/data/R2_train.npz",
+      "bytes": 430771,
+      "sha256": "e8b6208794b62b8c63dc14ab0b49bf59a173322fc65e1108f6bc3b1c56f4251c"
+    },
+    {
+      "path": "draws/281409/data/R2_val.npz",
+      "bytes": 144393,
+      "sha256": "a8f75e55762f9b0b8901554aaafd0f804a7d8c08a5be2192fcb06f89254c5eaf"
+    },
+    {
+      "path": "draws/281409/data/manifest.json",
+      "bytes": 1118,
+      "sha256": "534fe15db24efff8a7bb7c9fcf0f134b610ce95a31ad39b63d8a1821d265e3ad"
+    },
+    {
+      "path": "draws/281409/oracle/coefficients.json",
+      "bytes": 17241,
+      "sha256": "aad5832de495ff8313ca7910bcbab44b016d61443bca8db5994e3b158f1e0a62"
+    },
+    {
+      "path": "draws/281409/results/R2/M2/seed_11/model.pt",
+      "bytes": 4279,
+      "sha256": "660794c1614bb36e58d93fdc7d30daa9add3ec86fd661126ff722c9f68ea4deb"
+    },
+    {
+      "path": "draws/281409/results/R2/M2/seed_11/train_summary.json",
+      "bytes": 1548,
+      "sha256": "35638f1f53ea9811e38a81f17e4bd65d1d5d693f373f685b73f02e4e2f4e6989"
+    },
+    {
+      "path": "draws/281409/results/R2/M2/seed_23/model.pt",
+      "bytes": 4279,
+      "sha256": "0e80795f5e22aee0e2e3281746d8ad63163964229114632491c59c58c71e6eee"
+    },
+    {
+      "path": "draws/281409/results/R2/M2/seed_23/train_summary.json",
+      "bytes": 1544,
+      "sha256": "b0173a981c8b5cdaf0398e912d12b292327a87a60794d9fe168e8a63cd35e9e9"
+    },
+    {
+      "path": "predictions/281400/ood_parameters/M2_s11.npz",
+      "bytes": 73490,
+      "sha256": "388d984a9937b290c03b9f2e43edfd32cff4731976ae62de19509923b4411c9d"
+    },
+    {
+      "path": "predictions/281400/ood_parameters/M2_s23.npz",
+      "bytes": 73496,
+      "sha256": "5b2ed9dfee3361e337142cde47c2eb0680b59092288e06d79f4febbbe3feba33"
+    },
+    {
+      "path": "predictions/281400/ood_parameters/shared_correct_form.npz",
+      "bytes": 73529,
+      "sha256": "eec54821df53539d32e7c4b52f3c666ecf7e6429311d64cf845d47e30162b801"
+    },
+    {
+      "path": "predictions/281400/ood_size/M2_s11.npz",
+      "bytes": 97773,
+      "sha256": "e344aef280144650b4e74a45209703a830367db727fdac87b56e15fa6992c456"
+    },
+    {
+      "path": "predictions/281400/ood_size/M2_s23.npz",
+      "bytes": 97754,
+      "sha256": "a48a8f9ec293bf392677bc4124f60bc0939c2a093a187d933280ee10e5fe6e33"
+    },
+    {
+      "path": "predictions/281400/ood_size/shared_correct_form.npz",
+      "bytes": 97808,
+      "sha256": "8c38656ff34fa96888882b5b3cdefcd91c8f4fcd1cf34a4ffa9209ea0a954985"
+    },
+    {
+      "path": "predictions/281400/ood_topology/M2_s11.npz",
+      "bytes": 97629,
+      "sha256": "d5b8b4c32725c0651d668f0379fc9dbcfdffe4c2e8112a1425b74191fca16f70"
+    },
+    {
+      "path": "predictions/281400/ood_topology/M2_s23.npz",
+      "bytes": 97644,
+      "sha256": "5fefd6c016b7e1f77997747adcbf53ccff8a2ed907f18f8ed3bc47eda4948116"
+    },
+    {
+      "path": "predictions/281400/ood_topology/shared_correct_form.npz",
+      "bytes": 97711,
+      "sha256": "7545ac352b229e99f8b460d3813fa7b5dd899baaef69aadb3f05b9fa8ce2ac10"
+    },
+    {
+      "path": "predictions/281400/test/M2_s11.npz",
+      "bytes": 73303,
+      "sha256": "985d3f86db37396d468d1fa402e37d310d17a16585e79e8d5c67fef3b31bf578"
+    },
+    {
+      "path": "predictions/281400/test/M2_s23.npz",
+      "bytes": 73293,
+      "sha256": "255dcedde4d0254ca253e3a519a3b51680b4ff845b65107712163fab6c7667e4"
+    },
+    {
+      "path": "predictions/281400/test/shared_correct_form.npz",
+      "bytes": 73315,
+      "sha256": "42e4554f7f98ec389db1d1d9ef007802c9e9c82d79b0a9eb7949113ede7f2a5f"
+    },
+    {
+      "path": "predictions/281401/ood_parameters/M2_s11.npz",
+      "bytes": 73524,
+      "sha256": "33c0d498ac7c3dc51167f290ffe516dec7f752079a76b389e408a13326b86211"
+    },
+    {
+      "path": "predictions/281401/ood_parameters/M2_s23.npz",
+      "bytes": 73513,
+      "sha256": "642153197c485bb33fd35775862021b1f542239afff96a07b1753de16ac83381"
+    },
+    {
+      "path": "predictions/281401/ood_parameters/shared_correct_form.npz",
+      "bytes": 73549,
+      "sha256": "8ede669fa2c442eef63a614b0f32b43258a4e9f81ae20a1dc95f8d52cd51c9b1"
+    },
+    {
+      "path": "predictions/281401/ood_size/M2_s11.npz",
+      "bytes": 97671,
+      "sha256": "72694704f30da672b363963dd183a0b437d1497e08b1db2cc6a9c02568900709"
+    },
+    {
+      "path": "predictions/281401/ood_size/M2_s23.npz",
+      "bytes": 97665,
+      "sha256": "51c7b8085c9eae29f433a20b9c852839168f1a5c03eef7d778ac82d837336d5e"
+    },
+    {
+      "path": "predictions/281401/ood_size/shared_correct_form.npz",
+      "bytes": 97666,
+      "sha256": "32458fa6cf6b9d1969286bc89ef62795e7c17336ab0610735a6e2cc948633686"
+    },
+    {
+      "path": "predictions/281401/ood_topology/M2_s11.npz",
+      "bytes": 97723,
+      "sha256": "b4962d6712cb3b00cd3b675d387ca7758373cdab4e72a218647d3f7f7af4d04d"
+    },
+    {
+      "path": "predictions/281401/ood_topology/M2_s23.npz",
+      "bytes": 97705,
+      "sha256": "595e15b3fdb7dbe3c24619abd98949f979e989da998ea3114b9b0dc8af68f2d8"
+    },
+    {
+      "path": "predictions/281401/ood_topology/shared_correct_form.npz",
+      "bytes": 97721,
+      "sha256": "22285398581477d3664526c7cafe89eca79a7ba000baeca566b3a0b83af91808"
+    },
+    {
+      "path": "predictions/281401/test/M2_s11.npz",
+      "bytes": 73454,
+      "sha256": "1aec1b16f7b8f141ea6167eb376779e020a3f936b8deca317604880ed550f383"
+    },
+    {
+      "path": "predictions/281401/test/M2_s23.npz",
+      "bytes": 73456,
+      "sha256": "f80730771a2a4d0a78709f4fd8eecc44557dbfaa4795f424f6c13b66716f8dbb"
+    },
+    {
+      "path": "predictions/281401/test/shared_correct_form.npz",
+      "bytes": 73485,
+      "sha256": "fd6459dac9b1c0d085ed1678e851ff76ac9e575218938770c82059ce7acf4461"
+    },
+    {
+      "path": "predictions/281402/ood_parameters/M2_s11.npz",
+      "bytes": 73615,
+      "sha256": "31c1b6c1e67eaa79824514d332338a89a1e0bcc4ed79e819d76ecd9985c9e319"
+    },
+    {
+      "path": "predictions/281402/ood_parameters/M2_s23.npz",
+      "bytes": 73623,
+      "sha256": "2ef74ce8311aaa7534ed43e1988d388056d50a3e4b34722c6996a1bc8ba493ae"
+    },
+    {
+      "path": "predictions/281402/ood_parameters/shared_correct_form.npz",
+      "bytes": 73613,
+      "sha256": "5883fd3f4aec469caea810cf193a81272064058e0cd39970a782d2e765fc5be3"
+    },
+    {
+      "path": "predictions/281402/ood_size/M2_s11.npz",
+      "bytes": 97597,
+      "sha256": "97037567f09489b3ff5174a62a1059c63881ac717827e833f7bf97ffc2ecda7f"
+    },
+    {
+      "path": "predictions/281402/ood_size/M2_s23.npz",
+      "bytes": 97579,
+      "sha256": "3ca84bff8160a3667086edd7b0041fcef31dbec9d1a1e21e5f0686d343cb227b"
+    },
+    {
+      "path": "predictions/281402/ood_size/shared_correct_form.npz",
+      "bytes": 97581,
+      "sha256": "6a2ae835c9182e2638d234146c776a2b57fda84a4f57e635a2ce33076f2a9013"
+    },
+    {
+      "path": "predictions/281402/ood_topology/M2_s11.npz",
+      "bytes": 97695,
+      "sha256": "a9ba6173093435187c0be4472d762446526aff269867629fb3d41bea39548451"
+    },
+    {
+      "path": "predictions/281402/ood_topology/M2_s23.npz",
+      "bytes": 97648,
+      "sha256": "1bb6c08b9dd18fc5dfd6bfcacfb58ed93708551dde02236708d8097b56f1fa5a"
+    },
+    {
+      "path": "predictions/281402/ood_topology/shared_correct_form.npz",
+      "bytes": 97673,
+      "sha256": "d20d1e424119fe7971ebbe7d56109d8f673c86abad7578c0e37dcd97ff8b8acf"
+    },
+    {
+      "path": "predictions/281402/test/M2_s11.npz",
+      "bytes": 73465,
+      "sha256": "d92e588600c458b697c45f26ca9b02d5f96370175bd03370e47123f3c9bf7955"
+    },
+    {
+      "path": "predictions/281402/test/M2_s23.npz",
+      "bytes": 73471,
+      "sha256": "3ea011609d1f5cded73e7f516010d2a41a6be06a9cac2b1d69f0789c44c6b94b"
+    },
+    {
+      "path": "predictions/281402/test/shared_correct_form.npz",
+      "bytes": 73493,
+      "sha256": "8e568e822732a01b783ae52a450482d85bd1f46b04f8062755a03c5f9ed766a0"
+    },
+    {
+      "path": "predictions/281403/ood_parameters/M2_s11.npz",
+      "bytes": 73427,
+      "sha256": "270b762287ef1f153445f2c21ba1ecb7abfa39f5f1727ddd2a4b93d9bed7380f"
+    },
+    {
+      "path": "predictions/281403/ood_parameters/M2_s23.npz",
+      "bytes": 73465,
+      "sha256": "cac48c1526b6dd572b86428b955914c091ddb5038a4bc516770f23689836076e"
+    },
+    {
+      "path": "predictions/281403/ood_parameters/shared_correct_form.npz",
+      "bytes": 73444,
+      "sha256": "e71c7525e8795e91fbac52b97b9560d95314c486cc5e7daba57b01c0ddddd915"
+    },
+    {
+      "path": "predictions/281403/ood_size/M2_s11.npz",
+      "bytes": 97796,
+      "sha256": "230548775c598f567e8202840748afd96e27749dcfa1995d798efc38886875f7"
+    },
+    {
+      "path": "predictions/281403/ood_size/M2_s23.npz",
+      "bytes": 97804,
+      "sha256": "796e0265bfdf420e7c7927c6ae9adb57ac1baf126097b191f79a5ac6d314c5f3"
+    },
+    {
+      "path": "predictions/281403/ood_size/shared_correct_form.npz",
+      "bytes": 97796,
+      "sha256": "f3a03e61b79cab27b12df96df86f1acfce84d32b0c17a99527f8e9fa9a267b38"
+    },
+    {
+      "path": "predictions/281403/ood_topology/M2_s11.npz",
+      "bytes": 97794,
+      "sha256": "80722b92c36cd16937ec4f3b31cc6e069d76987f91c76eb79f54fdaef5e28287"
+    },
+    {
+      "path": "predictions/281403/ood_topology/M2_s23.npz",
+      "bytes": 97811,
+      "sha256": "9302726963c5b77bd5e9a87602ff4efe3bd7f151a2aac27d72fececd6686de13"
+    },
+    {
+      "path": "predictions/281403/ood_topology/shared_correct_form.npz",
+      "bytes": 97820,
+      "sha256": "b244e0dce1a1cb08db33ee982d74123cd4de3315896872ddedfcbe5529bcc7d2"
+    },
+    {
+      "path": "predictions/281403/test/M2_s11.npz",
+      "bytes": 73395,
+      "sha256": "fb7898a5826075285f222f31847fec85b9e0f6faa9a124a5cbae2c58ae489a1c"
+    },
+    {
+      "path": "predictions/281403/test/M2_s23.npz",
+      "bytes": 73424,
+      "sha256": "2befacd930545f34caf2ab211f416bd4149da00991ca67b36956e7945a24afb7"
+    },
+    {
+      "path": "predictions/281403/test/shared_correct_form.npz",
+      "bytes": 73402,
+      "sha256": "97eae2c216be0df7dbede5e3f11ed091d34e348ef06511bbf635507a28b1f34a"
+    },
+    {
+      "path": "predictions/281404/ood_parameters/M2_s11.npz",
+      "bytes": 73596,
+      "sha256": "449fdf2818535f2e3f40d5aad04b5ab3034ce50c1c5ee082798dad514277d6ec"
+    },
+    {
+      "path": "predictions/281404/ood_parameters/M2_s23.npz",
+      "bytes": 73580,
+      "sha256": "72f2ba7918cdccab84fa2fa07292b0ac7cc2f125a852414ebba5a93d0e0077a3"
+    },
+    {
+      "path": "predictions/281404/ood_parameters/shared_correct_form.npz",
+      "bytes": 73616,
+      "sha256": "952ab4c8138be062f47fc5b89ae8fa7566c8f33a9e51187d1eb1a504b188df49"
+    },
+    {
+      "path": "predictions/281404/ood_size/M2_s11.npz",
+      "bytes": 97635,
+      "sha256": "a3e6867bad6d8b62f2e0611702b3d07a9fce14c9c6a662018527a2cfc8719e8b"
+    },
+    {
+      "path": "predictions/281404/ood_size/M2_s23.npz",
+      "bytes": 97604,
+      "sha256": "ea8d7704a4615a21e9dfe97501524bec475240b5889777435c1d3648fe938f1c"
+    },
+    {
+      "path": "predictions/281404/ood_size/shared_correct_form.npz",
+      "bytes": 97614,
+      "sha256": "5c261bd90821c22eeac43cf7f9e4ac6a21455ba9230137c95ee1fc43771912b5"
+    },
+    {
+      "path": "predictions/281404/ood_topology/M2_s11.npz",
+      "bytes": 97785,
+      "sha256": "a312a30a230db4ff0c46b56af0cbe4d0357f1866cf57fe11d80695938d2be6ca"
+    },
+    {
+      "path": "predictions/281404/ood_topology/M2_s23.npz",
+      "bytes": 97786,
+      "sha256": "24c9509b1d15db51375587ce0c8011221a12193949548b7c1b4a744f8bcfefe5"
+    },
+    {
+      "path": "predictions/281404/ood_topology/shared_correct_form.npz",
+      "bytes": 97814,
+      "sha256": "e8aaa35a90b51d21f6e2cbaf554f4f6309ca288661e26218dbd3d8937e8c8d33"
+    },
+    {
+      "path": "predictions/281404/test/M2_s11.npz",
+      "bytes": 73362,
+      "sha256": "6436f5c6bdde0ebf24e1b8191b88f5994e7c6eda4ab9b327ba499c824f867e6a"
+    },
+    {
+      "path": "predictions/281404/test/M2_s23.npz",
+      "bytes": 73376,
+      "sha256": "4955e154150e17687293edda0b41a22163fb99e5de57c962feed2f0272dfeee2"
+    },
+    {
+      "path": "predictions/281404/test/shared_correct_form.npz",
+      "bytes": 73382,
+      "sha256": "6a0bd1136e2556fdd4a2e8a6a24eb05c656ec5960d0e2b20d74f14c6de88eb88"
+    },
+    {
+      "path": "predictions/281405/ood_parameters/M2_s11.npz",
+      "bytes": 73428,
+      "sha256": "4492540c7b5c6a19536c4a7192aaa74c5508b483d09caae2fd232132a3791406"
+    },
+    {
+      "path": "predictions/281405/ood_parameters/M2_s23.npz",
+      "bytes": 73427,
+      "sha256": "6029622e209e0db1dc5e81279f1c0e7c9804f6375fbc4a69c1d7e5d8ff392bdb"
+    },
+    {
+      "path": "predictions/281405/ood_parameters/shared_correct_form.npz",
+      "bytes": 73433,
+      "sha256": "1f1b8b3f023405cb5661d3814e554e58984d254e965fafc88e9d5f39b948c5fb"
+    },
+    {
+      "path": "predictions/281405/ood_size/M2_s11.npz",
+      "bytes": 97608,
+      "sha256": "03df99ce7234ab56fad8b66addff41ead13f8f447a3ca0de5eeea9679049a26c"
+    },
+    {
+      "path": "predictions/281405/ood_size/M2_s23.npz",
+      "bytes": 97621,
+      "sha256": "02dec3db68c14995108f425a77485b488b1868a9be1df8d10493c325af1f2100"
+    },
+    {
+      "path": "predictions/281405/ood_size/shared_correct_form.npz",
+      "bytes": 97620,
+      "sha256": "0738f2da55a26dd12e2a22365db2fc6d7a2f121bc91c11d8d8085fe777421f87"
+    },
+    {
+      "path": "predictions/281405/ood_topology/M2_s11.npz",
+      "bytes": 97922,
+      "sha256": "c42edec99a9d4d64703d60742a78c184d47a2ccb6337471ad28d40ebfb29aafc"
+    },
+    {
+      "path": "predictions/281405/ood_topology/M2_s23.npz",
+      "bytes": 97932,
+      "sha256": "852444ffd434178c993b0e40076c6acf8c62dcbffd1f4aab973e5aa2633792b8"
+    },
+    {
+      "path": "predictions/281405/ood_topology/shared_correct_form.npz",
+      "bytes": 97917,
+      "sha256": "57643d2abf364317ed457af7a92c33f3ca11fb2fcb520e13a6097a17d646fe6b"
+    },
+    {
+      "path": "predictions/281405/test/M2_s11.npz",
+      "bytes": 73458,
+      "sha256": "4b87c7e98097371a67e5677b3aaf27993fc9e63d1fc005a859d6dcd103c4ac2e"
+    },
+    {
+      "path": "predictions/281405/test/M2_s23.npz",
+      "bytes": 73461,
+      "sha256": "fa3f3b0664e3db8b5c87c886e70fb63c00eb5c0df05b3381f905acd0d74d18a8"
+    },
+    {
+      "path": "predictions/281405/test/shared_correct_form.npz",
+      "bytes": 73469,
+      "sha256": "2fb5b7142ab15a357ff953b975848d60813900f87d7687066019655c6ed451fa"
+    },
+    {
+      "path": "predictions/281406/ood_parameters/M2_s11.npz",
+      "bytes": 73588,
+      "sha256": "c11de84f3b3cdd4b21ca6269cd37978f58133f811ed94659bdf02ca877bf68aa"
+    },
+    {
+      "path": "predictions/281406/ood_parameters/M2_s23.npz",
+      "bytes": 73611,
+      "sha256": "c595377fc289696b18abf1d858dcd84018f2096a8ef9ab0391c33c100dbe0b4d"
+    },
+    {
+      "path": "predictions/281406/ood_parameters/shared_correct_form.npz",
+      "bytes": 73620,
+      "sha256": "fac4ad88fe1972a510f2866d7667f7fb2fdb413f116e73944e12b2fb4972cb50"
+    },
+    {
+      "path": "predictions/281406/ood_size/M2_s11.npz",
+      "bytes": 97747,
+      "sha256": "d9d11df04a133d48f41e14f3a5a5cea670d7b1d185f6ef70a6c50b965c33f577"
+    },
+    {
+      "path": "predictions/281406/ood_size/M2_s23.npz",
+      "bytes": 97755,
+      "sha256": "7915d371826e0f342a608447879c655e2468662170b477c4fc168b8ff83cac53"
+    },
+    {
+      "path": "predictions/281406/ood_size/shared_correct_form.npz",
+      "bytes": 97765,
+      "sha256": "3d2c18b0603b3271706fce951dd466f2426cf4d52479631e4008ffd5f08f0e66"
+    },
+    {
+      "path": "predictions/281406/ood_topology/M2_s11.npz",
+      "bytes": 97704,
+      "sha256": "80f441038b1980bd23aec3753ffb485d86240317e2d75012ab8315697ce2e038"
+    },
+    {
+      "path": "predictions/281406/ood_topology/M2_s23.npz",
+      "bytes": 97756,
+      "sha256": "7968c2c1ca3be9b72124e65ab618ec529fdcf79677ab7ee3d402154842d63ee0"
+    },
+    {
+      "path": "predictions/281406/ood_topology/shared_correct_form.npz",
+      "bytes": 97762,
+      "sha256": "0b48f53557231decd9de490827897034ccaba8cfdc8a89332149b33c2adfac0c"
+    },
+    {
+      "path": "predictions/281406/test/M2_s11.npz",
+      "bytes": 73403,
+      "sha256": "30b6c04631fb739f1d7993161a6d42304b2b89481de9ad9ba809a61f2d34a22d"
+    },
+    {
+      "path": "predictions/281406/test/M2_s23.npz",
+      "bytes": 73408,
+      "sha256": "fa08f2247ada6908bf5c5355f0e5b7620d017eca886aef35b70904426b9b3848"
+    },
+    {
+      "path": "predictions/281406/test/shared_correct_form.npz",
+      "bytes": 73413,
+      "sha256": "81c53ceb1e36ec302a09132dd383939a08293a365cf146bb7391deec6b034351"
+    },
+    {
+      "path": "predictions/281407/ood_parameters/M2_s11.npz",
+      "bytes": 73496,
+      "sha256": "6fadae03ae203acf2cb14b359e2796fc4abd115cbd092afa0ec33d712061b75c"
+    },
+    {
+      "path": "predictions/281407/ood_parameters/M2_s23.npz",
+      "bytes": 73478,
+      "sha256": "5c8c76cb0629f52babfdaf1f036f7b96e951fcee255e82d734b0e1d55d44b2ea"
+    },
+    {
+      "path": "predictions/281407/ood_parameters/shared_correct_form.npz",
+      "bytes": 73491,
+      "sha256": "2c0d5312cd496d19b9852bf59cbdd4e3c36ba899aa98425a439de375f10b3432"
+    },
+    {
+      "path": "predictions/281407/ood_size/M2_s11.npz",
+      "bytes": 97603,
+      "sha256": "dfb2cc21d80b38198eaa308ca954af30861eb5a46ac166632ac4d1e7dc3f608e"
+    },
+    {
+      "path": "predictions/281407/ood_size/M2_s23.npz",
+      "bytes": 97623,
+      "sha256": "b6835f3efd9f7949c3c4647bd0acb5b3384b32e99ef426f606acc2ca35c3b794"
+    },
+    {
+      "path": "predictions/281407/ood_size/shared_correct_form.npz",
+      "bytes": 97650,
+      "sha256": "b1dff2469228c26869f76e307eddcb67beb6b3c8d3e5a82bbbd623d5c43957de"
+    },
+    {
+      "path": "predictions/281407/ood_topology/M2_s11.npz",
+      "bytes": 97689,
+      "sha256": "68a6cfb22d33030463ebae7123d8b28d410de38f3d190e4aaf2a1f0e97811dff"
+    },
+    {
+      "path": "predictions/281407/ood_topology/M2_s23.npz",
+      "bytes": 97684,
+      "sha256": "84267ec45504027cdd44d027c25d44fd8bbdc62b0a98801d653426c67f63876e"
+    },
+    {
+      "path": "predictions/281407/ood_topology/shared_correct_form.npz",
+      "bytes": 97722,
+      "sha256": "0205668cf4b04645b4c0f54f5e148ef6871c142f66379422c47000f5efea09ae"
+    },
+    {
+      "path": "predictions/281407/test/M2_s11.npz",
+      "bytes": 73560,
+      "sha256": "5e905e9f1afe0452b60e34039200383c5893455cccdc3442cbfc99f3dd53b645"
+    },
+    {
+      "path": "predictions/281407/test/M2_s23.npz",
+      "bytes": 73566,
+      "sha256": "31e881961058b5635e751ecb5d0d6ac13e7aefad9cbef1512199c3078377fdc5"
+    },
+    {
+      "path": "predictions/281407/test/shared_correct_form.npz",
+      "bytes": 73585,
+      "sha256": "d1da756a78c0c54f3a820125e53d320eaf823420f2d17312cd8ddbae1d923899"
+    },
+    {
+      "path": "predictions/281408/ood_parameters/M2_s11.npz",
+      "bytes": 73542,
+      "sha256": "3321287e03bd929a647ef13df3d928449ea2e152255d4104bc23df4c92399b90"
+    },
+    {
+      "path": "predictions/281408/ood_parameters/M2_s23.npz",
+      "bytes": 73542,
+      "sha256": "64517377ad998ff8b6bb53e2b6aaa7dae6e1c8309e2d2c0a4d8dfd5d66a2fd7a"
+    },
+    {
+      "path": "predictions/281408/ood_parameters/shared_correct_form.npz",
+      "bytes": 73562,
+      "sha256": "d5a3bdc1bd32db45e2489ca82f92a2a9a8254efbc8cc17bfb4bfae0180c6d53b"
+    },
+    {
+      "path": "predictions/281408/ood_size/M2_s11.npz",
+      "bytes": 97680,
+      "sha256": "95793714ea902586c957bfc25252f59207d91eecde8dd802a0f3a24a5117f40a"
+    },
+    {
+      "path": "predictions/281408/ood_size/M2_s23.npz",
+      "bytes": 97663,
+      "sha256": "d048241da5c4ba76413fb38f6349d56a5913085b41a2f3cd0b4cda851c95e13e"
+    },
+    {
+      "path": "predictions/281408/ood_size/shared_correct_form.npz",
+      "bytes": 97629,
+      "sha256": "209ce56bad098f3d62bdd2aab9c028d71c1a854576659940ccfff5da43c0ef9f"
+    },
+    {
+      "path": "predictions/281408/ood_topology/M2_s11.npz",
+      "bytes": 97637,
+      "sha256": "5f5eb993f5eed6926da1f576973f8c00250d994422b527019d0eee6b115869d8"
+    },
+    {
+      "path": "predictions/281408/ood_topology/M2_s23.npz",
+      "bytes": 97614,
+      "sha256": "d87675a0b2e9d3845fa586c5fe0b652e9912e3f160cb659281228697a25abb7b"
+    },
+    {
+      "path": "predictions/281408/ood_topology/shared_correct_form.npz",
+      "bytes": 97639,
+      "sha256": "b3bc862a10a02dfdc1981fc380c351323c632d7df7634c583ae39983d888dc38"
+    },
+    {
+      "path": "predictions/281408/test/M2_s11.npz",
+      "bytes": 73478,
+      "sha256": "1e3650aee9ab14657a90e948c5d21fd33ff01267a3d97d1c1c8d89b26f3f28c4"
+    },
+    {
+      "path": "predictions/281408/test/M2_s23.npz",
+      "bytes": 73474,
+      "sha256": "239d51075930d78561df3e51961e40ad3c25516823664931f8c785a128a659f9"
+    },
+    {
+      "path": "predictions/281408/test/shared_correct_form.npz",
+      "bytes": 73488,
+      "sha256": "e1bb6329f6b83a3d0fa1ff047a1d60c6606a589a5c4246e67ccad681f70cb9c2"
+    },
+    {
+      "path": "predictions/281409/ood_parameters/M2_s11.npz",
+      "bytes": 73559,
+      "sha256": "1237a999c5d7b033db56e641ac713d5424980737d7fea19b4bb9eb4538ab9e91"
+    },
+    {
+      "path": "predictions/281409/ood_parameters/M2_s23.npz",
+      "bytes": 73597,
+      "sha256": "e2b6f95b0eb241e0f33da9191a9efe80b3dc24769fa79420e4aaed65030d158e"
+    },
+    {
+      "path": "predictions/281409/ood_parameters/shared_correct_form.npz",
+      "bytes": 73586,
+      "sha256": "b10d4051b492ed82370a56ac0bdf98ab88b8351b38e2c042e75be7e33be9faea"
+    },
+    {
+      "path": "predictions/281409/ood_size/M2_s11.npz",
+      "bytes": 97663,
+      "sha256": "834a80e011859f69286016154765652bf85fbd87e1aad6b46a40456a5aef2256"
+    },
+    {
+      "path": "predictions/281409/ood_size/M2_s23.npz",
+      "bytes": 97651,
+      "sha256": "b139504f580a715a5462649a20bbf08dbc1b7b209a670f53dd17c689a852090a"
+    },
+    {
+      "path": "predictions/281409/ood_size/shared_correct_form.npz",
+      "bytes": 97698,
+      "sha256": "e98955c552d9dfe52556ad5699feec0bee7bfc11045bd70033cce89cd029e6d8"
+    },
+    {
+      "path": "predictions/281409/ood_topology/M2_s11.npz",
+      "bytes": 97764,
+      "sha256": "f15affd568e7211169a6be9276084517fab46aee286aae54c87294fdfaf62eb0"
+    },
+    {
+      "path": "predictions/281409/ood_topology/M2_s23.npz",
+      "bytes": 97753,
+      "sha256": "034f9a34183614db97e1fa231dfa59222bae837b3e01ceb6913377cbcf809a38"
+    },
+    {
+      "path": "predictions/281409/ood_topology/shared_correct_form.npz",
+      "bytes": 97778,
+      "sha256": "af4c5c103a98bcc5d80189ba22eb928032b73f4403abde16dc2888570261cf08"
+    },
+    {
+      "path": "predictions/281409/test/M2_s11.npz",
+      "bytes": 73246,
+      "sha256": "de345e7fcdb0a573c8b0e1f540732a198879d1aa5c8cab44965dcc185b7aa8c1"
+    },
+    {
+      "path": "predictions/281409/test/M2_s23.npz",
+      "bytes": 73261,
+      "sha256": "3d9e1ab0f25e06d8da79ec567c0add79fc29a002c02651a0a8b9593daa1833d6"
+    },
+    {
+      "path": "predictions/281409/test/shared_correct_form.npz",
+      "bytes": 73275,
+      "sha256": "70309061d1be555a27233434cf9109298ccf0c2bac81ff951c919f2cd9cace45"
+    }
+  ]
+}

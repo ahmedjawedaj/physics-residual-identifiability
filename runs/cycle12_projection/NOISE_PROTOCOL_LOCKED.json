@@ -1,0 +1,15 @@
+{
+ "purpose": "Neural observation-noise robustness of existing M2/M4 vs 2025 equation-aligned P25 port",
+ "training_data_seeds": [1202,1203],
+ "optimizer_seed": 11,
+ "regimes": ["R1", "R2"],
+ "train_validation_noise": [0.005, 0.02],
+ "noise_rule": "Add independent Gaussian noise to q and v with channel-wise std measured from the split; no oracle labels",
+ "method": ["M2","M4","P25"],
+ "lambda_M4": 0.01,
+ "beta_P25_locked_from_clean_calibration": {"R1": 10.0, "R2": 1.0},
+ "train_iterations": 180,
+ "test_data_seeds": {"1202": 9502, "1203":9503},
+ "evaluation": "Clean state rollout from first observed clean state; 200-step position/velocity RMSE",
+ "interpretation": "Exploratory 2 train-data seed ablation, not statistically powered or full SOTA benchmark"
+}

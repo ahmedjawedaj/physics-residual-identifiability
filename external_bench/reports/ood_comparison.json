@@ -1,0 +1,62 @@
+[
+  {
+    "model": "M0",
+    "split": "test",
+    "num_graphs": 20,
+    "num_nodes": 5,
+    "steps": 30,
+    "position_rmse_at_horizon": 3.346079392940737e-05,
+    "velocity_rmse_at_horizon": 2.8898522941744886e-05,
+    "position_rmse_over_rollout": 2.024115019594319e-05
+  },
+  {
+    "model": "M0",
+    "split": "test",
+    "num_graphs": 24,
+    "num_nodes": 7,
+    "steps": 30,
+    "position_rmse_at_horizon": 4.725182589027099e-05,
+    "velocity_rmse_at_horizon": 4.128151340410113e-05,
+    "position_rmse_over_rollout": 2.8668524464592338e-05
+  },
+  {
+    "model": "M1",
+    "split": "test",
+    "num_graphs": 20,
+    "num_nodes": 5,
+    "steps": 30,
+    "position_rmse_at_horizon": 0.00020230792870279402,
+    "velocity_rmse_at_horizon": 0.0006326429429464042,
+    "position_rmse_over_rollout": 9.698327630758286e-05
+  },
+  {
+    "model": "M1",
+    "split": "test",
+    "num_graphs": 24,
+    "num_nodes": 7,
+    "steps": 30,
+    "position_rmse_at_horizon": 0.0002666499058250338,
+    "velocity_rmse_at_horizon": 0.000908489862922579,
+    "position_rmse_over_rollout": 0.00012626801617443562
+  },
+  {
+    "model": "M2",
+    "split": "test",
+    "num_graphs": 20,
+    "num_nodes": 5,
+    "steps": 30,
+    "position_rmse_at_horizon": 4.740711665363051e-05,
+    "velocity_rmse_at_horizon": 0.00014268442464526743,
+    "position_rmse_over_rollout": 2.5540273782098666e-05
+  },
+  {
+    "model": "M2",
+    "split": "test",
+    "num_graphs": 24,
+    "num_nodes": 7,
+    "steps": 30,
+    "position_rmse_at_horizon": 8.768449333729222e-05,
+    "velocity_rmse_at_horizon": 0.0002215251006418839,
+    "position_rmse_over_rollout": 4.529584475676529e-05
+  }
+]

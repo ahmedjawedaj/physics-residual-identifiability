@@ -1,0 +1,92 @@
+{
+  "method": "P25_global_orthogonal_projection_Eq13_port",
+  "not_original_paper_reproduction": true,
+  "source": "https://proceedings.mlr.press/v283/gyorok25a.html",
+  "regime": "R2",
+  "train_seed": 11,
+  "beta": 0.01,
+  "iterations": 90,
+  "hidden": 16,
+  "lr": 0.012,
+  "train_horizon": 5,
+  "batch": 32,
+  "best_step": 90,
+  "best_validation": 1.4365624006510794e-05,
+  "fitted_k": 0.7608470320701599,
+  "sample_policy": {
+    "max_trajectories": 24,
+    "time_stride": 10,
+    "reference_states": 504,
+    "physical_features": 3024
+  },
+  "comparison": "M2/M4 use the same differentiable RK4 and multi-horizon validation; projection objective differs.",
+  "elapsed_sec": 2.2,
+  "trace": [
+    {
+      "step": 1,
+      "train_mse": 0.0049473196268081665,
+      "global_penalty": 0.0,
+      "val": 0.09646030701696873,
+      "by_horizon": {
+        "5": 0.006151936016976833,
+        "25": 0.07039712276309729,
+        "50": 0.21283186227083206
+      }
+    },
+    {
+      "step": 20,
+      "train_mse": 6.026795745128766e-05,
+      "global_penalty": 0.0203299131244421,
+      "val": 4.4721527928004434e-05,
+      "by_horizon": {
+        "5": 4.17744686842525e-06,
+        "25": 3.4458135360182496e-05,
+        "50": 9.552900155540556e-05
+      }
+    },
+    {
+      "step": 40,
+      "train_mse": 8.347322363988496e-06,
+      "global_penalty": 0.02548769861459732,
+      "val": 0.0005800878692146701,
+      "by_horizon": {
+        "5": 3.158179606543854e-05,
+        "25": 0.00035006937105208635,
+        "50": 0.0013586124405264854
+      }
+    },
+    {
+      "step": 60,
+      "train_mse": 4.210723545838846e-06,
+      "global_penalty": 0.024624468758702278,
+      "val": 4.310653853660066e-05,
+      "by_horizon": {
+        "5": 3.418890685225051e-06,
+        "25": 2.9323474336706568e-05,
+        "50": 9.657725058787037e-05
+      }
+    },
+    {
+      "step": 80,
+      "train_mse": 1.1254193850618321e-05,
+      "global_penalty": 0.020958466455340385,
+      "val": 0.00047497959743244184,
+      "by_horizon": {
+        "5": 2.6089978746313136e-05,
+        "25": 0.0002813270621118136,
+        "50": 0.0011175217514391989
+      }
+    },
+    {
+      "step": 90,
+      "train_mse": 1.4241843473428162e-06,
+      "global_penalty": 0.023263119161128998,
+      "val": 1.4365624006510794e-05,
+      "by_horizon": {
+        "5": 8.44265883870321e-07,
+        "25": 8.944654155129683e-06,
+        "50": 3.330795198053238e-05
+      }
+    }
+  ]
+}

@@ -1,0 +1,900 @@
+{
+  "protocol": "RESIDUAL_STRESS20_V1",
+  "artifacts": [
+    {
+      "path": "ANALYSIS.json",
+      "bytes": 90343,
+      "sha256": "1a5bb0539f31fde35fcbedb470f3787a4475fefcbc6e0a6abd96d68d9b79b092"
+    },
+    {
+      "path": "FROZEN_PROTOCOL.json",
+      "bytes": 4481,
+      "sha256": "37449577c3779d91d2217d313e6ccf3b682c28a9e08358ff8adec49860895fa9"
+    },
+    {
+      "path": "PREREGISTRATION.json",
+      "bytes": 5337,
+      "sha256": "418a8f2583af227788fc47de53728350b35a87735f7ccdd24ca2faee4e5e97a2"
+    },
+    {
+      "path": "draws/291000/FITS.json",
+      "bytes": 28391,
+      "sha256": "32d43088784086930f48c979451e3c02807b11f34658db1e73ebfc6231c613f8"
+    },
+    {
+      "path": "draws/291000/RESULTS.json",
+      "bytes": 8079,
+      "sha256": "5e505332fe4de8c2cbc97e5d5060537a38675d8bf8c49c5de7719550f65eee73"
+    },
+    {
+      "path": "draws/291000/predictions/S0_control.npz",
+      "bytes": 323995,
+      "sha256": "71f6ba51876d7bf4b3f0e806d9b333bb23249ad7d13672499f5186f06407909c"
+    },
+    {
+      "path": "draws/291000/predictions/S1_cubic_0p75.npz",
+      "bytes": 323273,
+      "sha256": "493dd8cefa9e676bdb9dd10fb44222cd047add09304e2db1a70b44b52856f2c1"
+    },
+    {
+      "path": "draws/291000/predictions/S2_cubic_1p5.npz",
+      "bytes": 323107,
+      "sha256": "5bbcb1dadef89fea1507765c4bfbd1368072a4a88e0bc345d3a8465238178bfa"
+    },
+    {
+      "path": "draws/291000/predictions/S4_wrong_form.npz",
+      "bytes": 323767,
+      "sha256": "d458a0fdf87a5eec4f79e4824ba00e6a8eba2b563610fcb975626b3afaf47745"
+    },
+    {
+      "path": "draws/291000/predictions/S5a_noise_0p01.npz",
+      "bytes": 322938,
+      "sha256": "e283a47dea60a7bfd701161181e45705668db13408d5f5039f1f98a68c7a2a9b"
+    },
+    {
+      "path": "draws/291000/predictions/S5b_noise_0p03.npz",
+      "bytes": 323316,
+      "sha256": "8ec724ec8c8b90a2ebd614a95747d19593ddedef1e191e2a27d8a1fd00c61e4d"
+    },
+    {
+      "path": "draws/291000/predictions/ood_amplitude.npz",
+      "bytes": 323696,
+      "sha256": "78f77a4976df473fb63c06dba9b699f51f9abbd58d70af21fb5badc92841c808"
+    },
+    {
+      "path": "draws/291000/predictions/ood_parameters.npz",
+      "bytes": 323490,
+      "sha256": "8d452d083ded80aeaccf21538fa27413e19548ba0744140c2cd8c69673ddd9ba"
+    },
+    {
+      "path": "draws/291000/predictions/ood_topology.npz",
+      "bytes": 431438,
+      "sha256": "21e8657fbfa4097f4e3451b4ac670769dfe881a3b98cd812b23c3be7a281c9b7"
+    },
+    {
+      "path": "draws/291001/FITS.json",
+      "bytes": 28361,
+      "sha256": "9b433248fb54c6985662e81b75202843810dc35550c206c9cadfd7d9e98b28e0"
+    },
+    {
+      "path": "draws/291001/RESULTS.json",
+      "bytes": 8073,
+      "sha256": "f3426ab55ce4007c5678f2a3d41e0f177c3f4d1b8497734e00c2983007f6128a"
+    },
+    {
+      "path": "draws/291001/predictions/S0_control.npz",
+      "bytes": 323463,
+      "sha256": "46c24bb2e607bc7912e55a345215f04cc372a3c21cbf078ec6652f098f4fcd72"
+    },
+    {
+      "path": "draws/291001/predictions/S1_cubic_0p75.npz",
+      "bytes": 324115,
+      "sha256": "1f21258fa2df0b34fffa941ac893332087865ae6fafded2c377bed77721f470e"
+    },
+    {
+      "path": "draws/291001/predictions/S2_cubic_1p5.npz",
+      "bytes": 324209,
+      "sha256": "425f32c0bd4928f4569b6261142c7d7367f70390a39b957aecc093f32af8f333"
+    },
+    {
+      "path": "draws/291001/predictions/S4_wrong_form.npz",
+      "bytes": 323563,
+      "sha256": "f6d4a9114364348e10ba2d4bfeba53fa3046ea1637a457c9f9566a861279076a"
+    },
+    {
+      "path": "draws/291001/predictions/S5a_noise_0p01.npz",
+      "bytes": 323502,
+      "sha256": "68c038584b84f58abbad75d04402448c5830bbe10ffb6a426b0ce4761dc43504"
+    },
+    {
+      "path": "draws/291001/predictions/S5b_noise_0p03.npz",
+      "bytes": 323103,
+      "sha256": "40453e6061178b55ef4d482e99281a2a62669abd941a3f36fe7befbc2cc4cd4f"
+    },
+    {
+      "path": "draws/291001/predictions/ood_amplitude.npz",
+      "bytes": 323493,
+      "sha256": "da93569fdff50dbe59d297bd9ae5cf43b669ae29ceaa239f7d2b68616cb2e61c"
+    },
+    {
+      "path": "draws/291001/predictions/ood_parameters.npz",
+      "bytes": 323809,
+      "sha256": "81b85de10e24a2d8343d17899ec94a22fe4d300b351b6b8698af9a63c918e1c5"
+    },
+    {
+      "path": "draws/291001/predictions/ood_topology.npz",
+      "bytes": 431534,
+      "sha256": "4ad186e18d08536a011b8ea94528b4ef9e3bae9aa7fa8521ef79f374194263a4"
+    },
+    {
+      "path": "draws/291002/FITS.json",
+      "bytes": 28383,
+      "sha256": "964d9504ada342c1b83f18ef724d1329108dda40499213853e80131495e423e4"
+    },
+    {
+      "path": "draws/291002/RESULTS.json",
+      "bytes": 8070,
+      "sha256": "220ef6b36aad30ea73ce7cb42edcaeca9bd3456c2be75a6ccbfa067ae45a87d0"
+    },
+    {
+      "path": "draws/291002/predictions/S0_control.npz",
+      "bytes": 323617,
+      "sha256": "15b820bcba79f1d229675fd92646d6427739a1c0ecd6773ccec8a4d7638b5201"
+    },
+    {
+      "path": "draws/291002/predictions/S1_cubic_0p75.npz",
+      "bytes": 323518,
+      "sha256": "90d5f55889bd3aea2b76a6ce93476c29ba7819315e6a9566d208b1fd3daa7589"
+    },
+    {
+      "path": "draws/291002/predictions/S2_cubic_1p5.npz",
+      "bytes": 323571,
+      "sha256": "3548ea5f003656bc0f0c6111dae5b604e65707a987e54c30a86812f1fb97131a"
+    },
+    {
+      "path": "draws/291002/predictions/S4_wrong_form.npz",
+      "bytes": 323484,
+      "sha256": "2e3f08fb3a244c089f3f78f9b386da836d8d46ad2d9dd0262213619b4975274f"
+    },
+    {
+      "path": "draws/291002/predictions/S5a_noise_0p01.npz",
+      "bytes": 322884,
+      "sha256": "3990beec5b8b6b2f176ac8be79af5cb8aa32cec8bc4e6e2a32bfddad697dbc44"
+    },
+    {
+      "path": "draws/291002/predictions/S5b_noise_0p03.npz",
+      "bytes": 322285,
+      "sha256": "fe40f5542e3a14644018150e680ffaa4249c7059e1b9f2deb3a60f3c9934814c"
+    },
+    {
+      "path": "draws/291002/predictions/ood_amplitude.npz",
+      "bytes": 323783,
+      "sha256": "fc1530e8e724a8591fb04ac1366331f8fb2352edb9392e2b207c1ca804811af6"
+    },
+    {
+      "path": "draws/291002/predictions/ood_parameters.npz",
+      "bytes": 324193,
+      "sha256": "341bfc4aed834f4826eef536a8367a355482b4aaf6d55b23017d1c27279a7701"
+    },
+    {
+      "path": "draws/291002/predictions/ood_topology.npz",
+      "bytes": 431111,
+      "sha256": "8bab7fc5399baccb8d29d2df4000ba2293dc2b82a96f798922293fb767c240c8"
+    },
+    {
+      "path": "draws/291003/FITS.json",
+      "bytes": 28399,
+      "sha256": "4417acafd50385f7a577bb0092c641b1b9cd3ffe28e865dadd5496f8bb4ee343"
+    },
+    {
+      "path": "draws/291003/RESULTS.json",
+      "bytes": 8070,
+      "sha256": "d1a44b0dab5277a52f80f05d67570b1ef1e52eaaba3501a968492f6dc85dc0ab"
+    },
+    {
+      "path": "draws/291003/predictions/S0_control.npz",
+      "bytes": 323439,
+      "sha256": "cebb9aaebd769619bb97a9f4222c6e3ddae962a7f10d72b3a5eb65ed6ddc0e8f"
+    },
+    {
+      "path": "draws/291003/predictions/S1_cubic_0p75.npz",
+      "bytes": 323729,
+      "sha256": "442f17cb6aa5652d7e17e69265ba384bdff43b33958057758b388777285bfced"
+    },
+    {
+      "path": "draws/291003/predictions/S2_cubic_1p5.npz",
+      "bytes": 323415,
+      "sha256": "fc77bbdcd9a64f58fb9a5ccb11fc737936ca136ac2dc681bfd9468aa42c2ff8b"
+    },
+    {
+      "path": "draws/291003/predictions/S4_wrong_form.npz",
+      "bytes": 323856,
+      "sha256": "604789e659e19dabf91a0c61b03df5569672359047265d9bade51831ccd64b9d"
+    },
+    {
+      "path": "draws/291003/predictions/S5a_noise_0p01.npz",
+      "bytes": 322841,
+      "sha256": "199a204f36ab347ff030aed73da5fb6b9244bb2e7114bf4f7c9f6d15644c6151"
+    },
+    {
+      "path": "draws/291003/predictions/S5b_noise_0p03.npz",
+      "bytes": 323136,
+      "sha256": "c5d9efcb16a1428e242a4e72a8315f6fcc3f85664700fe7092e437d0cee4dd36"
+    },
+    {
+      "path": "draws/291003/predictions/ood_amplitude.npz",
+      "bytes": 323356,
+      "sha256": "53f54a74041a32d26c0b8ffe4bbd01531b9df70f0e25d392d85067fb984625f7"
+    },
+    {
+      "path": "draws/291003/predictions/ood_parameters.npz",
+      "bytes": 323990,
+      "sha256": "5b0f8ca15a34bbf84f618f7654cc3c9914bf4e8aad2fda50b923aed93b7225d9"
+    },
+    {
+      "path": "draws/291003/predictions/ood_topology.npz",
+      "bytes": 431582,
+      "sha256": "576cf7f29dd867bb48c0109da6ce25d7536609885198ddb1f37d2f731f3225d2"
+    },
+    {
+      "path": "draws/291004/FITS.json",
+      "bytes": 28410,
+      "sha256": "738b01bd6ea77790fb191e08f8e7546a6c2cdc950ead02324c4da661b058e798"
+    },
+    {
+      "path": "draws/291004/RESULTS.json",
+      "bytes": 8065,
+      "sha256": "801644c6a7cedf8f1fd60bf6ec56b3eeb4193e5ab69bbfcd504b3d7b2415816b"
+    },
+    {
+      "path": "draws/291004/predictions/S0_control.npz",
+      "bytes": 323585,
+      "sha256": "de9c8657808a290da37cae9c7473ee2cd17625ae97cb5c33bfaad364023800d2"
+    },
+    {
+      "path": "draws/291004/predictions/S1_cubic_0p75.npz",
+      "bytes": 323596,
+      "sha256": "3b9f3b426a66f839a85baa40c052ff0b9b8a4e51f17c27d1f263ae507f30ea5c"
+    },
+    {
+      "path": "draws/291004/predictions/S2_cubic_1p5.npz",
+      "bytes": 323722,
+      "sha256": "34f82c482b8c6f971ccdf701ef8e7700fd8f3d8d6a91a09632696e46dd962438"
+    },
+    {
+      "path": "draws/291004/predictions/S4_wrong_form.npz",
+      "bytes": 323744,
+      "sha256": "13ce781032167ebb505ab4d691aa9b445b42985091c7e2b5f6dca8bb16f1d20a"
+    },
+    {
+      "path": "draws/291004/predictions/S5a_noise_0p01.npz",
+      "bytes": 322864,
+      "sha256": "8feff255fb063ac7c2ce09c212969c13f62881ee4ff49ff871e2851a3896872d"
+    },
+    {
+      "path": "draws/291004/predictions/S5b_noise_0p03.npz",
+      "bytes": 322954,
+      "sha256": "3461fd835a3a76d61966e80482750c0eb16da3af2f1f7635b7c2709a1d1328fc"
+    },
+    {
+      "path": "draws/291004/predictions/ood_amplitude.npz",
+      "bytes": 323134,
+      "sha256": "e0d2ffd8e948e990d53cac7979e2f199b3de6fb8eaeec50b75a71bcc32271297"
+    },
+    {
+      "path": "draws/291004/predictions/ood_parameters.npz",
+      "bytes": 323510,
+      "sha256": "e2c5a6483279ac8310af7b5734ff643d95c7f9fd8b04e2b896015e00b8c445db"
+    },
+    {
+      "path": "draws/291004/predictions/ood_topology.npz",
+      "bytes": 431538,
+      "sha256": "b1f8c8d49be7188920ef3c13064ae8743be3cb096e5e538f2ed0392e8cae044d"
+    },
+    {
+      "path": "draws/291005/FITS.json",
+      "bytes": 28386,
+      "sha256": "986da97720232ed4972fde29b8e124e8d990671e76d0353e4e3a3330c5332b52"
+    },
+    {
+      "path": "draws/291005/RESULTS.json",
+      "bytes": 8068,
+      "sha256": "df763d82712172a09248237e3eb35be6d28af8dc262b0e1c96d5ed8e33dbd027"
+    },
+    {
+      "path": "draws/291005/predictions/S0_control.npz",
+      "bytes": 323352,
+      "sha256": "9094f945464dd3cb4aadffd4843a01361c2c7098775b5e057a263ac9c2e6414e"
+    },
+    {
+      "path": "draws/291005/predictions/S1_cubic_0p75.npz",
+      "bytes": 323796,
+      "sha256": "5eac9e131c662bea5fc5656abce6fb956e00157a9fac27608faa6b8e204f009b"
+    },
+    {
+      "path": "draws/291005/predictions/S2_cubic_1p5.npz",
+      "bytes": 323899,
+      "sha256": "7307762688cb8ba41bcde4780d9e7b19b718fd3c5d6b23569d8377bef2b76492"
+    },
+    {
+      "path": "draws/291005/predictions/S4_wrong_form.npz",
+      "bytes": 323246,
+      "sha256": "8334b82f2e67acbc46611cd282e9b9aa33e01c2d02a6ce76b980da6829fce948"
+    },
+    {
+      "path": "draws/291005/predictions/S5a_noise_0p01.npz",
+      "bytes": 323039,
+      "sha256": "c2b5906eebced9c86a7fe1f816fab2c00179968bd6fb2a3052cf3ab6695138e8"
+    },
+    {
+      "path": "draws/291005/predictions/S5b_noise_0p03.npz",
+      "bytes": 323064,
+      "sha256": "9b6bb76e14a9e4545e13b2fe60cdca1c74f200c9876951c18584bce8de6670cd"
+    },
+    {
+      "path": "draws/291005/predictions/ood_amplitude.npz",
+      "bytes": 323305,
+      "sha256": "3b4a3e127b4c7d0f1e6fea00cd97cdf51de90463b122c74151714a11a197db7a"
+    },
+    {
+      "path": "draws/291005/predictions/ood_parameters.npz",
+      "bytes": 323516,
+      "sha256": "3cabbef8f835ee842142e6bdad9cfd844d2236db05a9e6543664058302bf15ab"
+    },
+    {
+      "path": "draws/291005/predictions/ood_topology.npz",
+      "bytes": 431727,
+      "sha256": "33b574ea23639904a086e0e52921b24456c089d541834fd6d943ebaafbf769c1"
+    },
+    {
+      "path": "draws/291006/FITS.json",
+      "bytes": 28377,
+      "sha256": "f8a69c4d49984b165bbcb5507fd84160c77409be05cfbfcbec0b69f89ab822c8"
+    },
+    {
+      "path": "draws/291006/RESULTS.json",
+      "bytes": 8061,
+      "sha256": "f3b99e3ad7203342d30f22ea45cd08d2cbc4cebf09063f1ef4760c059cb95ac5"
+    },
+    {
+      "path": "draws/291006/predictions/S0_control.npz",
+      "bytes": 323629,
+      "sha256": "df35b1990a853b8892d66ae311a8f1d5c3e6a0328417978af6c89a13a7ad4ae3"
+    },
+    {
+      "path": "draws/291006/predictions/S1_cubic_0p75.npz",
+      "bytes": 324191,
+      "sha256": "425491b5bbebaa8ba077b007d2c6b344524527d6629d86ac351770a5b8fa49c7"
+    },
+    {
+      "path": "draws/291006/predictions/S2_cubic_1p5.npz",
+      "bytes": 323341,
+      "sha256": "d647d63043bc741d3fe7b068c29f5c3b9d4da65d426a89d05f3661e7c89533ed"
+    },
+    {
+      "path": "draws/291006/predictions/S4_wrong_form.npz",
+      "bytes": 324034,
+      "sha256": "f4203e092aba682d90240ab0ec4309ca2f45db47b20d3bcd07fe76f17468de1c"
+    },
+    {
+      "path": "draws/291006/predictions/S5a_noise_0p01.npz",
+      "bytes": 323019,
+      "sha256": "9ffe1e1ba9f4d6dba8635fe1879e70ccdd43bcef77955a594f0272a84303c73a"
+    },
+    {
+      "path": "draws/291006/predictions/S5b_noise_0p03.npz",
+      "bytes": 323406,
+      "sha256": "857ba1ac1a3f3d5f96291a6dd10604a9ba2f757de6a6ff461b37438a96a73cb9"
+    },
+    {
+      "path": "draws/291006/predictions/ood_amplitude.npz",
+      "bytes": 323392,
+      "sha256": "dd732ae75794d8eae76a15ddc8a33b8e3d8a4e160e1ace045cac2c117fa98ee2"
+    },
+    {
+      "path": "draws/291006/predictions/ood_parameters.npz",
+      "bytes": 323886,
+      "sha256": "87744274ccfbd662af2e44bc92d22214410b4ea4d440c0a259591932b5847f39"
+    },
+    {
+      "path": "draws/291006/predictions/ood_topology.npz",
+      "bytes": 431343,
+      "sha256": "2c683455990148b54c98e92149bc58504e79b25e6d3eb6ff93aa4cdc88a84353"
+    },
+    {
+      "path": "draws/291007/FITS.json",
+      "bytes": 28385,
+      "sha256": "987994e34eb3e2ca8f341618d6ad9407377af13846c6c2a8f87c4962016fef7e"
+    },
+    {
+      "path": "draws/291007/RESULTS.json",
+      "bytes": 8064,
+      "sha256": "5c4c2c398dca09b3f096996cb0932104b38d93580ab69e6e6442c4ee040af432"
+    },
+    {
+      "path": "draws/291007/predictions/S0_control.npz",
+      "bytes": 323282,
+      "sha256": "360fa68fb8ba2986104faed68181f75b2feb81b7231f377b161a52d0d7b42091"
+    },
+    {
+      "path": "draws/291007/predictions/S1_cubic_0p75.npz",
+      "bytes": 323710,
+      "sha256": "35d581c7a47cae0da4e2e1aa62951451d15190fbbc4cdd058d8043b6c2a38502"
+    },
+    {
+      "path": "draws/291007/predictions/S2_cubic_1p5.npz",
+      "bytes": 323872,
+      "sha256": "50362ed24d3477d364f4e0ae1b5d4791c0bf77b77531324edb606a8598e19439"
+    },
+    {
+      "path": "draws/291007/predictions/S4_wrong_form.npz",
+      "bytes": 323759,
+      "sha256": "cf1db128ea6518b3bcf1d569a182e9bdaca826c691a915e3839ecb05dbafc706"
+    },
+    {
+      "path": "draws/291007/predictions/S5a_noise_0p01.npz",
+      "bytes": 323485,
+      "sha256": "ac259f490bcbc0e27c684b9577380ca5fe0c5a12d80a5395139ab4189a5a5293"
+    },
+    {
+      "path": "draws/291007/predictions/S5b_noise_0p03.npz",
+      "bytes": 323295,
+      "sha256": "d6a41e3e4a1c8e1ee4df338b3a0f9625e131231d6d7cb3df500f89cbaaa8bf4f"
+    },
+    {
+      "path": "draws/291007/predictions/ood_amplitude.npz",
+      "bytes": 323363,
+      "sha256": "6a289159cce3ff68fe874ddbf3f98ea4f55cbd5b0e118851ad0feded157be0cd"
+    },
+    {
+      "path": "draws/291007/predictions/ood_parameters.npz",
+      "bytes": 323939,
+      "sha256": "73feb958fd8399a3ff65612f27785f5b812ae7750b2a808a48ac1f572995991b"
+    },
+    {
+      "path": "draws/291007/predictions/ood_topology.npz",
+      "bytes": 431761,
+      "sha256": "6e69f52effe2eeb79ba5c44aac17376b5db883382e9c8763e9ed0e312ea3640d"
+    },
+    {
+      "path": "draws/291008/FITS.json",
+      "bytes": 28396,
+      "sha256": "9dfbdd8047a4d5c1219b22f57bed751ed819002138b0291fd16ec5e8ebb3660e"
+    },
+    {
+      "path": "draws/291008/RESULTS.json",
+      "bytes": 8075,
+      "sha256": "0ff48bec59aab6b000c8555a7c32f4994ecce75ce12569d9896b8747755d4142"
+    },
+    {
+      "path": "draws/291008/predictions/S0_control.npz",
+      "bytes": 323852,
+      "sha256": "9b208537d3c7fe91a6581c72c00f655b235960ea6b638be97778e05eb5da431c"
+    },
+    {
+      "path": "draws/291008/predictions/S1_cubic_0p75.npz",
+      "bytes": 323378,
+      "sha256": "b8e5ec9e5959d484fd8bd5856b213f4da2ea21fa150cc69d12483381ec5058c2"
+    },
+    {
+      "path": "draws/291008/predictions/S2_cubic_1p5.npz",
+      "bytes": 324082,
+      "sha256": "8f43e4d8e62aa888adfed0b5111b494f33bf63c4cdd5eed64085689b37da4553"
+    },
+    {
+      "path": "draws/291008/predictions/S4_wrong_form.npz",
+      "bytes": 323749,
+      "sha256": "2c74654cdce036401083aada55912e10d3368ae2860c2c06f6c7d3d42222553d"
+    },
+    {
+      "path": "draws/291008/predictions/S5a_noise_0p01.npz",
+      "bytes": 322457,
+      "sha256": "87ea0fa8e165697112101ef1d72e80fca7803b075986a86a3fdc16ee299cf9c6"
+    },
+    {
+      "path": "draws/291008/predictions/S5b_noise_0p03.npz",
+      "bytes": 323773,
+      "sha256": "7f19494085057fbdcefcb65a57fcee07445b412ed8ba38696fd31fdac3bda0eb"
+    },
+    {
+      "path": "draws/291008/predictions/ood_amplitude.npz",
+      "bytes": 323918,
+      "sha256": "9b01ab6c037db1fbaad7c719508c32fbd8a4a94e7464ec6ef42d8b3c0b0ce051"
+    },
+    {
+      "path": "draws/291008/predictions/ood_parameters.npz",
+      "bytes": 323960,
+      "sha256": "ee59fc5e820ae8bd3c5dfd0d68cf557b0615fcd1665924da97d501669da36c20"
+    },
+    {
+      "path": "draws/291008/predictions/ood_topology.npz",
+      "bytes": 431539,
+      "sha256": "37434b142f1b22240ef0408c3f56893ff3115b3066690f51e6e2ce2c93984d25"
+    },
+    {
+      "path": "draws/291009/FITS.json",
+      "bytes": 28407,
+      "sha256": "8dc7f5336c0e062cf16ac76ef93aa1dd5b22d7e5f57d4dbe046eeec910902450"
+    },
+    {
+      "path": "draws/291009/RESULTS.json",
+      "bytes": 8073,
+      "sha256": "b58a4dcab2b39ce63332afa552f44fd35118e4535fa80695c6278d39d7079f75"
+    },
+    {
+      "path": "draws/291009/predictions/S0_control.npz",
+      "bytes": 324501,
+      "sha256": "2d46b79d11c3927aaa183d0a1a76776be7c724d064615247940ccacd0a8473e8"
+    },
+    {
+      "path": "draws/291009/predictions/S1_cubic_0p75.npz",
+      "bytes": 323273,
+      "sha256": "0cd1755ed7ca5d04651e7495e192690ffadf5a93d5e07ba94d9fe6813c847d9a"
+    },
+    {
+      "path": "draws/291009/predictions/S2_cubic_1p5.npz",
+      "bytes": 323724,
+      "sha256": "54428f0c96d08619c0842d38d2341ef37425d5e53bb71e0d1a8f047e9319d3b9"
+    },
+    {
+      "path": "draws/291009/predictions/S4_wrong_form.npz",
+      "bytes": 323885,
+      "sha256": "60823d65afb5c5c9a5fc7447838fe61c6140ff74b5ac599763ca340e99cb2449"
+    },
+    {
+      "path": "draws/291009/predictions/S5a_noise_0p01.npz",
+      "bytes": 322421,
+      "sha256": "0ab58bb4a246655f961160f1f6325cbb27c2637e64d0b5c006e1a36de87065c8"
+    },
+    {
+      "path": "draws/291009/predictions/S5b_noise_0p03.npz",
+      "bytes": 323276,
+      "sha256": "8d9068b441578cd4b0bc59348c5f605fb85c51ae5d2800da88fce470c838328a"
+    },
+    {
+      "path": "draws/291009/predictions/ood_amplitude.npz",
+      "bytes": 323351,
+      "sha256": "e5855aeebba5a47e5889459ebefef0b1fc01584e5ac39cf6ac7530f6aeb2586c"
+    },
+    {
+      "path": "draws/291009/predictions/ood_parameters.npz",
+      "bytes": 323645,
+      "sha256": "8998aeb46062066b6b6479960a4b323cea110ddd98b7f9d709bfa25d859c3f0d"
+    },
+    {
+      "path": "draws/291009/predictions/ood_topology.npz",
+      "bytes": 431463,
+      "sha256": "2e424b2c7b1e0cd7c912b64618b13628f68b930545d98b3461d662676d0e3139"
+    },
+    {
+      "path": "draws/291010/FITS.json",
+      "bytes": 28388,
+      "sha256": "27a8e824f9a237cb890b38a442534b6508beeaa3ff3202d864803681f0553eb5"
+    },
+    {
+      "path": "draws/291010/RESULTS.json",
+      "bytes": 8070,
+      "sha256": "956651e2ee5bfb78aeda95fcf65e1ba5339b7878b8bd95c7e91e24b232126cec"
+    },
+    {
+      "path": "draws/291010/predictions/S0_control.npz",
+      "bytes": 323670,
+      "sha256": "d0ea11d58e7144ad8f6f2c7cdf9542ea5f8ced3ef1632c69880ae5810aa00140"
+    },
+    {
+      "path": "draws/291010/predictions/S1_cubic_0p75.npz",
+      "bytes": 323355,
+      "sha256": "07c73858565a166d50e700b4204843371513afea2b78c0a4c06fbeaa5113b2ee"
+    },
+    {
+      "path": "draws/291010/predictions/S2_cubic_1p5.npz",
+      "bytes": 323573,
+      "sha256": "15d74d0cbd29a07a370edc41c71ac70bea1c242b010dc07a3d15d0617d2425e1"
+    },
+    {
+      "path": "draws/291010/predictions/S4_wrong_form.npz",
+      "bytes": 323748,
+      "sha256": "2af17751a7af6cdbeb6e7deb1fd68de61d1001cc8ec0ebe6dc07b8c08cf4d138"
+    },
+    {
+      "path": "draws/291010/predictions/S5a_noise_0p01.npz",
+      "bytes": 322807,
+      "sha256": "f060bb74f833d3ec312ee7b4fee93562013cc5c1c2d5b59ab424679232487101"
+    },
+    {
+      "path": "draws/291010/predictions/S5b_noise_0p03.npz",
+      "bytes": 322027,
+      "sha256": "7023b98e5bada2fb032da013107d1d8aefca4240a033c9cb33134afabaec78c0"
+    },
+    {
+      "path": "draws/291010/predictions/ood_amplitude.npz",
+      "bytes": 323369,
+      "sha256": "681e905204cb4147adb602423a6e120bd770aa7b7568c32d31fc20c990ea355d"
+    },
+    {
+      "path": "draws/291010/predictions/ood_parameters.npz",
+      "bytes": 323946,
+      "sha256": "503758763f899a05bbd4b2c1f1ba5c5f7c01c7d5a4a40e3a8132f355fef3811a"
+    },
+    {
+      "path": "draws/291010/predictions/ood_topology.npz",
+      "bytes": 431211,
+      "sha256": "b60272aadc94004198e6e3af6d4d9f6f5d526a51268614619647e1343fe411b8"
+    },
+    {
+      "path": "draws/291011/FITS.json",
+      "bytes": 28361,
+      "sha256": "57d98906d6c6ce56f3de01977d140a5426577f02417c33278727f4750b4049e0"
+    },
+    {
+      "path": "draws/291011/RESULTS.json",
+      "bytes": 8078,
+      "sha256": "2d17638686621655934172f2145c3bc2194bfbe6eebee67716ac40acfc66e9de"
+    },
+    {
+      "path": "draws/291011/predictions/S0_control.npz",
+      "bytes": 323387,
+      "sha256": "692129c606170542f6e794aa196b851d28bf6f7c11c4a7d07219c69a606ebba4"
+    },
+    {
+      "path": "draws/291011/predictions/S1_cubic_0p75.npz",
+      "bytes": 323673,
+      "sha256": "d44340316962b6cf472dcb8997bcce0fd88562645f758e728834c351e1b3ecb4"
+    },
+    {
+      "path": "draws/291011/predictions/S2_cubic_1p5.npz",
+      "bytes": 323883,
+      "sha256": "b8badd11ca8837b728e086d54327d885de57d1fb4a230f7ff266dd1ec00c1402"
+    },
+    {
+      "path": "draws/291011/predictions/S4_wrong_form.npz",
+      "bytes": 323786,
+      "sha256": "3fa5116454a711cf7eebbc2af1e04848d2e3b406fbd82b38af688f8d7eb87a36"
+    },
+    {
+      "path": "draws/291011/predictions/S5a_noise_0p01.npz",
+      "bytes": 322675,
+      "sha256": "74b55b8c057b0f75d49e73fba268e083fa98f21aa79164f4cb88600c2806914f"
+    },
+    {
+      "path": "draws/291011/predictions/S5b_noise_0p03.npz",
+      "bytes": 323278,
+      "sha256": "b4d078b7bd482ad8e43d68f47f31d409bafef7869ed481a8922663c4bd285e63"
+    },
+    {
+      "path": "draws/291011/predictions/ood_amplitude.npz",
+      "bytes": 323389,
+      "sha256": "5a4a5b9da71e97ff30b38673430bbc585ab140f6479b34444c9124ac1ce5d495"
+    },
+    {
+      "path": "draws/291011/predictions/ood_parameters.npz",
+      "bytes": 323969,
+      "sha256": "3273e00de0c04d3c164da699ccb0e4d773ed433cd73a299ef169f32cf467cda2"
+    },
+    {
+      "path": "draws/291011/predictions/ood_topology.npz",
+      "bytes": 430849,
+      "sha256": "1d12ae08838b7aed004b476523d8a47233c1ee5701a66a8c2fff2eaceaced1e6"
+    },
+    {
+      "path": "draws/291012/FITS.json",
+      "bytes": 28412,
+      "sha256": "57defd031990014eecd367b26e7ae1291fa68e2fb29b6619513e2f19a060c02b"
+    },
+    {
+      "path": "draws/291012/RESULTS.json",
+      "bytes": 8085,
+      "sha256": "c0d0b59164272d38319730bf63a460a139b315d9c01e128024588f86a75abe62"
+    },
+    {
+      "path": "draws/291012/predictions/S0_control.npz",
+      "bytes": 324052,
+      "sha256": "33eab72a8dd5129a8fc30f1aa9ddbb5be4d9f0140823b6690ebbcf960f11c02c"
+    },
+    {
+      "path": "draws/291012/predictions/S1_cubic_0p75.npz",
+      "bytes": 323879,
+      "sha256": "d75fb159b61e60ba2dfce08045eaa7f354da90471b33d099043a65a002946589"
+    },
+    {
+      "path": "draws/291012/predictions/S2_cubic_1p5.npz",
+      "bytes": 323600,
+      "sha256": "382e7c3f869ee7b015d8f5e59e6c2aecdf7057bcd11ff8dd6fe11932f4a7db72"
+    },
+    {
+      "path": "draws/291012/predictions/S4_wrong_form.npz",
+      "bytes": 323767,
+      "sha256": "9acde75263526d1bebae88a0813428b6ed97feaee6b047556dfec17b5484d6a5"
+    },
+    {
+      "path": "draws/291012/predictions/S5a_noise_0p01.npz",
+      "bytes": 322992,
+      "sha256": "c230c364318e87ae281ccb4825ff08838f56faca2322842298bfd3ed4fe0529b"
+    },
+    {
+      "path": "draws/291012/predictions/S5b_noise_0p03.npz",
+      "bytes": 322807,
+      "sha256": "ccbe67c7f5a2bd9997c32403d0ebdcde4160d0de4a643a677a69696e61f9d94c"
+    },
+    {
+      "path": "draws/291012/predictions/ood_amplitude.npz",
+      "bytes": 324120,
+      "sha256": "ddf876d77afab0a4d9c9f9204bec44e539d61a5d881821bdc1b4589d74df60a3"
+    },
+    {
+      "path": "draws/291012/predictions/ood_parameters.npz",
+      "bytes": 324287,
+      "sha256": "5e4ddbde57ea464eb834975df04a949a04e3b8f3855ffc1d445130008e0acacb"
+    },
+    {
+      "path": "draws/291012/predictions/ood_topology.npz",
+      "bytes": 431316,
+      "sha256": "539434373cefc9eea7801eb9df17bf40b11256bb9490ad21541b25dfe7fbb70c"
+    },
+    {
+      "path": "draws/291013/FITS.json",
+      "bytes": 28378,
+      "sha256": "c1594ce04fb4ba6fdbfcd4c0ed1d5871d2421d2a4eaba5b11db408ed68069141"
+    },
+    {
+      "path": "draws/291013/RESULTS.json",
+      "bytes": 8069,
+      "sha256": "d3a89f7c271312b5ca9379855c20a70f363e4014b7d750e4be209b714d8d9712"
+    },
+    {
+      "path": "draws/291013/predictions/S0_control.npz",
+      "bytes": 323159,
+      "sha256": "06c1a44a65243b3783d65ecd5ed82ff7b5c645f848a51be8289f92f878ac3272"
+    },
+    {
+      "path": "draws/291013/predictions/S1_cubic_0p75.npz",
+      "bytes": 323577,
+      "sha256": "a1c11d89cf2106c903a8f172dc045f57a6ea2490df3d29c586877c81ee1c6408"
+    },
+    {
+      "path": "draws/291013/predictions/S2_cubic_1p5.npz",
+      "bytes": 323668,
+      "sha256": "77009846e591cd4a5d35e24fb368ebe4d08edece1c8e45085aa38f4baff0e190"
+    },
+    {
+      "path": "draws/291013/predictions/S4_wrong_form.npz",
+      "bytes": 323827,
+      "sha256": "ff3eb8dbf5eb4bb537170a1791f514b75c9b065c8a11620baaa2f0a77ddba470"
+    },
+    {
+      "path": "draws/291013/predictions/S5a_noise_0p01.npz",
+      "bytes": 322973,
+      "sha256": "3145cbc302edb15ef9baadba450d9843a93309f1c980fbf2adc33084cad64bdb"
+    },
+    {
+      "path": "draws/291013/predictions/S5b_noise_0p03.npz",
+      "bytes": 322240,
+      "sha256": "6f17266589a1ee0f700699de990ca84eb1136cea7680047fedcb5d126fe7abbd"
+    },
+    {
+      "path": "draws/291013/predictions/ood_amplitude.npz",
+      "bytes": 324006,
+      "sha256": "372e62fb68de8e4ec6d742cd66a1e124706092c730f18bbb9686a9d26f9fd911"
+    },
+    {
+      "path": "draws/291013/predictions/ood_parameters.npz",
+      "bytes": 324491,
+      "sha256": "71773198f71ddc75a09b9f2508b5f6b557564ff34ac55befdabf876ad21d5b4a"
+    },
+    {
+      "path": "draws/291013/predictions/ood_topology.npz",
+      "bytes": 431610,
+      "sha256": "783d4c3e84d39c0a3f46991958766b92245f65a1e9e1b72071945e0f7b5a2eb4"
+    },
+    {
+      "path": "draws/291014/FITS.json",
+      "bytes": 28358,
+      "sha256": "fed8ec82d12015cfe786b397891c0e2d2876794fe041c0fa15e586b8e17702de"
+    },
+    {
+      "path": "draws/291014/RESULTS.json",
+      "bytes": 8065,
+      "sha256": "8f43069fb1bd91fc837fe7f754750ce0de76d94fc481441fa19b6494c56efb04"
+    },
+    {
+      "path": "draws/291014/predictions/S0_control.npz",
+      "bytes": 323578,
+      "sha256": "4b0ffdc9b7be83e842b0d9bd11cc692b3005551f2e685fbb1c8cf6e52f2145df"
+    },
+    {
+      "path": "draws/291014/predictions/S1_cubic_0p75.npz",
+      "bytes": 323381,
+      "sha256": "0b6aae60d418ea20417dd8558faaf6eaa00d5ea0aad7879ef4de5ae26a6b6fbf"
+    },
+    {
+      "path": "draws/291014/predictions/S2_cubic_1p5.npz",
+      "bytes": 323827,
+      "sha256": "1e4bbc9909c8caf22262588deb96a5e5eed68b5c8c18dbd5abfee91669cffdea"
+    },
+    {
+      "path": "draws/291014/predictions/S4_wrong_form.npz",
+      "bytes": 323659,
+      "sha256": "9a30b99dce52276f01f7042eed3dbfd459f58e2cdae24cb959aa32e8d6aa504d"
+    },
+    {
+      "path": "draws/291014/predictions/S5a_noise_0p01.npz",
+      "bytes": 322582,
+      "sha256": "1842e13acfc7340791f45c152ef111a674fb730721e774a37a4b8f168962d7ff"
+    },
+    {
+      "path": "draws/291014/predictions/S5b_noise_0p03.npz",
+      "bytes": 322156,
+      "sha256": "8faf9e7f16832445c8529509dde6dff2f5eab3d4a31e9e198fbb206b4853e3a0"
+    },
+    {
+      "path": "draws/291014/predictions/ood_amplitude.npz",
+      "bytes": 323373,
+      "sha256": "23c47536ce039f0d58050168b5982ce3f2de9db05e5e287e97707dca487af1ec"
+    },
+    {
+      "path": "draws/291014/predictions/ood_parameters.npz",
+      "bytes": 324054,
+      "sha256": "d7dcb0f0c1aaa30b95019da475b6a007a95990459ce1e8ab9755e618e37daaf7"
+    },
+    {
+      "path": "draws/291014/predictions/ood_topology.npz",
+      "bytes": 431463,
+      "sha256": "499cf45462fd6abe6a688b9604518fe8137cb655da41d49f150cf05bcc439726"
+    },
+    {
+      "path": "draws/291015/FITS.json",
+      "bytes": 28392,
+      "sha256": "918e8ce61bf673790d49874356562b3c7543a8972a0c0f4e1481375b655e9fb0"
+    },
+    {
+      "path": "draws/291015/RESULTS.json",
+      "bytes": 8076,
+      "sha256": "d1971f3e9bc659e88b9ae8ddf3dfba8f9ce95c10b37a47b51a982213ef827ed5"
+    },
+    {
+      "path": "draws/291015/predictions/S0_control.npz",
+      "bytes": 323874,
+      "sha256": "65d1d08f473e15c129bab06640663e008f67c474f846db862a83dd6eedb27ce7"
+    },
+    {
+      "path": "draws/291015/predictions/S1_cubic_0p75.npz",
+      "bytes": 323601,
+      "sha256": "c0f1186260bf355e7a58704cfcbb52147f3a44176dcedef5f05194abf66f145a"
+    },
+    {
+      "path": "draws/291015/predictions/S2_cubic_1p5.npz",
+      "bytes": 323862,
+      "sha256": "c6166052f33ff3dad03384cca33766c97d3b41afb7fc6ca6455b3d72977c6dc4"
+    },
+    {
+      "path": "draws/291015/predictions/S4_wrong_form.npz",
+      "bytes": 323869,
+      "sha256": "68812e890a14bde9376a2562062748b96b3fc01d617ae5f2c7708b86879798c1"
+    },
+    {
+      "path": "draws/291015/predictions/S5a_noise_0p01.npz",
+      "bytes": 322599,
+      "sha256": "e1951873ecbb6ba8e82686cc12710a3b90f1fb402eecc967d3cda6c7d610ee49"
+    },
+    {
+      "path": "draws/291015/predictions/S5b_noise_0p03.npz",
+      "bytes": 322318,
+      "sha256": "bb9a246d73216b3356e83a54318e745c76af5e08acdfdd77482442a4dfeeec5d"
+    },
+    {
+      "path": "draws/291015/predictions/ood_amplitude.npz",
+      "bytes": 324115,
+      "sha256": "bfd6ff1a66d85d5b265a84ca0c9991e416d35858ae5c55c63d47c97faa552831"
+    },
+    {
+      "path": "draws/291015/predictions/ood_parameters.npz",
+      "bytes": 324143,
+      "sha256": "e443cd8014314ef9845a96c0c89036bec0b852b039985bddd9c07dc85925a8b8"
+    },
+    {
+      "path": "draws/291015/predictions/ood_topology.npz",
+      "bytes": 431665,
+      "sha256": "1fa666a2c9bc71cf244fc42d6f557b46ea9fc700d79fbcd1f159782c70f03031"
+    }
+  ]
+}

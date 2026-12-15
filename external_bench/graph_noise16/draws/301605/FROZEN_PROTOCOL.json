@@ -1,0 +1,27 @@
+{
+  "dataset_seed": 301605,
+  "dataset_seeds": [
+    301601,
+    301602,
+    301603,
+    301604,
+    301605
+  ],
+  "dt": 0.05,
+  "id": "GRAPH_NOISE16_V1",
+  "models": [
+    "M0",
+    "M2",
+    "M4"
+  ],
+  "ood_noise_std": 0.06,
+  "optimizer_seeds": [
+    11,
+    23
+  ],
+  "primary": "ordinary_observed_initial_50_step_position_rmse_M2_minus_M0",
+  "source": "locally_generated_scalar_graph_synthetic_not_real_world",
+  "steps": 201,
+  "train_noise_std": 0.01,
+  "updates": 120
+}

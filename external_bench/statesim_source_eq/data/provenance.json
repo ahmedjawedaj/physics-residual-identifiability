@@ -1,0 +1,34 @@
+{
+  "kind": "source_equations_replication",
+  "NOT": "NOT published Stuttgart dataset, NOT original official dataset splits",
+  "source_code": "https://github.com/Dany-L/statesim/blob/main/src/statesim/system/coupled_msd.py",
+  "source_sha": "13dede24bb19a3c7c5ce5a2eca458c038fbcb9fc",
+  "original_config_sha": "84e681dbbf0b6c9b68ab063c775475f8572f05d7",
+  "generator_seed": 20261114,
+  "dt": 0.2,
+  "steps": 160,
+  "noise_std": 0.03,
+  "split_sizes": {
+    "train": 100,
+    "val": 24,
+    "test": 24,
+    "ood": 24
+  },
+  "independent_input_design": {
+    "ID_amplitude": 1.5,
+    "ID_hold_steps": [
+      12,
+      30
+    ],
+    "OOD_amplitude": 3.0,
+    "OOD_hold_steps": [
+      4,
+      12
+    ]
+  },
+  "equations": "4 mass chain; piecewise gamma spring; mass0 external input; y=position of mass3",
+  "train_sha256": "198e2573dd3cb3bd641ede21b19ccf62a864624a550a4a2a0a36d270a7aa1d8f",
+  "val_sha256": "3e34a4dcdc3f2560f90f5246d14d43f4550fdbf6e6309de5ecf2b42cb35c475c",
+  "test_sha256": "b7300eaa4a9bab4ce15f423c50949458c55ee40064a85ec60bb0f3492f063fe9",
+  "ood_sha256": "d1abcd6f58f721468c08359950596337e735e3ebca596992f9ab80051c4c9dcc"
+}

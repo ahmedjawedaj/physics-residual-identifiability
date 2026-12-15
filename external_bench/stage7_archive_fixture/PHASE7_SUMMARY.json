@@ -1,0 +1,252 @@
+{
+  "stage": "7",
+  "origin": "SYNTHETIC_ONLY",
+  "official_stuttgart_data_used": false,
+  "source": "Local 4-mass published-equation simulation; sampled into Stuttgart-style CSV ZIP",
+  "training_iterations_per_variant": 160,
+  "optimizer_seeds": [
+    11,
+    22,
+    33
+  ],
+  "splits": {
+    "train": 100,
+    "val": 24,
+    "test": 24,
+    "ood_groups": 10,
+    "ood_per_group": 6,
+    "time_points": 160
+  },
+  "models": [
+    "persistence",
+    "linear",
+    "physics",
+    "neural",
+    "hybrid"
+  ],
+  "aggregation": "For each seed, RMSE over six prediction windows; macro-average across ten synthetic OOD partitions",
+  "rows": [
+    {
+      "seed": 11,
+      "model": "persistence",
+      "id_rmse": 1.3290470400802863,
+      "ood_macro_rmse": 1.8857875535646194,
+      "ood_range": [
+        1.5054132284693025,
+        2.26508351136245
+      ],
+      "test_trajectories": 24,
+      "ood_groups": 10
+    },
+    {
+      "seed": 11,
+      "model": "linear",
+      "id_rmse": 1.1094832491820368,
+      "ood_macro_rmse": 1.6603534391022154,
+      "ood_range": [
+        1.2859183421976739,
+        1.9225669440911919
+      ],
+      "test_trajectories": 24,
+      "ood_groups": 10
+    },
+    {
+      "seed": 11,
+      "model": "physics",
+      "id_rmse": 1.8017820851139204,
+      "ood_macro_rmse": 1.8744828597027445,
+      "ood_range": [
+        1.7017584226413012,
+        2.029838744223826
+      ],
+      "test_trajectories": 24,
+      "ood_groups": 10
+    },
+    {
+      "seed": 11,
+      "model": "neural",
+      "id_rmse": 0.4579711986186921,
+      "ood_macro_rmse": 0.6808360330597284,
+      "ood_range": [
+        0.5390626025084615,
+        0.843107306931252
+      ],
+      "test_trajectories": 24,
+      "ood_groups": 10
+    },
+    {
+      "seed": 11,
+      "model": "hybrid",
+      "id_rmse": 0.4673469632794052,
+      "ood_macro_rmse": 0.8127093107649648,
+      "ood_range": [
+        0.6355951786735101,
+        1.121932687500428
+      ],
+      "test_trajectories": 24,
+      "ood_groups": 10
+    },
+    {
+      "seed": 22,
+      "model": "persistence",
+      "id_rmse": 1.3290470400802863,
+      "ood_macro_rmse": 1.8857875535646194,
+      "ood_range": [
+        1.5054132284693025,
+        2.26508351136245
+      ],
+      "test_trajectories": 24,
+      "ood_groups": 10
+    },
+    {
+      "seed": 22,
+      "model": "linear",
+      "id_rmse": 1.1094832491820368,
+      "ood_macro_rmse": 1.6603534391022154,
+      "ood_range": [
+        1.2859183421976739,
+        1.9225669440911919
+      ],
+      "test_trajectories": 24,
+      "ood_groups": 10
+    },
+    {
+      "seed": 22,
+      "model": "physics",
+      "id_rmse": 1.790084222979008,
+      "ood_macro_rmse": 1.874829146078276,
+      "ood_range": [
+        1.7048427656765976,
+        2.0334918293256887
+      ],
+      "test_trajectories": 24,
+      "ood_groups": 10
+    },
+    {
+      "seed": 22,
+      "model": "neural",
+      "id_rmse": 0.4362153965498439,
+      "ood_macro_rmse": 0.7146134450205703,
+      "ood_range": [
+        0.5334060152517313,
+        0.8885129779546036
+      ],
+      "test_trajectories": 24,
+      "ood_groups": 10
+    },
+    {
+      "seed": 22,
+      "model": "hybrid",
+      "id_rmse": 0.47402726229358566,
+      "ood_macro_rmse": 0.6809833759419717,
+      "ood_range": [
+        0.4900450872976071,
+        1.0167274849059513
+      ],
+      "test_trajectories": 24,
+      "ood_groups": 10
+    },
+    {
+      "seed": 33,
+      "model": "persistence",
+      "id_rmse": 1.3290470400802863,
+      "ood_macro_rmse": 1.8857875535646194,
+      "ood_range": [
+        1.5054132284693025,
+        2.26508351136245
+      ],
+      "test_trajectories": 24,
+      "ood_groups": 10
+    },
+    {
+      "seed": 33,
+      "model": "linear",
+      "id_rmse": 1.1094832491820368,
+      "ood_macro_rmse": 1.6603534391022154,
+      "ood_range": [
+        1.2859183421976739,
+        1.9225669440911919
+      ],
+      "test_trajectories": 24,
+      "ood_groups": 10
+    },
+    {
+      "seed": 33,
+      "model": "physics",
+      "id_rmse": 1.8008424347877063,
+      "ood_macro_rmse": 1.8765921900248348,
+      "ood_range": [
+        1.7040811123937099,
+        2.033305338728079
+      ],
+      "test_trajectories": 24,
+      "ood_groups": 10
+    },
+    {
+      "seed": 33,
+      "model": "neural",
+      "id_rmse": 0.3977849281851833,
+      "ood_macro_rmse": 0.6209139704919086,
+      "ood_range": [
+        0.5141345926748316,
+        0.7507051610778442
+      ],
+      "test_trajectories": 24,
+      "ood_groups": 10
+    },
+    {
+      "seed": 33,
+      "model": "hybrid",
+      "id_rmse": 0.5312027512837869,
+      "ood_macro_rmse": 0.8141391232673063,
+      "ood_range": [
+        0.5814927242512827,
+        1.1500618353598473
+      ],
+      "test_trajectories": 24,
+      "ood_groups": 10
+    }
+  ],
+  "summary": [
+    {
+      "model": "persistence",
+      "id_rmse_mean": 1.3290470400802863,
+      "ood_macro_rmse_mean": 1.8857875535646194,
+      "id_rmse_sd_over_optimizer_seeds": 0.0,
+      "ood_macro_rmse_sd_over_optimizer_seeds": 0.0
+    },
+    {
+      "model": "linear",
+      "id_rmse_mean": 1.1094832491820368,
+      "ood_macro_rmse_mean": 1.6603534391022154,
+      "id_rmse_sd_over_optimizer_seeds": 0.0,
+      "ood_macro_rmse_sd_over_optimizer_seeds": 0.0
+    },
+    {
+      "model": "physics",
+      "id_rmse_mean": 1.7975695809602117,
+      "ood_macro_rmse_mean": 1.8753013986019518,
+      "id_rmse_sd_over_optimizer_seeds": 0.006499513348241154,
+      "ood_macro_rmse_sd_over_optimizer_seeds": 0.0011311876221524696
+    },
+    {
+      "model": "neural",
+      "id_rmse_mean": 0.43065717445123974,
+      "ood_macro_rmse_mean": 0.672121149524069,
+      "id_rmse_sd_over_optimizer_seeds": 0.030475681482895887,
+      "ood_macro_rmse_sd_over_optimizer_seeds": 0.04745376463482022
+    },
+    {
+      "model": "hybrid",
+      "id_rmse_mean": 0.4908589922855926,
+      "ood_macro_rmse_mean": 0.7692772699914142,
+      "id_rmse_sd_over_optimizer_seeds": 0.035098016558033636,
+      "ood_macro_rmse_sd_over_optimizer_seeds": 0.07646809717626435
+    }
+  ],
+  "limitations": [
+    "Synthetic OOD groups are partitions across three source draws, not ten independent physical shift mechanisms.",
+    "Optimizer-seed dispersion is not an independent-dataset confidence interval.",
+    "160 updates are smoke-test budgets, not a tuned converged SOTA comparison."
+  ]
+}

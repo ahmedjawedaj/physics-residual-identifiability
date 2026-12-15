@@ -1,0 +1,26 @@
+{
+  "draws": [
+    3301,
+    3302,
+    3303
+  ],
+  "noise_levels": [
+    0.03,
+    0.1
+  ],
+  "histories": [
+    20,
+    40
+  ],
+  "n": 5,
+  "origin": 40,
+  "horizon": 30,
+  "process_var": 0.0001,
+  "prior_var": 0.08,
+  "models": {
+    "structured": "622cd1e308edba7f59801925d18188ac18bff0aeb8450cdd0c1698df80b4b1a6",
+    "hybrid": "00bc1ab4765bb5e45b4c5857addbed01306762c3b50b8f8658c04a6e62cb8d8b"
+  },
+  "data_provenance": "locally simulated published four-mass equations; NOT official Stuttgart data",
+  "method": "fixed-parameter UKF, no neural or physical model weight updates"
+}

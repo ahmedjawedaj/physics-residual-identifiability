@@ -1,0 +1,283 @@
+{
+  "provenance": "NRI GitHub source-faithful local reconstruction, NOT official downloaded files",
+  "evaluations": [
+    {
+      "seed": 2026,
+      "variant": "M0",
+      "training_origin": "independent_fixture_training",
+      "test_origin": "locally_reconstructed_NRI_upstream_SpringSim",
+      "test_n": 20,
+      "step_count": 30,
+      "dt": 0.019999999552965164,
+      "position_rmse": 4.6023640607018024e-05,
+      "velocity_rmse": 2.940320518973749e-05,
+      "position_mean_horizon_rmse": 2.719090844038874e-05,
+      "checkpoint_sha256": "fddc68354c604d672d7e2bdf182dcfd2319ab58fbb38b169292a173fc05a8f7e"
+    },
+    {
+      "seed": 2026,
+      "variant": "M0",
+      "training_origin": "nri_source_port_training",
+      "test_origin": "locally_reconstructed_NRI_upstream_SpringSim",
+      "test_n": 20,
+      "step_count": 30,
+      "dt": 0.019999999552965164,
+      "position_rmse": 4.4102405809098855e-05,
+      "velocity_rmse": 2.9182641810621135e-05,
+      "position_mean_horizon_rmse": 2.6312653062632307e-05,
+      "checkpoint_sha256": "922544d5faa09c60f6b7ad0356e3bb3ee3c365255e38407ee3ae54d392a94560"
+    },
+    {
+      "seed": 2026,
+      "variant": "M1",
+      "training_origin": "independent_fixture_training",
+      "test_origin": "locally_reconstructed_NRI_upstream_SpringSim",
+      "test_n": 20,
+      "step_count": 30,
+      "dt": 0.019999999552965164,
+      "position_rmse": 0.00023856296320445836,
+      "velocity_rmse": 0.0008152710506692529,
+      "position_mean_horizon_rmse": 0.00011064020509365946,
+      "checkpoint_sha256": "1715558a1026752eca79dd2d448c128fe30e3b15531e5f8dee67ee68d3a71903"
+    },
+    {
+      "seed": 2026,
+      "variant": "M1",
+      "training_origin": "nri_source_port_training",
+      "test_origin": "locally_reconstructed_NRI_upstream_SpringSim",
+      "test_n": 20,
+      "step_count": 30,
+      "dt": 0.019999999552965164,
+      "position_rmse": 0.00022717415413353592,
+      "velocity_rmse": 0.0008111249771900475,
+      "position_mean_horizon_rmse": 0.00010426704830024391,
+      "checkpoint_sha256": "bca1486ab2b2c663a1c51bce9b63f334b95ca41753bcd61547bfcfebdfe3018c"
+    },
+    {
+      "seed": 2026,
+      "variant": "M2",
+      "training_origin": "independent_fixture_training",
+      "test_origin": "locally_reconstructed_NRI_upstream_SpringSim",
+      "test_n": 20,
+      "step_count": 30,
+      "dt": 0.019999999552965164,
+      "position_rmse": 6.322836270555854e-05,
+      "velocity_rmse": 0.00016110659635160118,
+      "position_mean_horizon_rmse": 3.378705514478497e-05,
+      "checkpoint_sha256": "f370e031bbcf992f36e080780883bd822770f7b759023f8b3be060ce43b58d8b"
+    },
+    {
+      "seed": 2026,
+      "variant": "M2",
+      "training_origin": "nri_source_port_training",
+      "test_origin": "locally_reconstructed_NRI_upstream_SpringSim",
+      "test_n": 20,
+      "step_count": 30,
+      "dt": 0.019999999552965164,
+      "position_rmse": 6.116218719398603e-05,
+      "velocity_rmse": 0.00021318114886526018,
+      "position_mean_horizon_rmse": 3.055860724998638e-05,
+      "checkpoint_sha256": "583fe2804e3890fd8accf1f25cb28482369c480671a775fa263aa1ee407afc39"
+    },
+    {
+      "seed": 11,
+      "variant": "M0",
+      "training_origin": "independent_fixture_training",
+      "test_origin": "locally_reconstructed_NRI_upstream_SpringSim",
+      "test_n": 20,
+      "step_count": 30,
+      "dt": 0.019999999552965164,
+      "position_rmse": 4.485003591980785e-05,
+      "velocity_rmse": 2.9109973183949478e-05,
+      "position_mean_horizon_rmse": 2.665332067408599e-05,
+      "checkpoint_sha256": "a00f90b73797aef1cd8a4a42b0e8883518f6e7859604bb7e7f37c3a93af4813f"
+    },
+    {
+      "seed": 11,
+      "variant": "M0",
+      "training_origin": "nri_source_port_training",
+      "test_origin": "locally_reconstructed_NRI_upstream_SpringSim",
+      "test_n": 20,
+      "step_count": 30,
+      "dt": 0.019999999552965164,
+      "position_rmse": 4.400780744617805e-05,
+      "velocity_rmse": 2.920183578680735e-05,
+      "position_mean_horizon_rmse": 2.626999412314035e-05,
+      "checkpoint_sha256": "2d023c337e1e29fa3a3a36a7e1b8be381d199c648a8a2dc7de074023bc7f242e"
+    },
+    {
+      "seed": 11,
+      "variant": "M1",
+      "training_origin": "independent_fixture_training",
+      "test_origin": "locally_reconstructed_NRI_upstream_SpringSim",
+      "test_n": 20,
+      "step_count": 30,
+      "dt": 0.019999999552965164,
+      "position_rmse": 0.00018708498100750148,
+      "velocity_rmse": 0.0005878778756596148,
+      "position_mean_horizon_rmse": 8.871596219250932e-05,
+      "checkpoint_sha256": "ef1062c799a8dd5e39839008eaa11b306916d01c53b03572a743247c76b19d4c"
+    },
+    {
+      "seed": 11,
+      "variant": "M1",
+      "training_origin": "nri_source_port_training",
+      "test_origin": "locally_reconstructed_NRI_upstream_SpringSim",
+      "test_n": 20,
+      "step_count": 30,
+      "dt": 0.019999999552965164,
+      "position_rmse": 0.00021321869280654937,
+      "velocity_rmse": 0.0006201476790010929,
+      "position_mean_horizon_rmse": 0.00010269491758663207,
+      "checkpoint_sha256": "a3321ed61f5ad54d6fd56fb168b79f79ba3a0528ff4a987784da966ca0e43061"
+    },
+    {
+      "seed": 11,
+      "variant": "M2",
+      "training_origin": "independent_fixture_training",
+      "test_origin": "locally_reconstructed_NRI_upstream_SpringSim",
+      "test_n": 20,
+      "step_count": 30,
+      "dt": 0.019999999552965164,
+      "position_rmse": 6.85762133798562e-05,
+      "velocity_rmse": 0.00014502406702376902,
+      "position_mean_horizon_rmse": 3.619485141825862e-05,
+      "checkpoint_sha256": "af697da0ed2c43caa28ed8bd3a4a0cbb91f9763fca9cf76c3d408e75a96a732d"
+    },
+    {
+      "seed": 11,
+      "variant": "M2",
+      "training_origin": "nri_source_port_training",
+      "test_origin": "locally_reconstructed_NRI_upstream_SpringSim",
+      "test_n": 20,
+      "step_count": 30,
+      "dt": 0.019999999552965164,
+      "position_rmse": 5.801763109047897e-05,
+      "velocity_rmse": 0.00017967041640076786,
+      "position_mean_horizon_rmse": 3.0086765036685392e-05,
+      "checkpoint_sha256": "7030ae19ccff072dc11c4cd938531ac09020d73a01a28adc2a7b388e604c4c5b"
+    },
+    {
+      "seed": 22,
+      "variant": "M0",
+      "training_origin": "independent_fixture_training",
+      "test_origin": "locally_reconstructed_NRI_upstream_SpringSim",
+      "test_n": 20,
+      "step_count": 30,
+      "dt": 0.019999999552965164,
+      "position_rmse": 4.6246324927778915e-05,
+      "velocity_rmse": 2.952782597276382e-05,
+      "position_mean_horizon_rmse": 2.729144944169093e-05,
+      "checkpoint_sha256": "d51c0bcc2c60b3737336b4e36f5c5cebcd8ce4ba657702ea234b561c2b8c48ad"
+    },
+    {
+      "seed": 22,
+      "variant": "M0",
+      "training_origin": "nri_source_port_training",
+      "test_origin": "locally_reconstructed_NRI_upstream_SpringSim",
+      "test_n": 20,
+      "step_count": 30,
+      "dt": 0.019999999552965164,
+      "position_rmse": 4.388142406241968e-05,
+      "velocity_rmse": 2.925425724242814e-05,
+      "position_mean_horizon_rmse": 2.6209359930362552e-05,
+      "checkpoint_sha256": "e7cd555fd32e29a4c582ad0c6d29b4ecb353a79d962d23621bbd91b1e47d095c"
+    },
+    {
+      "seed": 22,
+      "variant": "M1",
+      "training_origin": "independent_fixture_training",
+      "test_origin": "locally_reconstructed_NRI_upstream_SpringSim",
+      "test_n": 20,
+      "step_count": 30,
+      "dt": 0.019999999552965164,
+      "position_rmse": 0.00016688003961462528,
+      "velocity_rmse": 0.0005622932803817093,
+      "position_mean_horizon_rmse": 7.833810377633199e-05,
+      "checkpoint_sha256": "10cb00018b1fa09557fd50766d73a4480dc37e139b52820a132c66fb49202aa6"
+    },
+    {
+      "seed": 22,
+      "variant": "M1",
+      "training_origin": "nri_source_port_training",
+      "test_origin": "locally_reconstructed_NRI_upstream_SpringSim",
+      "test_n": 20,
+      "step_count": 30,
+      "dt": 0.019999999552965164,
+      "position_rmse": 0.00012903044989798218,
+      "velocity_rmse": 0.0004328966315370053,
+      "position_mean_horizon_rmse": 6.116209260653704e-05,
+      "checkpoint_sha256": "88ed9464bacc120a689946e5a604bb3a9ccca23cbc4c91ab1c21a63976d28ba7"
+    },
+    {
+      "seed": 22,
+      "variant": "M2",
+      "training_origin": "independent_fixture_training",
+      "test_origin": "locally_reconstructed_NRI_upstream_SpringSim",
+      "test_n": 20,
+      "step_count": 30,
+      "dt": 0.019999999552965164,
+      "position_rmse": 4.61942472611554e-05,
+      "velocity_rmse": 8.843024261295795e-05,
+      "position_mean_horizon_rmse": 2.7017165848519653e-05,
+      "checkpoint_sha256": "89d341af7b086efd4579b8b5294c18895b48838a0db3ab90d669c67d35bf8e7e"
+    },
+    {
+      "seed": 22,
+      "variant": "M2",
+      "training_origin": "nri_source_port_training",
+      "test_origin": "locally_reconstructed_NRI_upstream_SpringSim",
+      "test_n": 20,
+      "step_count": 30,
+      "dt": 0.019999999552965164,
+      "position_rmse": 5.037356822867878e-05,
+      "velocity_rmse": 8.936458470998332e-05,
+      "position_mean_horizon_rmse": 2.90308817056939e-05,
+      "checkpoint_sha256": "d8a304d74b8a667e1a7fdd7a8f144113649a53210fb24ac043360cf19d20a742"
+    }
+  ],
+  "aggregate": [
+    {
+      "variant": "M0",
+      "training_origin": "independent_fixture_training",
+      "position_rmse_mean": 4.570666715153493e-05,
+      "position_rmse_std_optimizer_seeds": 7.50173231364512e-07,
+      "velocity_rmse_mean": 2.934700144881693e-05
+    },
+    {
+      "variant": "M0",
+      "training_origin": "nri_source_port_training",
+      "position_rmse_mean": 4.399721243923219e-05,
+      "position_rmse_std_optimizer_seeds": 1.108712032968049e-07,
+      "velocity_rmse_mean": 2.921291161328554e-05
+    },
+    {
+      "variant": "M1",
+      "training_origin": "independent_fixture_training",
+      "position_rmse_mean": 0.00019750932794219503,
+      "position_rmse_std_optimizer_seeds": 3.696093397572095e-05,
+      "velocity_rmse_mean": 0.000655147402236859
+    },
+    {
+      "variant": "M1",
+      "training_origin": "nri_source_port_training",
+      "position_rmse_mean": 0.00018980776561268917,
+      "position_rmse_std_optimizer_seeds": 5.3095200388793435e-05,
+      "velocity_rmse_mean": 0.0006213897625760486
+    },
+    {
+      "variant": "M2",
+      "training_origin": "independent_fixture_training",
+      "position_rmse_mean": 5.9332941115523376e-05,
+      "position_rmse_std_optimizer_seeds": 1.1688405958801726e-05,
+      "velocity_rmse_mean": 0.0001315203019961094
+    },
+    {
+      "variant": "M2",
+      "training_origin": "nri_source_port_training",
+      "position_rmse_mean": 5.651779550438126e-05,
+      "position_rmse_std_optimizer_seeds": 5.54848672014637e-06,
+      "velocity_rmse_mean": 0.00016073871665867046
+    }
+  ]
+}

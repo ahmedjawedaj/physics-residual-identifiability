@@ -1,0 +1,43 @@
+{
+  "origin": "locally_reconstructed_NRI_upstream_SpringSim",
+  "official_dataset_downloaded": false,
+  "source": "https://github.com/ethanfetaya/NRI",
+  "upstream_synthetic_sim_blob_sha": "76ef2ab1bdb3d4d6982cca3da98157746cd552b2",
+  "dt": 0.02,
+  "suffix": "_springs5",
+  "splits": {
+    "train": {
+      "count": 80,
+      "shape": [
+        80,
+        79,
+        2,
+        2,
+        5
+      ],
+      "sha256": "d2ab7acfd0d6615c0d8aa45131480e2f741864bbb406c950b14baeb435a23fb1"
+    },
+    "val": {
+      "count": 20,
+      "shape": [
+        20,
+        79,
+        2,
+        2,
+        5
+      ],
+      "sha256": "ef8392bbfb4b5d674486dff9dc75e29f2d55a358210a687f0e8bd90cacd4292e"
+    },
+    "test": {
+      "count": 20,
+      "shape": [
+        20,
+        79,
+        2,
+        2,
+        5
+      ],
+      "sha256": "c029b4785e6eeab02a791a043286c17fd1264721e04d0f22d423619e76ed0e4f"
+    }
+  }
+}

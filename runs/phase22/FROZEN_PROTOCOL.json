@@ -1,0 +1,160 @@
+{
+  "arms": {
+    "B": {
+      "draws": 10,
+      "k_init": [
+        0.3,
+        0.7,
+        1.0,
+        1.5
+      ],
+      "methods": [
+        "M2",
+        "M4",
+        "M5"
+      ],
+      "n_train": 200,
+      "regimes": [
+        "R1",
+        "R2"
+      ],
+      "seed": 11,
+      "what": "k_init sweep"
+    },
+    "C": {
+      "draws": 10,
+      "k_init": 0.7,
+      "methods": [
+        "M0",
+        "M1",
+        "M2",
+        "M4",
+        "M5"
+      ],
+      "n_train": [
+        10,
+        20,
+        40,
+        80,
+        200
+      ],
+      "regimes": [
+        "R1",
+        "R2"
+      ],
+      "seed": 11,
+      "what": "training-set size sweep"
+    },
+    "E": {
+      "controls": "R0 and R3, seed 11, exploratory",
+      "draws": 10,
+      "k_init": 0.7,
+      "methods": [
+        "M2",
+        "M4",
+        "M5"
+      ],
+      "n_train": 200,
+      "regimes": [
+        "R1",
+        "R2"
+      ],
+      "seeds": [
+        11,
+        22
+      ],
+      "what": "gauge fix head to head"
+    }
+  },
+  "budget": {
+    "batch": 32,
+    "hidden": 16,
+    "horizon": 5,
+    "iterations": 180,
+    "lr": 0.012
+  },
+  "claim_limits": "Ten synthetic data draws, one mechanism family, one network width (16) unless stated, one iteration budget (180).",
+  "data": "runs/phase21/draws/<draw>, train, val, test and OOD files exactly as generated in Phase 21. Training uses the first n_train train trajectories only.",
+  "exploratory": [
+    "R0 and R3 controls",
+    "OOD splits for arm E",
+    "knockout scale curve and residual share",
+    "k_eff error versus k_init",
+    "all other pairings"
+  ],
+  "families": {
+    "FB": {
+      "expectation_written_before_data": "M2 slopes clearly positive. M5 slopes near zero. M4 slope in R2 smaller than M2 slope in R2 (descriptive). A non-rejection is not evidence of zero, a bootstrap interval is reported.",
+      "statistic": "per draw, OLS slope of fitted k on k_init over the four k_init values, at seed 11, test of mean slope = 0",
+      "tests": [
+        "M2 R1",
+        "M2 R2",
+        "M4 R1",
+        "M4 R2",
+        "M5 R1",
+        "M5 R2"
+      ]
+    },
+    "FC": {
+      "statistic": "per draw difference of log position RMSE at step 50 on the test split, first minus second, seed 11",
+      "tests": [
+        "M2-M0 n=10 R1",
+        "M2-M0 n=10 R2",
+        "M2-M0 n=200 R1",
+        "M2-M0 n=200 R2",
+        "M1-M2 n=10 R1",
+        "M1-M2 n=10 R2",
+        "M5-M2 n=10 R1",
+        "M5-M2 n=10 R2"
+      ]
+    },
+    "FD": {
+      "statistic": "Phase 21 final tuned models, per draw mean over seeds 11, 22, 33 of log knockout ratio log(RMSE50 residual removed / RMSE50 intact), difference first minus second",
+      "tests": [
+        "M2-M4 R1",
+        "M2-M4 R2",
+        "M2-P25 R1",
+        "M2-P25 R2"
+      ]
+    },
+    "FE": {
+      "statistic": "per draw, mean over seeds 11 and 22 of the metric difference, first minus second",
+      "tests": [
+        "abs k error vs 1.0: M5-M2 R1, M5-M2 R2, M5-M4 R1, M5-M4 R2",
+        "log position RMSE step 50 test: M5-M2 R1, M5-M2 R2, M5-M4 R1, M5-M4 R2"
+      ]
+    }
+  },
+  "id": "PHASE22_GAUGE_V1",
+  "interpretation_limit": "k_eff = k + residual slope is an identity of the model class. Which part of the linear stiffness 'belongs' to the known term is a convention that data cannot fix. M5 adopts the convention that all linear stiffness belongs to k. In R3 that convention is not the true split by construction.",
+  "m4_penalty": 0.01,
+  "methods": {
+    "M0": "known linear spring, fitted k, no residual",
+    "M1": "residual network only",
+    "M2": "known spring plus residual, k initialised at k_init",
+    "M4": "M2 plus projection penalty 0.01",
+    "M5": "M2 whose residual is d*(a(d^2,w^2)-a(0,0)) + w*b(d^2,w^2). The linear d-slope of the residual is zero by construction, so k_eff = k."
+  },
+  "optimizer": "Adam, gradient clip 2.0, differentiable RK4, validation-selected checkpoint (same loop as e2lab.train_fair)",
+  "origin_of_hypotheses": "Written after the Phase 21 identification table was seen (exploratory). The protocol is frozen before any Phase 22 training, test or OOD data were read, so these tests are confirmatory for Phase 22 data only.",
+  "phase21_data_pin": {
+    "301000": "d10975c146158fba6818097fab4e0f2ab3535b70fb64efdfcb1eb47ff6448c9c",
+    "301001": "fb8fbc5446a35a871b4051ce7a4baa08d80eb5d27fb7fae1c81e69ac7a23c369",
+    "301002": "6abfd1300f35422bf1238a9792cc54f3e146b0b03ec6318171d155fd850cd15a",
+    "301003": "9adab1554ec1ee20f697d400e4f7e340d92260236569e040dad3694a3eafb531",
+    "301004": "275bbfdd953e6c05ab5b117c3b7e7074d16918c65d420645615df7f8a20ac434",
+    "301005": "8b553359af422c3f282573af7de0fa86a692d261880b2d1b82294a2f712829d9",
+    "301006": "e82206af09e7a4f528ff71e4048eaa088082f5c8219317a3e5072edaac0aefe8",
+    "301007": "1b65f06baf7745fb79a2f9c1e1731c3989d09d96e297abc69aa93c3c005fed8b",
+    "301008": "5d67b18c34136411dea1b27527ed104026d9d1f44c24be0d4682c4ccbf8cc20f",
+    "301009": "a1d1c44745f24580ed9ace79e906dd6f8a323453151081348edd2a3aa0f31c3b"
+  },
+  "reported_regardless": [
+    "failed or non-finite runs",
+    "negative and null results",
+    "every method and regime"
+  ],
+  "scope": "synthetic scalar-coordinate spring graph, locally generated Phase 21 draws 301000 to 301009, not external, measured or independently reproduced",
+  "status": "frozen before any Phase 22 job was run",
+  "unit": "data draw (10). Every test is an exact two-sided sign-flip on 10 paired draw differences. Holm correction inside each family."
+}

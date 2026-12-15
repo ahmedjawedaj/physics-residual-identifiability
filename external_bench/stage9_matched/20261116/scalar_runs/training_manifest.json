@@ -1,0 +1,48 @@
+{
+  "source": "LOCAL_SOURCE_EQUATIONS_NOT_OFFICIAL_STUTTGART",
+  "dataset_binding": {
+    "train": "d8e7744c1209b87ef08312cb89e042444e3c6d8e24d4095a23703ae2cce22e0a",
+    "val": "e9d32fab9de7b2c25a7d54088a5aa35f0426177416546b93911d739501d18b77"
+  },
+  "seed": 11,
+  "steps": 260,
+  "validation_starts": [
+    16,
+    59,
+    103,
+    147
+  ],
+  "training_uses": [
+    "u",
+    "y"
+  ],
+  "training_does_not_use": [
+    "y_clean",
+    "hidden_x",
+    "test",
+    "ood"
+  ],
+  "results": [
+    {
+      "model": "scalar_physics",
+      "validation_mse": 0.7481963764876127,
+      "selected_step": 259,
+      "training_seconds": 0.37,
+      "sha256": "d5563226c889f22f2b9848d3220aa86b3732c6f022069dcf7971e8cf8a8f7b38"
+    },
+    {
+      "model": "scalar_neural",
+      "validation_mse": 0.08255569636821747,
+      "selected_step": 180,
+      "training_seconds": 0.734,
+      "sha256": "7e28c8e48d52bd52503dc43cc5116b7ca1444d89dc3200f5b77bfea1ee0e2404"
+    },
+    {
+      "model": "scalar_hybrid",
+      "validation_mse": 0.09410444647073746,
+      "selected_step": 259,
+      "training_seconds": 0.786,
+      "sha256": "c375ea4387e76dbee029170483370058adf331e972972eb00e8d16b48c16c225"
+    }
+  ]
+}

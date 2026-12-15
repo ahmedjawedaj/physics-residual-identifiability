@@ -1,0 +1,212 @@
+[
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 11,
+    "kind": "hybrid",
+    "checkpoint_sha256": "0eb9300a02ca9d3705bf14ea5a061cca5b7769bff41d06695eb4ed67d681e291",
+    "validation_mse": 0.000403779064072296
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 11,
+    "kind": "hybrid_orth",
+    "checkpoint_sha256": "69b87648abfb228a32999e1f8c11d307527baaf264f8e5d3f5710b30b29b5aa0",
+    "validation_mse": 0.00036646258377004415
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 11,
+    "kind": "correct_form",
+    "checkpoint_sha256": "41d30511ec1e19b16489d87dd4e7e51f46b4cdcc4efc6fc4600bb087938ead2c",
+    "validation_mse": 0.0003030262450920418
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 23,
+    "kind": "hybrid",
+    "checkpoint_sha256": "d558727bf8f3e5b246554d5dfc698acaedc700274ce89cb0a89520a6930e20c2",
+    "validation_mse": 0.0004015420563519001
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 23,
+    "kind": "hybrid_orth",
+    "checkpoint_sha256": "a3e64c0463a8f5fa495a3d9c2aba8caeda702dbc55c4578b28e5fed37b8c4be5",
+    "validation_mse": 0.0003771915435208939
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 23,
+    "kind": "correct_form",
+    "checkpoint_sha256": "792ca480251060082a2afe5cef6844d5024e3fc812f7cdbafed11f861251e4e8",
+    "validation_mse": 0.00030288714333437383
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 11,
+    "kind": "hybrid",
+    "checkpoint_sha256": "ef824d61a523cf2bf4f941f1bd78b2b37f2517495441e057e3416d8bb5997eed",
+    "validation_mse": 0.0003153830912197009
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 11,
+    "kind": "hybrid_orth",
+    "checkpoint_sha256": "a1e9050544f0def4cdca00f381a88e9b7f3989fb00a3d69033052489e8b21f5e",
+    "validation_mse": 0.00030212111596483737
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 11,
+    "kind": "correct_form",
+    "checkpoint_sha256": "23de66daa6f037ad622f2810466fb5177a4e6df06928ea97bcb8c0f9b7c06b54",
+    "validation_mse": 0.0002568979216448497
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 23,
+    "kind": "hybrid",
+    "checkpoint_sha256": "ccc5ac95d8386e8170c0a4154ffebb4a3bc9eb8a09b49d0542fd1a580c021589",
+    "validation_mse": 0.0003248542780056596
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 23,
+    "kind": "hybrid_orth",
+    "checkpoint_sha256": "d3caf739b34a8cfeaedc0cb277ce22c109bff943c8d7cd92bf9f1ae0285d939b",
+    "validation_mse": 0.00031041667534736916
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 23,
+    "kind": "correct_form",
+    "checkpoint_sha256": "6f488b61afcc36be6fd3de08f664c7ab864731952633584d6d5de250d3efe31f",
+    "validation_mse": 0.000258621515968116
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 11,
+    "kind": "hybrid",
+    "checkpoint_sha256": "9d31e6b04268fcac502722e84ad58888b096660b6c2514d80681dfaf45399718",
+    "validation_mse": 0.00034061166661558673
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 11,
+    "kind": "hybrid_orth",
+    "checkpoint_sha256": "fe158e2fd211ae04267ec6571d55beb83f3ffaa76c38996c4ca7c95d5f95339a",
+    "validation_mse": 0.00028826974448747933
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 11,
+    "kind": "correct_form",
+    "checkpoint_sha256": "9797b4e4c2f4952ab6d42ea79ffccb1534fcfad41f8f9d2398e914aa2dc48c06",
+    "validation_mse": 0.00029355305014178157
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 23,
+    "kind": "hybrid",
+    "checkpoint_sha256": "5e34229310457404a299112c687b17be58cf5a51d30f29023d449532b0d1a04c",
+    "validation_mse": 0.0003420543289394118
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 23,
+    "kind": "hybrid_orth",
+    "checkpoint_sha256": "279e654e147f2023aadb0714dac24fe983813d406e3ff28bf065800eedbb75d0",
+    "validation_mse": 0.0003452904711593874
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 23,
+    "kind": "correct_form",
+    "checkpoint_sha256": "6d51e27691a704161b962c2426295fb9342bec864f0ade60f43a292a441e5319",
+    "validation_mse": 0.000292919939965941
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 11,
+    "kind": "hybrid",
+    "checkpoint_sha256": "b0690ba7f4d83b196acdc8987cc3ea8ffa25f37ba51503d038f8153aac2953bf",
+    "validation_mse": 0.00033639506000326946
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 11,
+    "kind": "hybrid_orth",
+    "checkpoint_sha256": "814c909b4210ca39e5b47f0998ab9e5576fc3a36d8d9a827fb8b24e4ebbd6472",
+    "validation_mse": 0.00027046874674852006
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 11,
+    "kind": "correct_form",
+    "checkpoint_sha256": "ff3a7c0af70f088b906637a5ba3bb12e4c9bb9889d0259cc298b96bdc9c93b0b",
+    "validation_mse": 0.0002783571144391317
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 23,
+    "kind": "hybrid",
+    "checkpoint_sha256": "2a300c6a3bc740474f1d6b7b08248b569893136b3890a0ec2442d2000e442ffb",
+    "validation_mse": 0.00034495296858949587
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 23,
+    "kind": "hybrid_orth",
+    "checkpoint_sha256": "a1cc9ab470db6ede81f21db0155330bf1381aa73a34b0114a6812cafe6389d40",
+    "validation_mse": 0.00027314163162373006
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 23,
+    "kind": "correct_form",
+    "checkpoint_sha256": "13f25956322d245511d8e029799ab77c62693a3a62adf60332d58a169707b645",
+    "validation_mse": 0.00027745048646465875
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 11,
+    "kind": "hybrid",
+    "checkpoint_sha256": "d80bb56505047ae1c9ca0a7de3bfcbc77e5b491ae772bd68294baefce084f19a",
+    "validation_mse": 0.000269372667389689
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 11,
+    "kind": "hybrid_orth",
+    "checkpoint_sha256": "674963b99f61aa2e774db5be915181cd7f001010d8b45fece7842e90294bb8bb",
+    "validation_mse": 0.0002669333989615552
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 11,
+    "kind": "correct_form",
+    "checkpoint_sha256": "6e2127e53a5a7eaca9c680b62c2277372c3f6aaf9859bb23ea0872def3984ac9",
+    "validation_mse": 0.00023783267533872277
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 23,
+    "kind": "hybrid",
+    "checkpoint_sha256": "b723e4f9e8efb844e2228ec9d1642e7f7335be2ab670076940174aa6116d15f6",
+    "validation_mse": 0.00028299432960920967
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 23,
+    "kind": "hybrid_orth",
+    "checkpoint_sha256": "5f660a03079b0fd5c4f993ace3fd8d1fc3cd4bdd1b611b7e909b455bcb427f8b",
+    "validation_mse": 0.0002450525644235313
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 23,
+    "kind": "correct_form",
+    "checkpoint_sha256": "592fd458da1b95c042f7c93c28e78f1140787f78fa828790eb854c82479494be",
+    "validation_mse": 0.00023925994173623621
+  }
+]

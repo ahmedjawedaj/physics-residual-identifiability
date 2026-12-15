@@ -1,0 +1,102 @@
+{
+  "origin": "locally_reconstructed_NRI_upstream_SpringSim",
+  "is_downloaded_official_data": false,
+  "url": "https://github.com/ethanfetaya/NRI",
+  "upstream_synthetic_sim_blob_sha": "76ef2ab1bdb3d4d6982cca3da98157746cd552b2",
+  "seed": 1001,
+  "fine_step": 0.001,
+  "sample_freq": 20,
+  "sample_dt": 0.02,
+  "n_balls": 5,
+  "train_val_test_counts": {
+    "train": 80,
+    "valid": 20,
+    "test": 20
+  },
+  "splits": {
+    "train": {
+      "loc": {
+        "shape": [
+          80,
+          79,
+          2,
+          5
+        ],
+        "sha256": "c20e64990d6a9365ab53a917acd734ced759b8f1e8e6f8705df7315d9ba7aa83"
+      },
+      "vel": {
+        "shape": [
+          80,
+          79,
+          2,
+          5
+        ],
+        "sha256": "c153a939c9070f442aebdb8ffb6e816998e8cea8ef69edbea4d283ba1a822fb6"
+      },
+      "edges": {
+        "shape": [
+          80,
+          5,
+          5
+        ],
+        "sha256": "493d864b2bd29a80c9f72784466a2daee062814305513afa875425763e1d82be"
+      }
+    },
+    "valid": {
+      "loc": {
+        "shape": [
+          20,
+          79,
+          2,
+          5
+        ],
+        "sha256": "d61f5ce1941e021c03e86fc0ed35f3bae03d3f6fa041e68d0cc2d7a5a184735a"
+      },
+      "vel": {
+        "shape": [
+          20,
+          79,
+          2,
+          5
+        ],
+        "sha256": "c8c3280ab54c7635a97ac6aa9ca04779560a8ccc808cd2be95a5b446855e7a7f"
+      },
+      "edges": {
+        "shape": [
+          20,
+          5,
+          5
+        ],
+        "sha256": "112c3f3c56aec49ec44659055dbf880a172d692745c5cebb424a4d323a27241c"
+      }
+    },
+    "test": {
+      "loc": {
+        "shape": [
+          20,
+          79,
+          2,
+          5
+        ],
+        "sha256": "cf7931306ec5795f30bd08c19c3e2ef0c8f6a81e84b4c564ff86875d4e1ec1b6"
+      },
+      "vel": {
+        "shape": [
+          20,
+          79,
+          2,
+          5
+        ],
+        "sha256": "385e6754f096b9cb1686212c36da14f11b366998b0207baf5ee19d03393f0761"
+      },
+      "edges": {
+        "shape": [
+          20,
+          5,
+          5
+        ],
+        "sha256": "cd55403a93f2030330f4bfcb9fc91db43aa0cde2a559947a0f34fa0419617ce9"
+      }
+    }
+  }
+}

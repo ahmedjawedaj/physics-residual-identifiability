@@ -1,0 +1,11 @@
+{
+  "kind": "stage6_local_nonzero_initial_state",
+  "not_official_stuttgart": true,
+  "generator_seed": 20261120,
+  "dt": 0.2,
+  "steps": 80,
+  "noise_std": 0.006,
+  "initial_distribution": "uniform(-0.25,0.25), independent for all 8 states",
+  "train_data_sha256": "4018ab596922aa2cbc7aeaa03bfc4e99fb2a9b72015c87c19938c358354177b2",
+  "test_data_sha256": "365f1c748c7ce0433133b337367602ce503595a7267c886a3ef4cf0a7685384a"
+}

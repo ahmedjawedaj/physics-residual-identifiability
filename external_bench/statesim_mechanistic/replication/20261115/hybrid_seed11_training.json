@@ -1,0 +1,68 @@
+{
+  "config": {
+    "variant": "hybrid",
+    "seed": 11,
+    "best_validation_mse": 0.0020912913605570793,
+    "best_step": 80,
+    "k_scale": 0.9464312791824341,
+    "c_scale": 0.5,
+    "source": "locally_generated_from_published_equations_NOT_official_Stuttgart_data"
+  },
+  "history": [
+    {
+      "step": 0,
+      "val_mse": 0.17238785326480865,
+      "train_objective": 0.20833507180213928
+    },
+    {
+      "step": 10,
+      "val_mse": 0.05661724507808685,
+      "train_objective": 0.08594288676977158
+    },
+    {
+      "step": 20,
+      "val_mse": 0.025765813887119293,
+      "train_objective": 0.021898595616221428
+    },
+    {
+      "step": 30,
+      "val_mse": 0.0048757498152554035,
+      "train_objective": 0.003451894037425518
+    },
+    {
+      "step": 40,
+      "val_mse": 0.011839439161121845,
+      "train_objective": 0.0054494705982506275
+    },
+    {
+      "step": 50,
+      "val_mse": 0.0070478362031280994,
+      "train_objective": 0.008075645193457603
+    },
+    {
+      "step": 60,
+      "val_mse": 0.002756269881501794,
+      "train_objective": 0.003217971185222268
+    },
+    {
+      "step": 70,
+      "val_mse": 0.004793891683220863,
+      "train_objective": 0.0016707947943359613
+    },
+    {
+      "step": 80,
+      "val_mse": 0.0020912913605570793,
+      "train_objective": 0.0023491145111620426
+    },
+    {
+      "step": 90,
+      "val_mse": 0.0022008870728313923,
+      "train_objective": 0.001850694534368813
+    },
+    {
+      "step": 99,
+      "val_mse": 0.002516808919608593,
+      "train_objective": 0.0017409640131518245
+    }
+  ]
+}

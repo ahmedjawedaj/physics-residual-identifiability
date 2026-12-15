@@ -1,0 +1,70 @@
+{
+ "protocol": {
+  "base": {
+   "hidden": 16,
+   "iterations": 160,
+   "n_train": 200
+  },
+  "conditions": {
+   "A": {
+    "data": {
+     "n_train": 1000
+    },
+    "updates": {
+     "iterations": 720
+    },
+    "width": {
+     "hidden": 64
+    }
+   },
+   "B": {
+    "updates_data": {
+     "iterations": 720,
+     "n_train": 1000
+    },
+    "width_data": {
+     "hidden": 64,
+     "n_train": 1000
+    },
+    "width_updates": {
+     "hidden": 64,
+     "iterations": 720
+    }
+   }
+  },
+  "full": {
+   "hidden": 64,
+   "iterations": 720,
+   "n_train": 1000
+  },
+  "id": "TA_ABLATE_V1",
+  "lambdas": [
+   0.0,
+   0.001,
+   0.01,
+   0.1,
+   1.0
+  ],
+  "physics_wrong_threshold": 0.1,
+  "reference_conditions": "default = TA_VALSWEEP_V1 (width 16, 160 updates, 200 trajectories), full = TA_SCALED_V1 (width 64, 720, 1000)",
+  "regimes": [
+   "R1",
+   "R2"
+  ],
+  "seeds": [
+   41,
+   42,
+   43,
+   44,
+   45
+  ],
+  "selection_rule": "per (condition, regime, seed) the penalty with the lowest best_val_mse. Test splits are read only after training.",
+  "stage_b_rule": "pairs run only if no stage A single factor gives R2 a validation-selected stiffness-wrong count of 1 or fewer of 5",
+  "status": "exploratory, frozen locally before training, no outside timestamp",
+  "tangent_stiffness": {
+   "R1": 1.0,
+   "R2": 1.0
+  }
+ },
+ "sha256": "e4daa0d42dd433f700ecb5898279da4b643015bf014b36feb473cf291b1d5bd3"
+}

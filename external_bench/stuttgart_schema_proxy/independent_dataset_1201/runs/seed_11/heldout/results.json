@@ -1,0 +1,44 @@
+[
+  {
+    "split": "test",
+    "variant": "physics",
+    "rmse_clean": 0.12930302321910858,
+    "rmse_step20_clean": 0.23627649247646332,
+    "rmse_observed": 0.1294063925743103
+  },
+  {
+    "split": "test",
+    "variant": "neural",
+    "rmse_clean": 0.12184064090251923,
+    "rmse_step20_clean": 0.22203059494495392,
+    "rmse_observed": 0.12193924188613892
+  },
+  {
+    "split": "test",
+    "variant": "hybrid",
+    "rmse_clean": 0.12707383930683136,
+    "rmse_step20_clean": 0.2324526011943817,
+    "rmse_observed": 0.12717899680137634
+  },
+  {
+    "split": "ood",
+    "variant": "physics",
+    "rmse_clean": 0.3977452516555786,
+    "rmse_step20_clean": 0.6986128687858582,
+    "rmse_observed": 0.39766979217529297
+  },
+  {
+    "split": "ood",
+    "variant": "neural",
+    "rmse_clean": 0.36350321769714355,
+    "rmse_step20_clean": 0.6435040235519409,
+    "rmse_observed": 0.3634462356567383
+  },
+  {
+    "split": "ood",
+    "variant": "hybrid",
+    "rmse_clean": 0.38923531770706177,
+    "rmse_step20_clean": 0.6860474348068237,
+    "rmse_observed": 0.38915279507637024
+  }
+]

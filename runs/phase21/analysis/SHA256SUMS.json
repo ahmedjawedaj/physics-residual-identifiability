@@ -1,0 +1,11 @@
+{
+ "ANALYSIS.json": "a09f4ab0c681a449008e4996a3bd05383ac9ef3d6cd82f0c081011edd0e17a8a",
+ "ANALYSIS.sha256": "69ce4b182d7259ffc10bc34bfe2e3788969b469afd9e2b1c6bf6aad54aeddd35",
+ "ANALYSIS_PROTOCOL.json": "3a60c91c78c2afe5517960ba98d54f02bc4b0b1875c7f001b469fe9d1852fc61",
+ "PHASE21_REPORT.md": "d2d84a8658dc7c14a5eae953e5b421fda945ddbd37b2bd8582c0b194ffff186b",
+ "figures/fig1_primary_tests.png": "d832a00418c520d48fbc53fe6fc2b6f41b3efb81d9e9ea1ba57acd10df5ccdf5",
+ "figures/fig2_fitted_k_vs_rmse.png": "549dbe8fabdba010e2c522e0234edff6e709cb0ffa5a55b752e53c4d13be87a8",
+ "figures/fig3_calibration_step50.png": "ad9d2b3cb9909ab0ea33db600af3fed1cd8860d6108e89959641ddd9330b4f1a",
+ "figures/fig4_iterations_ablation.png": "fab0b66b8a8b076b41486d811b5b0a68fcfc26cacc45c947988eb7906749128e",
+ "figures/fig5_inference_stress.png": "39188abd096779c6d2b201fe024a96d754e42c6ddeecfbc629d79b4c0132c8f2"
+}

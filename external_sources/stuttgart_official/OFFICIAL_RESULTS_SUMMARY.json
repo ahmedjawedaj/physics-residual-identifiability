@@ -1,0 +1,337 @@
+{
+  "source": "official_stuttgart_dataset doi:10.18419/DARUS-4768 (MD5 verified)",
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "metric": "observed noisy-output RMSE, 8 windows, horizon 20 steps",
+  "splits": {
+    "test": {
+      "persistence": {
+        "mean": 0.7330670630366422,
+        "sd_over_seeds": 0.0,
+        "n_seeds": 3
+      },
+      "linear": {
+        "mean": 0.6707420470429045,
+        "sd_over_seeds": 0.0,
+        "n_seeds": 3
+      },
+      "physics": {
+        "mean": 0.9135882058711823,
+        "sd_over_seeds": 0.002811261248109117,
+        "n_seeds": 3
+      },
+      "neural": {
+        "mean": 0.409997818691534,
+        "sd_over_seeds": 0.020543718244133445,
+        "n_seeds": 3
+      },
+      "hybrid": {
+        "mean": 0.3897119359962793,
+        "sd_over_seeds": 0.009371699598166305,
+        "n_seeds": 3
+      }
+    },
+    "ood_group_01": {
+      "persistence": {
+        "mean": 0.3604104839007793,
+        "sd_over_seeds": 0.0,
+        "n_seeds": 3
+      },
+      "linear": {
+        "mean": 0.5334995597077843,
+        "sd_over_seeds": 0.0,
+        "n_seeds": 3
+      },
+      "physics": {
+        "mean": 0.6538792742022755,
+        "sd_over_seeds": 0.0013811806950493667,
+        "n_seeds": 3
+      },
+      "neural": {
+        "mean": 0.2837061967012444,
+        "sd_over_seeds": 0.00954078311308177,
+        "n_seeds": 3
+      },
+      "hybrid": {
+        "mean": 0.30289763959703536,
+        "sd_over_seeds": 0.007350471124344644,
+        "n_seeds": 3
+      }
+    },
+    "ood_group_02": {
+      "persistence": {
+        "mean": 0.5683944894489554,
+        "sd_over_seeds": 0.0,
+        "n_seeds": 3
+      },
+      "linear": {
+        "mean": 0.622909820661084,
+        "sd_over_seeds": 0.0,
+        "n_seeds": 3
+      },
+      "physics": {
+        "mean": 0.7211499994791618,
+        "sd_over_seeds": 0.00188027448183392,
+        "n_seeds": 3
+      },
+      "neural": {
+        "mean": 0.3429330862098989,
+        "sd_over_seeds": 0.01266616416200522,
+        "n_seeds": 3
+      },
+      "hybrid": {
+        "mean": 0.337062181377138,
+        "sd_over_seeds": 0.006465678711299401,
+        "n_seeds": 3
+      }
+    },
+    "ood_group_03": {
+      "persistence": {
+        "mean": 0.6944892542342779,
+        "sd_over_seeds": 0.0,
+        "n_seeds": 3
+      },
+      "linear": {
+        "mean": 0.6427329101990729,
+        "sd_over_seeds": 0.0,
+        "n_seeds": 3
+      },
+      "physics": {
+        "mean": 0.8619381891067187,
+        "sd_over_seeds": 0.002396382075348278,
+        "n_seeds": 3
+      },
+      "neural": {
+        "mean": 0.42073082982192317,
+        "sd_over_seeds": 0.017211507255405534,
+        "n_seeds": 3
+      },
+      "hybrid": {
+        "mean": 0.38791662936900173,
+        "sd_over_seeds": 0.013239007615297008,
+        "n_seeds": 3
+      }
+    },
+    "ood_group_04": {
+      "persistence": {
+        "mean": 0.9104169177608594,
+        "sd_over_seeds": 0.0,
+        "n_seeds": 3
+      },
+      "linear": {
+        "mean": 0.7844644109624358,
+        "sd_over_seeds": 0.0,
+        "n_seeds": 3
+      },
+      "physics": {
+        "mean": 1.1127059558451906,
+        "sd_over_seeds": 0.003925576981925259,
+        "n_seeds": 3
+      },
+      "neural": {
+        "mean": 0.47548447277033,
+        "sd_over_seeds": 0.029570033952523996,
+        "n_seeds": 3
+      },
+      "hybrid": {
+        "mean": 0.473012897678961,
+        "sd_over_seeds": 0.015793989337216104,
+        "n_seeds": 3
+      }
+    },
+    "ood_group_05": {
+      "persistence": {
+        "mean": 1.0125672710994547,
+        "sd_over_seeds": 0.0,
+        "n_seeds": 3
+      },
+      "linear": {
+        "mean": 0.8051827498039571,
+        "sd_over_seeds": 0.0,
+        "n_seeds": 3
+      },
+      "physics": {
+        "mean": 1.296163802090441,
+        "sd_over_seeds": 0.004659671833167106,
+        "n_seeds": 3
+      },
+      "neural": {
+        "mean": 0.4807458377752327,
+        "sd_over_seeds": 0.03490107831069042,
+        "n_seeds": 3
+      },
+      "hybrid": {
+        "mean": 0.5936061926962092,
+        "sd_over_seeds": 0.015775401282681203,
+        "n_seeds": 3
+      }
+    },
+    "ood_group_06": {
+      "persistence": {
+        "mean": 1.3603021868790879,
+        "sd_over_seeds": 0.0,
+        "n_seeds": 3
+      },
+      "linear": {
+        "mean": 1.0510862402206789,
+        "sd_over_seeds": 0.0,
+        "n_seeds": 3
+      },
+      "physics": {
+        "mean": 1.5544987512994843,
+        "sd_over_seeds": 0.006116008873548357,
+        "n_seeds": 3
+      },
+      "neural": {
+        "mean": 0.6433474193569785,
+        "sd_over_seeds": 0.06214906749286908,
+        "n_seeds": 3
+      },
+      "hybrid": {
+        "mean": 0.905769873139108,
+        "sd_over_seeds": 0.013683012642331528,
+        "n_seeds": 3
+      }
+    },
+    "ood_group_07": {
+      "persistence": {
+        "mean": 1.3609762188454517,
+        "sd_over_seeds": 0.0,
+        "n_seeds": 3
+      },
+      "linear": {
+        "mean": 1.0821599843222036,
+        "sd_over_seeds": 0.0,
+        "n_seeds": 3
+      },
+      "physics": {
+        "mean": 1.6957829129829818,
+        "sd_over_seeds": 0.006788217124155714,
+        "n_seeds": 3
+      },
+      "neural": {
+        "mean": 0.6961231085406782,
+        "sd_over_seeds": 0.056695109933428744,
+        "n_seeds": 3
+      },
+      "hybrid": {
+        "mean": 1.0240491675059082,
+        "sd_over_seeds": 0.011256317127315655,
+        "n_seeds": 3
+      }
+    },
+    "ood_group_08": {
+      "persistence": {
+        "mean": 1.556933467606333,
+        "sd_over_seeds": 0.0,
+        "n_seeds": 3
+      },
+      "linear": {
+        "mean": 1.2649396200227492,
+        "sd_over_seeds": 0.0,
+        "n_seeds": 3
+      },
+      "physics": {
+        "mean": 1.8772279695720309,
+        "sd_over_seeds": 0.008073242423392524,
+        "n_seeds": 3
+      },
+      "neural": {
+        "mean": 0.7759682506929062,
+        "sd_over_seeds": 0.06664522929400707,
+        "n_seeds": 3
+      },
+      "hybrid": {
+        "mean": 1.2971917071457015,
+        "sd_over_seeds": 0.005422593754579434,
+        "n_seeds": 3
+      }
+    },
+    "ood_group_09": {
+      "persistence": {
+        "mean": 1.9930084780834767,
+        "sd_over_seeds": 0.0,
+        "n_seeds": 3
+      },
+      "linear": {
+        "mean": 1.456115581700374,
+        "sd_over_seeds": 0.0,
+        "n_seeds": 3
+      },
+      "physics": {
+        "mean": 2.2448524215937806,
+        "sd_over_seeds": 0.009898696224177968,
+        "n_seeds": 3
+      },
+      "neural": {
+        "mean": 0.9467782502123677,
+        "sd_over_seeds": 0.07762638650007422,
+        "n_seeds": 3
+      },
+      "hybrid": {
+        "mean": 1.5058232278060302,
+        "sd_over_seeds": 0.014242705870304361,
+        "n_seeds": 3
+      }
+    },
+    "ood_group_10": {
+      "persistence": {
+        "mean": 2.2412632821812317,
+        "sd_over_seeds": 0.0,
+        "n_seeds": 3
+      },
+      "linear": {
+        "mean": 1.5485049317410915,
+        "sd_over_seeds": 2.7194799110210365e-16,
+        "n_seeds": 3
+      },
+      "physics": {
+        "mean": 2.6092804794098883,
+        "sd_over_seeds": 0.011507174010249241,
+        "n_seeds": 3
+      },
+      "neural": {
+        "mean": 1.0552784460780265,
+        "sd_over_seeds": 0.1031649311386982,
+        "n_seeds": 3
+      },
+      "hybrid": {
+        "mean": 1.9639062400475016,
+        "sd_over_seeds": 0.028890216474818264,
+        "n_seeds": 3
+      }
+    }
+  },
+  "ood_macro_mean": {
+    "persistence": 1.2058762050039908,
+    "linear": 0.979159580934143,
+    "physics": 1.4627479755581954,
+    "neural": 0.6121095898159586,
+    "hybrid": 0.8791235756362596
+  },
+  "id_test": {
+    "persistence": 0.7330670630366422,
+    "linear": 0.6707420470429045,
+    "physics": 0.9135882058711823,
+    "neural": 0.409997818691534,
+    "hybrid": 0.3897119359962793
+  },
+  "rank_id": [
+    "hybrid",
+    "neural",
+    "linear",
+    "persistence",
+    "physics"
+  ],
+  "rank_ood_macro": [
+    "neural",
+    "hybrid",
+    "linear",
+    "persistence",
+    "physics"
+  ],
+  "claim_limits": "One fixed official data release, three optimizer seeds, scalar noisy input-output series. No clean states, so no parameter recovery claim. The physics term is a hypothesised coupled mass-spring-damper form and is misspecified for this nonlinear system."
+}

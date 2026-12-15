@@ -1,0 +1,1802 @@
+[
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 11,
+    "model": "hybrid",
+    "split": "test",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.02246852219104767,
+    "velocity_rmse": 0.024988802149891853
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 11,
+    "model": "hybrid_orth",
+    "split": "test",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.017375051975250244,
+    "velocity_rmse": 0.02135026454925537
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 11,
+    "model": "correct_form",
+    "split": "test",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.012334808707237244,
+    "velocity_rmse": 0.014445332810282707
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 23,
+    "model": "hybrid",
+    "split": "test",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.02269916981458664,
+    "velocity_rmse": 0.02508367784321308
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 23,
+    "model": "hybrid_orth",
+    "split": "test",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.018218696117401123,
+    "velocity_rmse": 0.0224892720580101
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 23,
+    "model": "correct_form",
+    "split": "test",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.012256280519068241,
+    "velocity_rmse": 0.014451811090111732
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 11,
+    "model": "hybrid",
+    "split": "test",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.03516286984086037,
+    "velocity_rmse": 0.04193856194615364
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 11,
+    "model": "hybrid_orth",
+    "split": "test",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.03272463008761406,
+    "velocity_rmse": 0.039995450526475906
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 11,
+    "model": "correct_form",
+    "split": "test",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.03202515095472336,
+    "velocity_rmse": 0.03644346445798874
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 23,
+    "model": "hybrid",
+    "split": "test",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.035247355699539185,
+    "velocity_rmse": 0.042325425893068314
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 23,
+    "model": "hybrid_orth",
+    "split": "test",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.03304874524474144,
+    "velocity_rmse": 0.04080544412136078
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 23,
+    "model": "correct_form",
+    "split": "test",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.03201757371425629,
+    "velocity_rmse": 0.0364256352186203
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 11,
+    "model": "hybrid",
+    "split": "test",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.08078179508447647,
+    "velocity_rmse": 0.09581037610769272
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 11,
+    "model": "hybrid_orth",
+    "split": "test",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.07885155826807022,
+    "velocity_rmse": 0.09519347548484802
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 11,
+    "model": "correct_form",
+    "split": "test",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.07978262007236481,
+    "velocity_rmse": 0.09338627010583878
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 23,
+    "model": "hybrid",
+    "split": "test",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.08065735548734665,
+    "velocity_rmse": 0.0966888815164566
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 23,
+    "model": "hybrid_orth",
+    "split": "test",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.07872428745031357,
+    "velocity_rmse": 0.09505292028188705
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 23,
+    "model": "correct_form",
+    "split": "test",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.07975665479898453,
+    "velocity_rmse": 0.09328468888998032
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 11,
+    "model": "hybrid",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.1759139746427536,
+    "velocity_rmse": 0.2633768618106842
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 11,
+    "model": "hybrid_orth",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.14395222067832947,
+    "velocity_rmse": 0.21209286153316498
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 11,
+    "model": "correct_form",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.05348706245422363,
+    "velocity_rmse": 0.08223166316747665
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 23,
+    "model": "hybrid",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.18450500071048737,
+    "velocity_rmse": 0.27375686168670654
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 23,
+    "model": "hybrid_orth",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.15141920745372772,
+    "velocity_rmse": 0.22244314849376678
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 23,
+    "model": "correct_form",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.05318170413374901,
+    "velocity_rmse": 0.08219592273235321
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 11,
+    "model": "hybrid",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.17151963710784912,
+    "velocity_rmse": 0.2609892189502716
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 11,
+    "model": "hybrid_orth",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.14116482436656952,
+    "velocity_rmse": 0.21136952936649323
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 11,
+    "model": "correct_form",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.058350078761577606,
+    "velocity_rmse": 0.09076939523220062
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 23,
+    "model": "hybrid",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.17983901500701904,
+    "velocity_rmse": 0.2710498869419098
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 23,
+    "model": "hybrid_orth",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.14841394126415253,
+    "velocity_rmse": 0.22144849598407745
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 23,
+    "model": "correct_form",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.058100614696741104,
+    "velocity_rmse": 0.09079676121473312
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 11,
+    "model": "hybrid",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.20387618243694305,
+    "velocity_rmse": 0.2680255174636841
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 11,
+    "model": "hybrid_orth",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.17349787056446075,
+    "velocity_rmse": 0.218392476439476
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 11,
+    "model": "correct_form",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.09849771857261658,
+    "velocity_rmse": 0.11278916150331497
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 23,
+    "model": "hybrid",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.21199175715446472,
+    "velocity_rmse": 0.2782749533653259
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 23,
+    "model": "hybrid_orth",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.1795031875371933,
+    "velocity_rmse": 0.2275436818599701
+  },
+  {
+    "dataset_seed": 1401,
+    "optimizer_seed": 23,
+    "model": "correct_form",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.09824103116989136,
+    "velocity_rmse": 0.11265714466571808
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 11,
+    "model": "hybrid",
+    "split": "test",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.02150232158601284,
+    "velocity_rmse": 0.02984658069908619
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 11,
+    "model": "hybrid_orth",
+    "split": "test",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.02078022062778473,
+    "velocity_rmse": 0.02642400749027729
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 11,
+    "model": "correct_form",
+    "split": "test",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.012391012161970139,
+    "velocity_rmse": 0.01501421257853508
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 23,
+    "model": "hybrid",
+    "split": "test",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.025560954585671425,
+    "velocity_rmse": 0.033306822180747986
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 23,
+    "model": "hybrid_orth",
+    "split": "test",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.02015216089785099,
+    "velocity_rmse": 0.026025237515568733
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 23,
+    "model": "correct_form",
+    "split": "test",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.01318406779319048,
+    "velocity_rmse": 0.015878183767199516
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 11,
+    "model": "hybrid",
+    "split": "test",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.030766276642680168,
+    "velocity_rmse": 0.03795576095581055
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 11,
+    "model": "hybrid_orth",
+    "split": "test",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.03031586855649948,
+    "velocity_rmse": 0.03557596355676651
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 11,
+    "model": "correct_form",
+    "split": "test",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.02481507882475853,
+    "velocity_rmse": 0.02831452526152134
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 23,
+    "model": "hybrid",
+    "split": "test",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.03419318422675133,
+    "velocity_rmse": 0.04006754606962204
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 23,
+    "model": "hybrid_orth",
+    "split": "test",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.029255934059619904,
+    "velocity_rmse": 0.035589549690485
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 23,
+    "model": "correct_form",
+    "split": "test",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.025222409516572952,
+    "velocity_rmse": 0.028556453064084053
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 11,
+    "model": "hybrid",
+    "split": "test",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.08925645798444748,
+    "velocity_rmse": 0.09491127729415894
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 11,
+    "model": "hybrid_orth",
+    "split": "test",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.08799207210540771,
+    "velocity_rmse": 0.09414856135845184
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 11,
+    "model": "correct_form",
+    "split": "test",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.08785337954759598,
+    "velocity_rmse": 0.0926050990819931
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 23,
+    "model": "hybrid",
+    "split": "test",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.09043150395154953,
+    "velocity_rmse": 0.09768333286046982
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 23,
+    "model": "hybrid_orth",
+    "split": "test",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.08781993389129639,
+    "velocity_rmse": 0.09359712153673172
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 23,
+    "model": "correct_form",
+    "split": "test",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.08829832077026367,
+    "velocity_rmse": 0.09326840937137604
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 11,
+    "model": "hybrid",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.18536056578159332,
+    "velocity_rmse": 0.3436773121356964
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 11,
+    "model": "hybrid_orth",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.15938600897789001,
+    "velocity_rmse": 0.2929064929485321
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 11,
+    "model": "correct_form",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.05189523100852966,
+    "velocity_rmse": 0.09046932309865952
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 23,
+    "model": "hybrid",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.19942815601825714,
+    "velocity_rmse": 0.3617161810398102
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 23,
+    "model": "hybrid_orth",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.15087689459323883,
+    "velocity_rmse": 0.28390583395957947
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 23,
+    "model": "correct_form",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.05789439007639885,
+    "velocity_rmse": 0.09925141930580139
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 11,
+    "model": "hybrid",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.18974871933460236,
+    "velocity_rmse": 0.341814786195755
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 11,
+    "model": "hybrid_orth",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.16362464427947998,
+    "velocity_rmse": 0.2908717095851898
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 11,
+    "model": "correct_form",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.05770523473620415,
+    "velocity_rmse": 0.08977027237415314
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 23,
+    "model": "hybrid",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.20389682054519653,
+    "velocity_rmse": 0.3596728444099426
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 23,
+    "model": "hybrid_orth",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.1550421565771103,
+    "velocity_rmse": 0.28199899196624756
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 23,
+    "model": "correct_form",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.06336516886949539,
+    "velocity_rmse": 0.09799730032682419
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 11,
+    "model": "hybrid",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.20399221777915955,
+    "velocity_rmse": 0.37229999899864197
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 11,
+    "model": "hybrid_orth",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.18179093301296234,
+    "velocity_rmse": 0.3247376084327698
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 11,
+    "model": "correct_form",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.10050629079341888,
+    "velocity_rmse": 0.15014836192131042
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 23,
+    "model": "hybrid",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.2166830152273178,
+    "velocity_rmse": 0.38977915048599243
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 23,
+    "model": "hybrid_orth",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.17417703568935394,
+    "velocity_rmse": 0.3158748745918274
+  },
+  {
+    "dataset_seed": 1402,
+    "optimizer_seed": 23,
+    "model": "correct_form",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.10387919843196869,
+    "velocity_rmse": 0.1568932980298996
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 11,
+    "model": "hybrid",
+    "split": "test",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.018542051315307617,
+    "velocity_rmse": 0.022296257317066193
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 11,
+    "model": "hybrid_orth",
+    "split": "test",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.012102385982871056,
+    "velocity_rmse": 0.013565538451075554
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 11,
+    "model": "correct_form",
+    "split": "test",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.012302658520638943,
+    "velocity_rmse": 0.015257023274898529
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 23,
+    "model": "hybrid",
+    "split": "test",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.018970906734466553,
+    "velocity_rmse": 0.022684277966618538
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 23,
+    "model": "hybrid_orth",
+    "split": "test",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.016635604202747345,
+    "velocity_rmse": 0.021558739244937897
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 23,
+    "model": "correct_form",
+    "split": "test",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.011830771341919899,
+    "velocity_rmse": 0.014800519682466984
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 11,
+    "model": "hybrid",
+    "split": "test",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.038180701434612274,
+    "velocity_rmse": 0.03807021677494049
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 11,
+    "model": "hybrid_orth",
+    "split": "test",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.03343812748789787,
+    "velocity_rmse": 0.03400891646742821
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 11,
+    "model": "correct_form",
+    "split": "test",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.03462476655840874,
+    "velocity_rmse": 0.03416867554187775
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 23,
+    "model": "hybrid",
+    "split": "test",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.03832492604851723,
+    "velocity_rmse": 0.03710164129734039
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 23,
+    "model": "hybrid_orth",
+    "split": "test",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.0359589159488678,
+    "velocity_rmse": 0.03760378062725067
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 23,
+    "model": "correct_form",
+    "split": "test",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.034242141991853714,
+    "velocity_rmse": 0.03373872488737106
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 11,
+    "model": "hybrid",
+    "split": "test",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.07559812068939209,
+    "velocity_rmse": 0.09317182749509811
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 11,
+    "model": "hybrid_orth",
+    "split": "test",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.07341200858354568,
+    "velocity_rmse": 0.09359390288591385
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 11,
+    "model": "correct_form",
+    "split": "test",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.07433827221393585,
+    "velocity_rmse": 0.09106893092393875
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 23,
+    "model": "hybrid",
+    "split": "test",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.07633930444717407,
+    "velocity_rmse": 0.09440353512763977
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 23,
+    "model": "hybrid_orth",
+    "split": "test",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.07473023235797882,
+    "velocity_rmse": 0.08980978280305862
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 23,
+    "model": "correct_form",
+    "split": "test",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.07419774681329727,
+    "velocity_rmse": 0.09080420434474945
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 11,
+    "model": "hybrid",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.09484148025512695,
+    "velocity_rmse": 0.18256880342960358
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 11,
+    "model": "hybrid_orth",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.04230722039937973,
+    "velocity_rmse": 0.0960160568356514
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 11,
+    "model": "correct_form",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.030232157558202744,
+    "velocity_rmse": 0.05598678067326546
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 23,
+    "model": "hybrid",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.10247409343719482,
+    "velocity_rmse": 0.19678333401679993
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 23,
+    "model": "hybrid_orth",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.08918242901563644,
+    "velocity_rmse": 0.1665785312652588
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 23,
+    "model": "correct_form",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.03146546334028244,
+    "velocity_rmse": 0.058177754282951355
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 11,
+    "model": "hybrid",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.10027063637971878,
+    "velocity_rmse": 0.19218939542770386
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 11,
+    "model": "hybrid_orth",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.05166179686784744,
+    "velocity_rmse": 0.10601537674665451
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 11,
+    "model": "correct_form",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.04232167452573776,
+    "velocity_rmse": 0.06839123368263245
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 23,
+    "model": "hybrid",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.107490174472332,
+    "velocity_rmse": 0.2063656449317932
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 23,
+    "model": "hybrid_orth",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.09519954770803452,
+    "velocity_rmse": 0.17670412361621857
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 23,
+    "model": "correct_form",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.04334563761949539,
+    "velocity_rmse": 0.07040845602750778
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 11,
+    "model": "hybrid",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.1391131430864334,
+    "velocity_rmse": 0.2279328852891922
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 11,
+    "model": "hybrid_orth",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.11171244829893112,
+    "velocity_rmse": 0.1642531305551529
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 11,
+    "model": "correct_form",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.10136038810014725,
+    "velocity_rmse": 0.13202160596847534
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 23,
+    "model": "hybrid",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.1459558606147766,
+    "velocity_rmse": 0.2407756745815277
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 23,
+    "model": "hybrid_orth",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.13603273034095764,
+    "velocity_rmse": 0.21581825613975525
+  },
+  {
+    "dataset_seed": 1403,
+    "optimizer_seed": 23,
+    "model": "correct_form",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.10161531716585159,
+    "velocity_rmse": 0.13273322582244873
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 11,
+    "model": "hybrid",
+    "split": "test",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.01554145384579897,
+    "velocity_rmse": 0.021397074684500694
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 11,
+    "model": "hybrid_orth",
+    "split": "test",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.012422989122569561,
+    "velocity_rmse": 0.012378452345728874
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 11,
+    "model": "correct_form",
+    "split": "test",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.012407959438860416,
+    "velocity_rmse": 0.013254357501864433
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 23,
+    "model": "hybrid",
+    "split": "test",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.021187571808695793,
+    "velocity_rmse": 0.02233329974114895
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 23,
+    "model": "hybrid_orth",
+    "split": "test",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.014102988876402378,
+    "velocity_rmse": 0.014090921729803085
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 23,
+    "model": "correct_form",
+    "split": "test",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.01233048178255558,
+    "velocity_rmse": 0.01310407742857933
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 11,
+    "model": "hybrid",
+    "split": "test",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.03421702980995178,
+    "velocity_rmse": 0.037023335695266724
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 11,
+    "model": "hybrid_orth",
+    "split": "test",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.031407181173563004,
+    "velocity_rmse": 0.033136747777462006
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 11,
+    "model": "correct_form",
+    "split": "test",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.03200480714440346,
+    "velocity_rmse": 0.033242568373680115
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 23,
+    "model": "hybrid",
+    "split": "test",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.036668531596660614,
+    "velocity_rmse": 0.03854523226618767
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 23,
+    "model": "hybrid_orth",
+    "split": "test",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.031467024236917496,
+    "velocity_rmse": 0.03357819840312004
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 23,
+    "model": "correct_form",
+    "split": "test",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.03192901983857155,
+    "velocity_rmse": 0.03318895399570465
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 11,
+    "model": "hybrid",
+    "split": "test",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.09610691666603088,
+    "velocity_rmse": 0.10674577951431274
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 11,
+    "model": "hybrid_orth",
+    "split": "test",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.09502587467432022,
+    "velocity_rmse": 0.09732694923877716
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 11,
+    "model": "correct_form",
+    "split": "test",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.09458538889884949,
+    "velocity_rmse": 0.10084326565265656
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 23,
+    "model": "hybrid",
+    "split": "test",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.09519661217927933,
+    "velocity_rmse": 0.10346227884292603
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 23,
+    "model": "hybrid_orth",
+    "split": "test",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.09477335214614868,
+    "velocity_rmse": 0.09698613733053207
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 23,
+    "model": "correct_form",
+    "split": "test",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.0945659801363945,
+    "velocity_rmse": 0.10061386972665787
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 11,
+    "model": "hybrid",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.15477047860622406,
+    "velocity_rmse": 0.34689250588417053
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 11,
+    "model": "hybrid_orth",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.08700334280729294,
+    "velocity_rmse": 0.18866318464279175
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 11,
+    "model": "correct_form",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.0392766073346138,
+    "velocity_rmse": 0.08953770250082016
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 23,
+    "model": "hybrid",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.13121719658374786,
+    "velocity_rmse": 0.3061632812023163
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 23,
+    "model": "hybrid_orth",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.0693284273147583,
+    "velocity_rmse": 0.1601455807685852
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 23,
+    "model": "correct_form",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.035701148211956024,
+    "velocity_rmse": 0.08154327422380447
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 11,
+    "model": "hybrid",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.15787935256958008,
+    "velocity_rmse": 0.3479413390159607
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 11,
+    "model": "hybrid_orth",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.09074656665325165,
+    "velocity_rmse": 0.190085306763649
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 11,
+    "model": "correct_form",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.045513834804296494,
+    "velocity_rmse": 0.09232216328382492
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 23,
+    "model": "hybrid",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.13457058370113373,
+    "velocity_rmse": 0.3074290454387665
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 23,
+    "model": "hybrid_orth",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.07282602041959763,
+    "velocity_rmse": 0.16159583628177643
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 23,
+    "model": "correct_form",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.042386915534734726,
+    "velocity_rmse": 0.08473869413137436
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 11,
+    "model": "hybrid",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.17325833439826965,
+    "velocity_rmse": 0.35169416666030884
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 11,
+    "model": "hybrid_orth",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.11453653126955032,
+    "velocity_rmse": 0.2073548287153244
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 11,
+    "model": "correct_form",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.0871577113866806,
+    "velocity_rmse": 0.13121101260185242
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 23,
+    "model": "hybrid",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.15105032920837402,
+    "velocity_rmse": 0.31314942240715027
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 23,
+    "model": "hybrid_orth",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.10214798152446747,
+    "velocity_rmse": 0.1835140734910965
+  },
+  {
+    "dataset_seed": 1404,
+    "optimizer_seed": 23,
+    "model": "correct_form",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.08571890741586685,
+    "velocity_rmse": 0.1263219714164734
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 11,
+    "model": "hybrid",
+    "split": "test",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.018328078091144562,
+    "velocity_rmse": 0.01860099658370018
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 11,
+    "model": "hybrid_orth",
+    "split": "test",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.01674935221672058,
+    "velocity_rmse": 0.0186847485601902
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 11,
+    "model": "correct_form",
+    "split": "test",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.013591699302196503,
+    "velocity_rmse": 0.014527159743010998
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 23,
+    "model": "hybrid",
+    "split": "test",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.023342687636613846,
+    "velocity_rmse": 0.023445170372724533
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 23,
+    "model": "hybrid_orth",
+    "split": "test",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.01537761278450489,
+    "velocity_rmse": 0.017097817733883858
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 23,
+    "model": "correct_form",
+    "split": "test",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.014110419899225235,
+    "velocity_rmse": 0.01501214038580656
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 11,
+    "model": "hybrid",
+    "split": "test",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.031757038086652756,
+    "velocity_rmse": 0.034249480813741684
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 11,
+    "model": "hybrid_orth",
+    "split": "test",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.031242595985531807,
+    "velocity_rmse": 0.03423226252198219
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 11,
+    "model": "correct_form",
+    "split": "test",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.029772084206342697,
+    "velocity_rmse": 0.03190034627914429
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 23,
+    "model": "hybrid",
+    "split": "test",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.036706194281578064,
+    "velocity_rmse": 0.038006994873285294
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 23,
+    "model": "hybrid_orth",
+    "split": "test",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.03113107569515705,
+    "velocity_rmse": 0.033413417637348175
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 23,
+    "model": "correct_form",
+    "split": "test",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.030079321935772896,
+    "velocity_rmse": 0.032200250774621964
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 11,
+    "model": "hybrid",
+    "split": "test",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.08816154301166534,
+    "velocity_rmse": 0.09961742162704468
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 11,
+    "model": "hybrid_orth",
+    "split": "test",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.08573845773935318,
+    "velocity_rmse": 0.09807689487934113
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 11,
+    "model": "correct_form",
+    "split": "test",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.0867212563753128,
+    "velocity_rmse": 0.09879755973815918
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 23,
+    "model": "hybrid",
+    "split": "test",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.08770535886287689,
+    "velocity_rmse": 0.10392328351736069
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 23,
+    "model": "hybrid_orth",
+    "split": "test",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.08579297363758087,
+    "velocity_rmse": 0.10076002031564713
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 23,
+    "model": "correct_form",
+    "split": "test",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.08672201633453369,
+    "velocity_rmse": 0.09930280596017838
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 11,
+    "model": "hybrid",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.12685027718544006,
+    "velocity_rmse": 0.19537337124347687
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 11,
+    "model": "hybrid_orth",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.11076333373785019,
+    "velocity_rmse": 0.16811150312423706
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 11,
+    "model": "correct_form",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.03405330330133438,
+    "velocity_rmse": 0.05260917544364929
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 23,
+    "model": "hybrid",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.12422334402799606,
+    "velocity_rmse": 0.19257467985153198
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 23,
+    "model": "hybrid_orth",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.06561562418937683,
+    "velocity_rmse": 0.11017296463251114
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 23,
+    "model": "correct_form",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.0,
+    "forecast": 35,
+    "position_rmse": 0.03475339710712433,
+    "velocity_rmse": 0.05385919287800789
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 11,
+    "model": "hybrid",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.12927262485027313,
+    "velocity_rmse": 0.2029072493314743
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 11,
+    "model": "hybrid_orth",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.11345768719911575,
+    "velocity_rmse": 0.17639042437076569
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 11,
+    "model": "correct_form",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.0459236316382885,
+    "velocity_rmse": 0.0709901750087738
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 23,
+    "model": "hybrid",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.12635672092437744,
+    "velocity_rmse": 0.20010627806186676
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 23,
+    "model": "hybrid_orth",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.07210809737443924,
+    "velocity_rmse": 0.12142716348171234
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 23,
+    "model": "correct_form",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.03,
+    "forecast": 35,
+    "position_rmse": 0.04651538282632828,
+    "velocity_rmse": 0.072016641497612
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 11,
+    "model": "hybrid",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.17769552767276764,
+    "velocity_rmse": 0.21578055620193481
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 11,
+    "model": "hybrid_orth",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.1621924489736557,
+    "velocity_rmse": 0.1918567717075348
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 11,
+    "model": "correct_form",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.10015559196472168,
+    "velocity_rmse": 0.1186736598610878
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 23,
+    "model": "hybrid",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.1748931109905243,
+    "velocity_rmse": 0.21299639344215393
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 23,
+    "model": "hybrid_orth",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.12222219258546829,
+    "velocity_rmse": 0.15199396014213562
+  },
+  {
+    "dataset_seed": 1405,
+    "optimizer_seed": 23,
+    "model": "correct_form",
+    "split": "ood_excitation",
+    "additional_observation_noise_std": 0.1,
+    "forecast": 35,
+    "position_rmse": 0.10062836110591888,
+    "velocity_rmse": 0.11932714283466339
+  }
+]

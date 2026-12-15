@@ -1,0 +1,82 @@
+{
+  "study_type": "post-hoc exploratory sensitivity, not preregistered or independent",
+  "selection_rule": "minimize mean seed validation MSE within each regime before inspecting test metrics",
+  "training_budget": "160 optimizer updates; same architecture and data; fixed neural initialization seeds",
+  "n_runs": 24,
+  "analysis": {
+    "R1": {
+      "grid": [
+        {
+          "lambda": 0.0,
+          "validation_mse_mean": 8.503720246485122e-09,
+          "estimated_k_mean": 0.7559732794761658,
+          "estimated_k_sample_sd": 0.0025575780307881242,
+          "test_rmse_200_mean": 0.0002633764427931358,
+          "test_rmse_200_sample_sd": 6.748750728666775e-05
+        },
+        {
+          "lambda": 0.001,
+          "validation_mse_mean": 7.25065495051543e-08,
+          "estimated_k_mean": 0.881193995475769,
+          "estimated_k_sample_sd": 0.024192441996363532,
+          "test_rmse_200_mean": 0.00424718748157223,
+          "test_rmse_200_sample_sd": 0.0008430019972411721
+        },
+        {
+          "lambda": 0.01,
+          "validation_mse_mean": 7.601163929393806e-07,
+          "estimated_k_mean": 0.9647702773412069,
+          "estimated_k_sample_sd": 0.004981769683873033,
+          "test_rmse_200_mean": 0.012588169736166796,
+          "test_rmse_200_sample_sd": 0.002617326519965853
+        },
+        {
+          "lambda": 0.1,
+          "validation_mse_mean": 2.2562027273428004e-05,
+          "estimated_k_mean": 0.9536363283793131,
+          "estimated_k_sample_sd": 0.014376807522030447,
+          "test_rmse_200_mean": 0.0873578538497289,
+          "test_rmse_200_sample_sd": 0.00661730961817614
+        }
+      ],
+      "selected_lambda_by_validation": 0.0
+    },
+    "R2": {
+      "grid": [
+        {
+          "lambda": 0.0,
+          "validation_mse_mean": 6.526609534300103e-08,
+          "estimated_k_mean": 0.7596495548884074,
+          "estimated_k_sample_sd": 0.0012298052468675408,
+          "test_rmse_200_mean": 0.006958645768463612,
+          "test_rmse_200_sample_sd": 0.00071280576656437
+        },
+        {
+          "lambda": 0.001,
+          "validation_mse_mean": 7.377647174659312e-08,
+          "estimated_k_mean": 0.8157113393147787,
+          "estimated_k_sample_sd": 0.019593789163113277,
+          "test_rmse_200_mean": 0.006159152369946241,
+          "test_rmse_200_sample_sd": 0.0023911804495639396
+        },
+        {
+          "lambda": 0.01,
+          "validation_mse_mean": 3.6120423393034194e-08,
+          "estimated_k_mean": 1.0333486795425415,
+          "estimated_k_sample_sd": 0.008621620968255628,
+          "test_rmse_200_mean": 0.005118648211161296,
+          "test_rmse_200_sample_sd": 0.001059397981259459
+        },
+        {
+          "lambda": 0.1,
+          "validation_mse_mean": 1.1533451621896045e-06,
+          "estimated_k_mean": 1.0541794697443645,
+          "estimated_k_sample_sd": 0.004669042851722577,
+          "test_rmse_200_mean": 0.028925692041714985,
+          "test_rmse_200_sample_sd": 0.002594564766597191
+        }
+      ],
+      "selected_lambda_by_validation": 0.01
+    }
+  }
+}

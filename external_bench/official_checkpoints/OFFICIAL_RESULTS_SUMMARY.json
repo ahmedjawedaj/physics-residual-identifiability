@@ -1,0 +1,89 @@
+{
+  "source": "NRI SpringSim code pinned at e63fcb0144bca60eb1cffed9a94489de928d6c23, data generated locally with that code",
+  "caveat": "The official data release was not downloaded and the upstream publishes no data hash. This is official-code-generated data, not the official file.",
+  "seeds": [
+    2026,
+    11,
+    22
+  ],
+  "split_counts": {
+    "train": 80,
+    "val": 20,
+    "test": 20
+  },
+  "horizon_steps": 30,
+  "manifest_sha256_of_splits": {
+    "train": "0ba7d675a749ebe060c4bc9bc33d61e1a40670841ff9bad79e6d37fb27f6824e",
+    "val": "fc8becf7e99d75ff95fb3b54b5cefad72be0307973b6b315df76c0aeddb7a2a9",
+    "test": "89f8b365975919799467befd7156e03fdf65e2c8557e0c6e11bcf7d5183f692a"
+  },
+  "variants": {
+    "M0": {
+      "test_pos_rmse": {
+        "mean": 3.26957876192561e-05,
+        "sd_over_seeds": 1.1880424890904687e-07,
+        "n": 3
+      },
+      "test_vel_rmse": {
+        "mean": 2.7097679170159e-05,
+        "sd_over_seeds": 9.867202951132728e-08,
+        "n": 3
+      },
+      "fitted_k": {
+        "mean": 0.10000021507342656,
+        "sd_over_seeds": 5.635089074361397e-07,
+        "n": 3
+      },
+      "fitted_c": null,
+      "best_step": [
+        220,
+        200,
+        220
+      ]
+    },
+    "M1": {
+      "test_pos_rmse": {
+        "mean": 0.00013992171928596994,
+        "sd_over_seeds": 3.1514021171405913e-05,
+        "n": 3
+      },
+      "test_vel_rmse": {
+        "mean": 0.00047772261314094067,
+        "sd_over_seeds": 0.00011384933963455457,
+        "n": 3
+      },
+      "fitted_k": null,
+      "fitted_c": null,
+      "best_step": [
+        220,
+        260,
+        260
+      ]
+    },
+    "M2": {
+      "test_pos_rmse": {
+        "mean": 4.280864717050766e-05,
+        "sd_over_seeds": 1.1369337670980618e-05,
+        "n": 3
+      },
+      "test_vel_rmse": {
+        "mean": 0.00011844541343937938,
+        "sd_over_seeds": 4.5764464402587726e-05,
+        "n": 3
+      },
+      "fitted_k": {
+        "mean": 0.07139833271503448,
+        "sd_over_seeds": 0.00012805673843075131,
+        "n": 3
+      },
+      "fitted_c": null,
+      "best_step": [
+        260,
+        240,
+        260
+      ]
+    }
+  },
+  "true_spring_coefficient": 0.1,
+  "claim_limits": "Equal-mass 2D harmonic springs, fully known force law for M0, full states observed, graph given. Seeds share one dataset so spread is optimizer variability only. Graph inference is not evaluated."
+}

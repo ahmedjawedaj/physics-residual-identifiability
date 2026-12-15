@@ -1,0 +1,143 @@
+{
+ "zip": "Coupled mass-spring-damper system.zip",
+ "zip_bytes": 788165923,
+ "zip_md5": "04949dfadc2bd01a404223ca93e7d789",
+ "zip_sha256": "c8b82253ddd6adcaa27905bad7f294583ebdeb9ce5d36b6c55100126a490e279",
+ "plan_sha256": "d13d5c25f09fb63f06f3b96991c6dbfb911ae5d2c71a5c9d896ce964844b4245",
+ "checks": {
+  "id_train": {
+   "plan": 120,
+   "authors_config": 120,
+   "zip_folder": 120,
+   "plan_equals_authors": true,
+   "plan_equals_zip_folder": true
+  },
+  "id_val": {
+   "plan": 20,
+   "authors_config": 20,
+   "zip_folder": 20,
+   "plan_equals_authors": true,
+   "plan_equals_zip_folder": true
+  },
+  "id_test": {
+   "plan": 60,
+   "authors_config": 60,
+   "zip_folder": 60,
+   "plan_equals_authors": true,
+   "plan_equals_zip_folder": true
+  },
+  "id_disjoint": true,
+  "id_union_size": 200,
+  "ood_group_count": {
+   "zip": 10,
+   "plan": 10
+  },
+  "ood": {
+   "group_01": {
+    "folder": "coupled_msd_u-05_f-80-120_K-50_T-1200",
+    "u_max": 0.5,
+    "plan": 50,
+    "authors_config": 50,
+    "zip_folder": 50,
+    "plan_equals_authors": true,
+    "plan_equals_zip_folder": true,
+    "same_input_range_as_in_distribution": false
+   },
+   "group_02": {
+    "folder": "coupled_msd_u-10_f-80-120_K-50_T-1200",
+    "u_max": 1.0,
+    "plan": 50,
+    "authors_config": 50,
+    "zip_folder": 50,
+    "plan_equals_authors": true,
+    "plan_equals_zip_folder": true,
+    "same_input_range_as_in_distribution": false
+   },
+   "group_03": {
+    "folder": "coupled_msd_u-15_f-80-120_K-50_T-1200",
+    "u_max": 1.5,
+    "plan": 50,
+    "authors_config": 50,
+    "zip_folder": 50,
+    "plan_equals_authors": true,
+    "plan_equals_zip_folder": true,
+    "same_input_range_as_in_distribution": true
+   },
+   "group_04": {
+    "folder": "coupled_msd_u-20_f-80-120_K-50_T-1200",
+    "u_max": 2.0,
+    "plan": 50,
+    "authors_config": 50,
+    "zip_folder": 50,
+    "plan_equals_authors": true,
+    "plan_equals_zip_folder": true,
+    "same_input_range_as_in_distribution": false
+   },
+   "group_05": {
+    "folder": "coupled_msd_u-25_f-80-120_K-50_T-1200",
+    "u_max": 2.5,
+    "plan": 50,
+    "authors_config": 50,
+    "zip_folder": 50,
+    "plan_equals_authors": true,
+    "plan_equals_zip_folder": true,
+    "same_input_range_as_in_distribution": false
+   },
+   "group_06": {
+    "folder": "coupled_msd_u-30_f-80-120_K-50_T-1200",
+    "u_max": 3.0,
+    "plan": 50,
+    "authors_config": 50,
+    "zip_folder": 50,
+    "plan_equals_authors": true,
+    "plan_equals_zip_folder": true,
+    "same_input_range_as_in_distribution": false
+   },
+   "group_07": {
+    "folder": "coupled_msd_u-35_f-80-120_K-50_T-1200",
+    "u_max": 3.5,
+    "plan": 50,
+    "authors_config": 50,
+    "zip_folder": 50,
+    "plan_equals_authors": true,
+    "plan_equals_zip_folder": true,
+    "same_input_range_as_in_distribution": false
+   },
+   "group_08": {
+    "folder": "coupled_msd_u-40_f-80-120_K-50_T-1200",
+    "u_max": 4.0,
+    "plan": 50,
+    "authors_config": 50,
+    "zip_folder": 50,
+    "plan_equals_authors": true,
+    "plan_equals_zip_folder": true,
+    "same_input_range_as_in_distribution": false
+   },
+   "group_09": {
+    "folder": "coupled_msd_u-45_f-80-120_K-50_T-1200",
+    "u_max": 4.5,
+    "plan": 50,
+    "authors_config": 50,
+    "zip_folder": 50,
+    "plan_equals_authors": true,
+    "plan_equals_zip_folder": true,
+    "same_input_range_as_in_distribution": false
+   },
+   "group_10": {
+    "folder": "coupled_msd_u-50_f-80-120_K-50_T-1200",
+    "u_max": 5.0,
+    "plan": 50,
+    "authors_config": 50,
+    "zip_folder": 50,
+    "plan_equals_authors": true,
+    "plan_equals_zip_folder": true,
+    "same_input_range_as_in_distribution": false
+   }
+  },
+  "processed_csv_files": 700,
+  "cross_split_duplicate_content": 0
+ },
+ "id_u_max": 1.5,
+ "all_checks_pass": true,
+ "note": "same_input_range_as_in_distribution is informational and not gated. The ID path and the 200 trajectory total are specific to DaRUS-4768."
+}

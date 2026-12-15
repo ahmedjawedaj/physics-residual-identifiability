@@ -1,0 +1,56 @@
+{
+  "arms": {
+    "K": {
+      "draws": 10,
+      "iterations": 180,
+      "k_init": [
+        0.3,
+        0.7,
+        1.0,
+        1.5
+      ],
+      "k_lr_mult": 10.0,
+      "methods": [
+        "M2",
+        "M5"
+      ],
+      "ood": "evaluated on the OOD splits too",
+      "question": "At the tuned optimiser (180 iterations, k learning rate x10) does fitted k still follow k_init for M2 and not for M5?",
+      "regimes": [
+        "R1",
+        "R2"
+      ],
+      "seed": 11
+    },
+    "S": {
+      "draws": 10,
+      "iterations": 180,
+      "k_lr_mult": 10.0,
+      "methods": [
+        "M2",
+        "M5"
+      ],
+      "ood": "evaluated on the OOD splits too",
+      "question": "Is M5 minus M2 at the tuned optimiser stable over optimiser seeds?",
+      "regimes": [
+        "R1",
+        "R2"
+      ],
+      "seeds": [
+        22,
+        33
+      ]
+    }
+  },
+  "id": "PHASE22_GAUGE_AMENDMENT_A2",
+  "reason": "Arm G showed M5 reaches the forecast accuracy of M2 once the k learning rate is multiplied by 10 at 180 iterations. Two readings must be checked before that is believed: (i) M2 with the same faster k learning rate must still follow k_init (gauge), otherwise the faster rate itself would be the identifier, (ii) the M5 versus M2 forecast result must not be one lucky optimiser seed.",
+  "status": "ALL ARMS BELOW ARE EXPLORATORY. No confirmatory family. Exact sign-flip p values are reported with Holm inside each arm and labelled exploratory.",
+  "unchanged": [
+    "base protocol and families",
+    "Amendment A1 arms",
+    "budget",
+    "optimizer",
+    "data draws"
+  ],
+  "written": "after the 1560 jobs of the base protocol and Amendment A1 were trained, evaluated and analysed, before any job of arms K or S was run"
+}

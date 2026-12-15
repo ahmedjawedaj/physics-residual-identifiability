@@ -1,0 +1,362 @@
+[
+  {
+    "regime": "R0",
+    "model": "O1_v2",
+    "metric": "position_rmse_200",
+    "n": 5,
+    "mean": 5.08278031043848e-06,
+    "lo": 4.473230754702639e-06,
+    "hi": 5.6923298661743205e-06,
+    "warning": "small number of independent data seeds; t-interval is approximate"
+  },
+  {
+    "regime": "R0",
+    "model": "O1_v2",
+    "metric": "velocity_rmse_200",
+    "n": 5,
+    "mean": 9.773087352581729e-06,
+    "lo": 7.851356228571582e-06,
+    "hi": 1.1694818476591876e-05,
+    "warning": "small number of independent data seeds; t-interval is approximate"
+  },
+  {
+    "regime": "R0",
+    "model": "B5_v2",
+    "metric": "position_rmse_200",
+    "n": 5,
+    "mean": 5.068528204017374e-06,
+    "lo": 4.467447215454147e-06,
+    "hi": 5.6696091925806015e-06,
+    "warning": "small number of independent data seeds; t-interval is approximate"
+  },
+  {
+    "regime": "R0",
+    "model": "B5_v2",
+    "metric": "velocity_rmse_200",
+    "n": 5,
+    "mean": 9.751871558014041e-06,
+    "lo": 7.89824840699854e-06,
+    "hi": 1.1605494709029543e-05,
+    "warning": "small number of independent data seeds; t-interval is approximate"
+  },
+  {
+    "regime": "R0",
+    "model": "M0",
+    "metric": "position_rmse_200",
+    "n": 5,
+    "mean": 7.483843073714524e-05,
+    "lo": 6.751184007946726e-05,
+    "hi": 8.216502139482322e-05,
+    "warning": "small number of independent data seeds; t-interval is approximate"
+  },
+  {
+    "regime": "R0",
+    "model": "M0",
+    "metric": "velocity_rmse_200",
+    "n": 5,
+    "mean": 0.00011899135715793818,
+    "lo": 9.410126902170696e-05,
+    "hi": 0.0001438814452941694,
+    "warning": "small number of independent data seeds; t-interval is approximate"
+  },
+  {
+    "regime": "R0",
+    "model": "M2",
+    "metric": "position_rmse_200",
+    "n": 5,
+    "mean": 0.0014246620004996658,
+    "lo": 0.0010538019287688538,
+    "hi": 0.0017955220722304778,
+    "warning": "small number of independent data seeds; t-interval is approximate"
+  },
+  {
+    "regime": "R0",
+    "model": "M2",
+    "metric": "velocity_rmse_200",
+    "n": 5,
+    "mean": 0.0022581407567486165,
+    "lo": 0.0016838799165894822,
+    "hi": 0.0028324015969077507,
+    "warning": "small number of independent data seeds; t-interval is approximate"
+  },
+  {
+    "regime": "R0",
+    "model": "M4",
+    "metric": "position_rmse_200",
+    "n": 5,
+    "mean": 0.0038139698561280968,
+    "lo": 0.003400968853995794,
+    "hi": 0.004226970858260399,
+    "warning": "small number of independent data seeds; t-interval is approximate"
+  },
+  {
+    "regime": "R0",
+    "model": "M4",
+    "metric": "velocity_rmse_200",
+    "n": 5,
+    "mean": 0.006176103185862303,
+    "lo": 0.00570497844946398,
+    "hi": 0.006647227922260625,
+    "warning": "small number of independent data seeds; t-interval is approximate"
+  },
+  {
+    "regime": "R0",
+    "model": "O2",
+    "metric": "position_rmse_200",
+    "n": 5,
+    "mean": 0.00029555679648183284,
+    "lo": 0.0002157326283043047,
+    "hi": 0.000375380964659361,
+    "warning": "small number of independent data seeds; t-interval is approximate"
+  },
+  {
+    "regime": "R0",
+    "model": "O2",
+    "metric": "velocity_rmse_200",
+    "n": 5,
+    "mean": 0.0004473054315894842,
+    "lo": 0.0002962947633024562,
+    "hi": 0.0005983160998765122,
+    "warning": "small number of independent data seeds; t-interval is approximate"
+  },
+  {
+    "regime": "R1",
+    "model": "O1_v2",
+    "metric": "position_rmse_200",
+    "n": 5,
+    "mean": 8.106125859917096e-07,
+    "lo": 6.874579901172567e-07,
+    "hi": 9.337671818661625e-07,
+    "warning": "small number of independent data seeds; t-interval is approximate"
+  },
+  {
+    "regime": "R1",
+    "model": "O1_v2",
+    "metric": "velocity_rmse_200",
+    "n": 5,
+    "mean": 6.758647543370488e-07,
+    "lo": 6.245027582044235e-07,
+    "hi": 7.272267504696741e-07,
+    "warning": "small number of independent data seeds; t-interval is approximate"
+  },
+  {
+    "regime": "R1",
+    "model": "B5_v2",
+    "metric": "position_rmse_200",
+    "n": 5,
+    "mean": 8.117167350284546e-07,
+    "lo": 6.891688076430006e-07,
+    "hi": 9.342646624139086e-07,
+    "warning": "small number of independent data seeds; t-interval is approximate"
+  },
+  {
+    "regime": "R1",
+    "model": "B5_v2",
+    "metric": "velocity_rmse_200",
+    "n": 5,
+    "mean": 6.764169952031301e-07,
+    "lo": 6.252692613031368e-07,
+    "hi": 7.275647291031233e-07,
+    "warning": "small number of independent data seeds; t-interval is approximate"
+  },
+  {
+    "regime": "R1",
+    "model": "M0",
+    "metric": "position_rmse_200",
+    "n": 5,
+    "mean": 0.15083846151828767,
+    "lo": 0.14058003883040496,
+    "hi": 0.16109688420617038,
+    "warning": "small number of independent data seeds; t-interval is approximate"
+  },
+  {
+    "regime": "R1",
+    "model": "M0",
+    "metric": "velocity_rmse_200",
+    "n": 5,
+    "mean": 0.23259517550468445,
+    "lo": 0.20251496835285027,
+    "hi": 0.26267538265651863,
+    "warning": "small number of independent data seeds; t-interval is approximate"
+  },
+  {
+    "regime": "R1",
+    "model": "M2",
+    "metric": "position_rmse_200",
+    "n": 5,
+    "mean": 0.0003599491552449763,
+    "lo": 0.0002980878112561694,
+    "hi": 0.0004218104992337832,
+    "warning": "small number of independent data seeds; t-interval is approximate"
+  },
+  {
+    "regime": "R1",
+    "model": "M2",
+    "metric": "velocity_rmse_200",
+    "n": 5,
+    "mean": 0.0002770141349174082,
+    "lo": 0.00025132007245107316,
+    "hi": 0.00030270819738374325,
+    "warning": "small number of independent data seeds; t-interval is approximate"
+  },
+  {
+    "regime": "R1",
+    "model": "M4",
+    "metric": "position_rmse_200",
+    "n": 5,
+    "mean": 0.002157916477881372,
+    "lo": 0.0019571724175167517,
+    "hi": 0.002358660538245992,
+    "warning": "small number of independent data seeds; t-interval is approximate"
+  },
+  {
+    "regime": "R1",
+    "model": "M4",
+    "metric": "velocity_rmse_200",
+    "n": 5,
+    "mean": 0.001630735769867897,
+    "lo": 0.0014752705568178265,
+    "hi": 0.0017862009829179674,
+    "warning": "small number of independent data seeds; t-interval is approximate"
+  },
+  {
+    "regime": "R1",
+    "model": "O2",
+    "metric": "position_rmse_200",
+    "n": 5,
+    "mean": 0.0003644737123977393,
+    "lo": 0.0003032695777853201,
+    "hi": 0.00042567784701015853,
+    "warning": "small number of independent data seeds; t-interval is approximate"
+  },
+  {
+    "regime": "R1",
+    "model": "O2",
+    "metric": "velocity_rmse_200",
+    "n": 5,
+    "mean": 0.0005727280396968127,
+    "lo": 0.0005413710804816586,
+    "hi": 0.0006040849989119668,
+    "warning": "small number of independent data seeds; t-interval is approximate"
+  },
+  {
+    "regime": "R2",
+    "model": "O1_v2",
+    "metric": "position_rmse_200",
+    "n": 5,
+    "mean": 9.281775974252891e-06,
+    "lo": 4.76604745110958e-06,
+    "hi": 1.3797504497396202e-05,
+    "warning": "small number of independent data seeds; t-interval is approximate"
+  },
+  {
+    "regime": "R2",
+    "model": "O1_v2",
+    "metric": "velocity_rmse_200",
+    "n": 5,
+    "mean": 8.275297394674716e-06,
+    "lo": 5.937249563959727e-06,
+    "hi": 1.0613345225389704e-05,
+    "warning": "small number of independent data seeds; t-interval is approximate"
+  },
+  {
+    "regime": "R2",
+    "model": "B5_v2",
+    "metric": "position_rmse_200",
+    "n": 5,
+    "mean": 9.282134861452813e-06,
+    "lo": 4.765953143252281e-06,
+    "hi": 1.3798316579653343e-05,
+    "warning": "small number of independent data seeds; t-interval is approximate"
+  },
+  {
+    "regime": "R2",
+    "model": "B5_v2",
+    "metric": "velocity_rmse_200",
+    "n": 5,
+    "mean": 8.275390337653565e-06,
+    "lo": 5.937262593556446e-06,
+    "hi": 1.0613518081750685e-05,
+    "warning": "small number of independent data seeds; t-interval is approximate"
+  },
+  {
+    "regime": "R2",
+    "model": "M0",
+    "metric": "position_rmse_200",
+    "n": 5,
+    "mean": 0.06544291749596595,
+    "lo": 0.0434426145394724,
+    "hi": 0.0874432204524595,
+    "warning": "small number of independent data seeds; t-interval is approximate"
+  },
+  {
+    "regime": "R2",
+    "model": "M0",
+    "metric": "velocity_rmse_200",
+    "n": 5,
+    "mean": 0.06162588149309158,
+    "lo": 0.03259932287757977,
+    "hi": 0.09065244010860339,
+    "warning": "small number of independent data seeds; t-interval is approximate"
+  },
+  {
+    "regime": "R2",
+    "model": "M2",
+    "metric": "position_rmse_200",
+    "n": 5,
+    "mean": 0.009603651240468025,
+    "lo": 0.0074373566636515495,
+    "hi": 0.011769945817284501,
+    "warning": "small number of independent data seeds; t-interval is approximate"
+  },
+  {
+    "regime": "R2",
+    "model": "M2",
+    "metric": "velocity_rmse_200",
+    "n": 5,
+    "mean": 0.010931982472538949,
+    "lo": 0.009287937347955716,
+    "hi": 0.012576027597122182,
+    "warning": "small number of independent data seeds; t-interval is approximate"
+  },
+  {
+    "regime": "R2",
+    "model": "M4",
+    "metric": "position_rmse_200",
+    "n": 5,
+    "mean": 0.006151145696640015,
+    "lo": 0.004704470581166103,
+    "hi": 0.007597820812113927,
+    "warning": "small number of independent data seeds; t-interval is approximate"
+  },
+  {
+    "regime": "R2",
+    "model": "M4",
+    "metric": "velocity_rmse_200",
+    "n": 5,
+    "mean": 0.010023778397589922,
+    "lo": 0.006363242140315433,
+    "hi": 0.01368431465486441,
+    "warning": "small number of independent data seeds; t-interval is approximate"
+  },
+  {
+    "regime": "R2",
+    "model": "O2",
+    "metric": "position_rmse_200",
+    "n": 5,
+    "mean": 0.0063738430384546515,
+    "lo": 0.0027438232400699082,
+    "hi": 0.010003862836839395,
+    "warning": "small number of independent data seeds; t-interval is approximate"
+  },
+  {
+    "regime": "R2",
+    "model": "O2",
+    "metric": "velocity_rmse_200",
+    "n": 5,
+    "mean": 0.007549179578199982,
+    "lo": 0.0026028974825156766,
+    "hi": 0.012495461673884288,
+    "warning": "small number of independent data seeds; t-interval is approximate"
+  }
+]

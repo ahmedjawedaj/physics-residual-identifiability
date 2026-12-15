@@ -1,0 +1,16 @@
+{
+  "phase": "External dataset training pipeline + fully executed NRI-style spring fixture",
+  "external_source_files_downloaded": false,
+  "reason": "The active container cannot resolve external dataset hosts; HTTP/DNS attempts failed. Original official NRI source was inspected through the connected GitHub source reader, not downloaded into the container.",
+  "official_nri_training_completed": false,
+  "stuttgart_training_completed": false,
+  "fixture_generation_completed": true,
+  "fixture_is_official_nri_data": false,
+  "model_training_completed": true,
+  "three_training_seeds_completed": true,
+  "heldout_inference_completed": true,
+  "ood_graph_size_n7_completed": true,
+  "prior_cycle12_R0_R3_models_preserved": true,
+  "unity_started": false,
+  "next_step": "In a network-enabled environment download official NRI generator, create NRI files with small flags, use cli convert-nri then cli train. Inspect Stuttgart archive metadata before designing scalar input-output dynamics adapter."
+}

@@ -1,0 +1,109 @@
+{
+  "by_split": {
+    "ood_excitation": {
+      "bootstrap_95pct_mean_difference": [
+        -0.04638680954929441,
+        -0.028627019622363158
+      ],
+      "draw_mean_rmse_position": {
+        "correct_form": 0.04323422368615866,
+        "hybrid": 0.14408395029604434,
+        "hybrid_orth": 0.10666868966072798
+      },
+      "exact_two_sided_signflip_p": 0.001953125,
+      "orth_wins": 10,
+      "paired_draw_differences_orth_minus_hybrid": [
+        -0.03528234176337719,
+        -0.05784648284316063,
+        -0.052255284041166306,
+        -0.03087776154279709,
+        -0.0553794763982296,
+        -0.025820724666118622,
+        -0.050450243055820465,
+        -0.019286762923002243,
+        -0.028268858790397644,
+        -0.018684670329093933
+      ]
+    },
+    "ood_parameters": {
+      "bootstrap_95pct_mean_difference": [
+        -0.04475877489894629,
+        -0.026844421084970243
+      ],
+      "draw_mean_rmse_position": {
+        "correct_form": 0.17477227821946145,
+        "hybrid": 0.26296146139502524,
+        "hybrid_orth": 0.22746996432542801
+      },
+      "exact_two_sided_signflip_p": 0.001953125,
+      "orth_wins": 10,
+      "paired_draw_differences_orth_minus_hybrid": [
+        -0.03366962820291519,
+        -0.04024803638458252,
+        -0.048244982957839966,
+        -0.01591338962316513,
+        -0.05984579771757126,
+        -0.029336750507354736,
+        -0.05557668209075928,
+        -0.025083377957344055,
+        -0.016087010502815247,
+        -0.03090931475162506
+      ]
+    },
+    "test": {
+      "bootstrap_95pct_mean_difference": [
+        -0.0055670232977718115,
+        -0.0017125995375681673
+      ],
+      "draw_mean_rmse_position": {
+        "correct_form": 0.013043359573930501,
+        "hybrid": 0.02020147945731878,
+        "hybrid_orth": 0.016652875393629075
+      },
+      "exact_two_sided_signflip_p": 0.00390625,
+      "orth_wins": 9,
+      "paired_draw_differences_orth_minus_hybrid": [
+        -0.008038501720875502,
+        -0.001370833721011877,
+        -0.00601903535425663,
+        -0.0007042568176984787,
+        -0.008959412574768066,
+        -0.002743716351687908,
+        -0.004409352783113718,
+        4.517240449786186e-05,
+        -0.0032172086648643017,
+        -6.889505311846733e-05
+      ]
+    }
+  },
+  "evaluated_model_split_records": 180,
+  "independent_draws": 10,
+  "interpretation": "Synthetic replication; p-values describe this fixed test, not general physical validity. Secondary splits are exploratory.",
+  "primary_endpoint": {
+    "bootstrap_95pct_mean_difference": [
+      -0.0055670232977718115,
+      -0.0017125995375681673
+    ],
+    "draw_mean_rmse_position": {
+      "correct_form": 0.013043359573930501,
+      "hybrid": 0.02020147945731878,
+      "hybrid_orth": 0.016652875393629075
+    },
+    "exact_two_sided_signflip_p": 0.00390625,
+    "orth_wins": 9,
+    "paired_draw_differences_orth_minus_hybrid": [
+      -0.008038501720875502,
+      -0.001370833721011877,
+      -0.00601903535425663,
+      -0.0007042568176984787,
+      -0.008959412574768066,
+      -0.002743716351687908,
+      -0.004409352783113718,
+      4.517240449786186e-05,
+      -0.0032172086648643017,
+      -6.889505311846733e-05
+    ]
+  },
+  "protocol": "PHASE14_INDEPENDENT_DRAWS_V1",
+  "trained_checkpoints": 60
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "model": "M0",
+    "seed": 11,
+    "sha256": "383dcfe152c1e25a77785bcdcff28b63f03c66458bad9a1a6587a2216d35a914",
+    "train_sha256": "9b4fd312e9ce3c1ac41d47f595d25dfa3e4c3f5ed8571ef5f65f68205800ed29",
+    "val_sha256": "44e5dc1718967232f65752d78c8fa6efa8d8749d9528d04316e4035e9f2f19d6",
+    "validation_mse": 0.000261029286775738
+  },
+  {
+    "model": "M2",
+    "seed": 11,
+    "sha256": "5cca9a49be433c26b321c26643a535a14152f42ca585c8ab27330b1c031887a1",
+    "train_sha256": "9b4fd312e9ce3c1ac41d47f595d25dfa3e4c3f5ed8571ef5f65f68205800ed29",
+    "val_sha256": "44e5dc1718967232f65752d78c8fa6efa8d8749d9528d04316e4035e9f2f19d6",
+    "validation_mse": 0.0002228742087027058
+  },
+  {
+    "model": "M4",
+    "seed": 11,
+    "sha256": "549523831ab9f9340c8147c59aa0ba487068819669dc97fbb0cecd4ef3a8464c",
+    "train_sha256": "9b4fd312e9ce3c1ac41d47f595d25dfa3e4c3f5ed8571ef5f65f68205800ed29",
+    "val_sha256": "44e5dc1718967232f65752d78c8fa6efa8d8749d9528d04316e4035e9f2f19d6",
+    "validation_mse": 0.00022372210514731705
+  },
+  {
+    "model": "M0",
+    "seed": 23,
+    "sha256": "3764b8b52906894963deea5aa2bfb6680b10bfb4abbc4c01735ca345689ec3b5",
+    "train_sha256": "9b4fd312e9ce3c1ac41d47f595d25dfa3e4c3f5ed8571ef5f65f68205800ed29",
+    "val_sha256": "44e5dc1718967232f65752d78c8fa6efa8d8749d9528d04316e4035e9f2f19d6",
+    "validation_mse": 0.00026101336698047817
+  },
+  {
+    "model": "M2",
+    "seed": 23,
+    "sha256": "8dc22cde527b21695cfe4d6e57b0072f8fce28cd99e31b1a616a1e76cc985e35",
+    "train_sha256": "9b4fd312e9ce3c1ac41d47f595d25dfa3e4c3f5ed8571ef5f65f68205800ed29",
+    "val_sha256": "44e5dc1718967232f65752d78c8fa6efa8d8749d9528d04316e4035e9f2f19d6",
+    "validation_mse": 0.00022344902390614152
+  },
+  {
+    "model": "M4",
+    "seed": 23,
+    "sha256": "8ff7c5033ffc572bc6da50aa752c20355fff647f4b89dc6f172056ea365c3dd1",
+    "train_sha256": "9b4fd312e9ce3c1ac41d47f595d25dfa3e4c3f5ed8571ef5f65f68205800ed29",
+    "val_sha256": "44e5dc1718967232f65752d78c8fa6efa8d8749d9528d04316e4035e9f2f19d6",
+    "validation_mse": 0.00022313283989205956
+  }
+]

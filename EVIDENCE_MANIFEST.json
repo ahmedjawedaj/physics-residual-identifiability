@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-09",
+  "project": "AI651 E2",
+  "status": "preliminary upgraded research, NOT externally peer reviewed",
+  "original_evaluation_sha256": "09427d34797f46651fe984b9cd0db07253abfd7328159644e968581a2d819d17",
+  "original_checkpoint_example_sha256": "faeafd9ec1239a023f1d8510891229c9c661509e037e5213c959ebf85e5bcafb",
+  "original_checkpoints": 60,
+  "original_evaluations": 240,
+  "fair_new_checkpoints": 36,
+  "independent_training_checkpoint_count": 60,
+  "new_independent_initial_draw_evaluations": 100,
+  "optimizer_grid_evaluations": 180,
+  "mechanistic_stress_evaluations": 270,
+  "independent_train_data_evaluations": 60,
+  "second_force_family_runs": 20,
+  "report_pdf_pages": 5,
+  "tests": {
+    "fast_suite_passed": 28,
+    "slow_dataset_file_passed": 2,
+    "upgrade_integrity_passed": 3,
+    "unique_passed_across_separate_runs": 32,
+    "single_combined_run": "timed out; not claimed passed"
+  },
+  "independent_external_review": false,
+  "Exudyn_engine_executed": false,
+  "Unity_executed": false,
+  "provisional_examination_score": 88,
+  "aspirational_target": 98,
+  "98_verified": false
+}

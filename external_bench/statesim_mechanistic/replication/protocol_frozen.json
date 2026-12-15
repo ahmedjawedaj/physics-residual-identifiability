@@ -1,0 +1,18 @@
+{
+ "objective":"Investigate fitted scalar-output mechanistic baseline vs deliberately incomplete hybrid residual using published relative four-mass physics",
+ "origin":"locally regenerated data from published equations, NOT official Stuttgart dataset",
+ "calibration_dataset":"20261114; iterative exploration, no confirmatory claim",
+ "prospective_datasets":["20261115","20261116"],
+ "optimizer_seed":11,
+ "train_horizon":64,
+ "evaluation_horizon":64,
+ "train_substeps":2,
+ "eval_substeps":4,
+ "train_batch":8,
+ "iterations":100,
+ "hyperparameters_selected_from_exploratory_training_validation_only":{"structured":{"lr":0.025},"hybrid":{"lr":0.004}},
+ "checkpoint_selection":"minimum fixed full-validation-set MSE",
+ "evaluation_rule":"test/OOD loaded only after both checkpoints exist",
+ "evaluation_targets":"clean reference outputs evaluation only; fitting uses noisy measured outputs",
+ "limit":"known exact relative structure and zero initial states privileged; only 2 independent dataset draws, not publication claim"
+}

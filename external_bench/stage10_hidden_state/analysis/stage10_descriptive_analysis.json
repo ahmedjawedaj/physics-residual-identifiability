@@ -1,0 +1,124 @@
+{
+  "source": "LOCAL SYNTHETIC TESTS \u2014 NOT OFFICIAL STUTTGART",
+  "n_dataset_draws": 3,
+  "trajectories_per_draw_per_split": 12,
+  "aggregation": "mean of dataset-draw RMSE; effect percentages calculated paired within draws",
+  "relative_changes": {
+    "test": {
+      "structured": {
+        "zero_mean_rmse": 0.14007850488026938,
+        "fit_mean_rmse": 0.05572213480869929,
+        "relative_change_mean_percent": 58.997146268732585,
+        "relative_change_each_draw_percent": [
+          61.33504060027416,
+          73.82689619647186,
+          41.82950200945171
+        ],
+        "all_draws_improved": true,
+        "unpaired_draw_sd_zero": 0.02129577577319944,
+        "unpaired_draw_sd_fitted": 0.017180911007820515
+      },
+      "hybrid": {
+        "zero_mean_rmse": 0.148323655128479,
+        "fit_mean_rmse": 0.0936627984046936,
+        "relative_change_mean_percent": 37.014733613130566,
+        "relative_change_each_draw_percent": [
+          39.118843472572316,
+          35.007845437512096,
+          36.917511929307295
+        ],
+        "all_draws_improved": true,
+        "unpaired_draw_sd_zero": 0.017695599778943975,
+        "unpaired_draw_sd_fitted": 0.014200977352800346
+      }
+    },
+    "ood": {
+      "structured": {
+        "zero_mean_rmse": 0.12690377732117972,
+        "fit_mean_rmse": 0.06444903463125229,
+        "relative_change_mean_percent": 48.306709695171854,
+        "relative_change_each_draw_percent": [
+          63.22956940273207,
+          59.86965563544869,
+          21.8209040473348
+        ],
+        "all_draws_improved": true,
+        "unpaired_draw_sd_zero": 0.010839948233089418,
+        "unpaired_draw_sd_fitted": 0.024715991784652832
+      },
+      "hybrid": {
+        "zero_mean_rmse": 0.1876311500867208,
+        "fit_mean_rmse": 0.1400135556856791,
+        "relative_change_mean_percent": 25.811792436260834,
+        "relative_change_each_draw_percent": [
+          18.29102477434049,
+          26.766144873427116,
+          32.3782076610149
+        ],
+        "all_draws_improved": true,
+        "unpaired_draw_sd_zero": 0.01963492964411294,
+        "unpaired_draw_sd_fitted": 0.02772319008127927
+      }
+    }
+  },
+  "hidden_state": {
+    "test": {
+      "structured": {
+        "mean_state_rmse": 0.27104296286900836,
+        "per_draw": [
+          0.2335141897201538,
+          0.30334872007369995,
+          0.2762659788131714
+        ]
+      },
+      "hybrid": {
+        "mean_state_rmse": 0.6619084676106771,
+        "per_draw": [
+          0.5648698806762695,
+          0.7676039338111877,
+          0.653251588344574
+        ]
+      },
+      "oracle_coefficients": {
+        "mean_state_rmse": 0.23646684487660727,
+        "per_draw": [
+          0.23840036988258362,
+          0.20103585720062256,
+          0.2699643075466156
+        ]
+      }
+    },
+    "ood": {
+      "structured": {
+        "mean_state_rmse": 0.34437983731428784,
+        "per_draw": [
+          0.23093487322330475,
+          0.37764492630958557,
+          0.42455971240997314
+        ]
+      },
+      "hybrid": {
+        "mean_state_rmse": 0.5650949080785116,
+        "per_draw": [
+          0.5204062461853027,
+          0.629630982875824,
+          0.545247495174408
+        ]
+      },
+      "oracle_coefficients": {
+        "mean_state_rmse": 0.3538946807384491,
+        "per_draw": [
+          0.2180894911289215,
+          0.4315977394580841,
+          0.4119968116283417
+        ]
+      }
+    }
+  },
+  "claim_limitations": [
+    "model coefficients frozen",
+    "true x0 used solely for post-hoc score",
+    "three draws are too few for formal significance",
+    "different model priors/history lengths"
+  ]
+}

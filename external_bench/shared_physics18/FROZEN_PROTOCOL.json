@@ -1,0 +1,35 @@
+{
+  "draws": [
+    281400,
+    281401,
+    281402,
+    281403,
+    281404,
+    281405,
+    281406,
+    281407,
+    281408,
+    281409
+  ],
+  "forecast": 50,
+  "id": "SHARED_PHYSICS18_V1",
+  "models": [
+    "M2",
+    "shared_correct_form"
+  ],
+  "optimizer_seeds": [
+    11,
+    23
+  ],
+  "origin": 20,
+  "primary": "ordinary_test_draw_mean_step50_position_RMSE_shared_physics_minus_M2",
+  "ridge_grid": [
+    0.0,
+    1e-05,
+    0.001,
+    0.1
+  ],
+  "source": "locally_generated_synthetic_scalar_graph",
+  "structural_prior": "shared correct-form k,c,beta known; coefficients fitted from training observations only",
+  "updates": 120
+}

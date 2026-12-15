@@ -1,0 +1,39 @@
+{
+  "analysis_unit": "independent_data_generation_draw",
+  "anchors": 512,
+  "batch": 32,
+  "draws": [
+    1501,
+    1502,
+    1503,
+    1504,
+    1505,
+    1506,
+    1507,
+    1508,
+    1509,
+    1510
+  ],
+  "forecast": 35,
+  "id": "PHASE14_INDEPENDENT_DRAWS_V1",
+  "initialization": "observed_noisy_state",
+  "models": [
+    "hybrid",
+    "hybrid_orth",
+    "correct_form"
+  ],
+  "optimizer_seeds": [
+    11,
+    23
+  ],
+  "primary_endpoint": "draw_mean_35_step_position_RMSE_ordinary_test_orth_minus_hybrid",
+  "secondary_endpoints": [
+    "ood_excitation",
+    "ood_parameters",
+    "stiffness_error"
+  ],
+  "selection": "validation_window_mse_only",
+  "source": "locally_generated_synthetic_Duffing_not_external_or_physical",
+  "updates": 160,
+  "window": 10
+}

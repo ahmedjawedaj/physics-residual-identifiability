@@ -1,0 +1,182 @@
+{
+  "seed": 301002,
+  "steps": 201,
+  "regimes": {
+    "R0": {
+      "train": {
+        "count": 200,
+        "nodes": 6,
+        "topology": "chain",
+        "state_sha256": "ce16198a499398368dcea4399c02445258294cf2b15db662a425ea8bffdf63ae",
+        "ids_sha256": "1cde7d9bf47d3a3379ebd886e87ddfd67355a4c9f6334a0ddfa7e9e3b50003ba"
+      },
+      "val": {
+        "count": 40,
+        "nodes": 6,
+        "topology": "chain",
+        "state_sha256": "82e24b235b3ba191c5bd2a2784b0cf4d6fa16776e2016c6e4cd8bbccaec6ab55",
+        "ids_sha256": "8d3095b74052346f3c8611a609de159d5c2119945d2e867680ba33fc59e452d1"
+      },
+      "test": {
+        "count": 40,
+        "nodes": 6,
+        "topology": "chain",
+        "state_sha256": "1652b31976adf9e63ca141acb6a1e49c85041d6d6b6fc21af50917c5c4e223d1",
+        "ids_sha256": "bd74eadb71b7e0ebcc26b14be1bad90b141a90080d4760542ecbe36494c67008"
+      },
+      "ood_energy": {
+        "count": 40,
+        "nodes": 6,
+        "topology": "chain",
+        "state_sha256": "df560b69a47bc825cd964d37ddba58f287b1577ad91007089a1931133a8d7198",
+        "ids_sha256": "cde8b030bf1e15779b726cbb895b2543222f0be5b491110d77d610f4777600e1"
+      },
+      "ood_size": {
+        "count": 40,
+        "nodes": 8,
+        "topology": "chain",
+        "state_sha256": "6f47521ee7ec0ca81442f9e0c257946022af4d1be2a4ebde342d36aaade1f61c",
+        "ids_sha256": "86b9bc417b7e3fe898d80bb23f84cceb4a349776dfee5eee42533020f54647c5"
+      },
+      "ood_topology": {
+        "count": 40,
+        "nodes": 8,
+        "topology": "ring",
+        "state_sha256": "5b37db77e5de5cc6875ab5bdcdf95f4bf214a13d95f49d45d2dcc383daa27454",
+        "ids_sha256": "8ea9aba8c284aee062f6bae35df22a9dff11a8810de99c1e6d5d9432ce8e5a65"
+      }
+    },
+    "R1": {
+      "train": {
+        "count": 200,
+        "nodes": 6,
+        "topology": "chain",
+        "state_sha256": "3e254e85afe792959a549bd0425febc01e4455639ce2a1620d893a1470665f73",
+        "ids_sha256": "8c4dc535a4424e17b6b354fc802ed4b7532b3cba8a78c6704ca2a12e5114f933"
+      },
+      "val": {
+        "count": 40,
+        "nodes": 6,
+        "topology": "chain",
+        "state_sha256": "75fae9578a2645f61d8beffd29218f3acb70cc0d1246abcc8ec83634976cb503",
+        "ids_sha256": "31b4f6e03f5b5427b92a32ee4bbeac209288e20223ced530d0ea095022ca13d7"
+      },
+      "test": {
+        "count": 40,
+        "nodes": 6,
+        "topology": "chain",
+        "state_sha256": "218ad226bc7aefc4c3217a3e600a07bc8c15a16733654184b0bcc20dce2fc00c",
+        "ids_sha256": "189712ecd80cbcf7c871cb94dd9d4f0273f71890dd389cdacf46fdecbbd7001b"
+      },
+      "ood_energy": {
+        "count": 40,
+        "nodes": 6,
+        "topology": "chain",
+        "state_sha256": "c457fa2cb8fe39bd120eab4392c26b04426abb98d08e920072ddf19ea2a9f43c",
+        "ids_sha256": "38fa7c787769fd0fdc1e09216374b1c72ecaa52ded8cb71690c94d84960ff6f3"
+      },
+      "ood_size": {
+        "count": 40,
+        "nodes": 8,
+        "topology": "chain",
+        "state_sha256": "25ebbf5fd8e8174828f80394f6d186dba183e9fa0912cbbf0fd4d24184e20b27",
+        "ids_sha256": "0806bc4333c8f3741b762c284412009d0ce144215a9554285063ac96bd638ec3"
+      },
+      "ood_topology": {
+        "count": 40,
+        "nodes": 8,
+        "topology": "ring",
+        "state_sha256": "dfde89154cb0d02bfe0f00d29f5711ad9f09a7a5049d6536758a612960a86a8a",
+        "ids_sha256": "b62f7a47c029072073a61ba08e105c68edf0aa0b21af405248a73d1ef5865e9e"
+      }
+    },
+    "R2": {
+      "train": {
+        "count": 200,
+        "nodes": 6,
+        "topology": "chain",
+        "state_sha256": "fa7ecf78a6a10acabc4def03f8a6dd8d231dd67f73b13ea460ed2204265dcde3",
+        "ids_sha256": "7ef2cc6e88cc8db76385c6a66c4726986ff405b851edfdee0f5709b59b190b25"
+      },
+      "val": {
+        "count": 40,
+        "nodes": 6,
+        "topology": "chain",
+        "state_sha256": "6e8e02973362ca3254968e10e1e7c7becb19d4e26560416f493080e8b2ab5f9a",
+        "ids_sha256": "ba9b0b3e7470c20d7b6aee5ad6fa9d12a019d8dd0d492a7365186fe8f2cc073e"
+      },
+      "test": {
+        "count": 40,
+        "nodes": 6,
+        "topology": "chain",
+        "state_sha256": "371373afc66abd7eb24f5bbdfae2a91690b6a70d0165bcd34c2323ea232dff54",
+        "ids_sha256": "9395b93caa5ca97758bd20d992eeb8e6cc9bdff02c769daf9acb8ef85125a2d2"
+      },
+      "ood_energy": {
+        "count": 40,
+        "nodes": 6,
+        "topology": "chain",
+        "state_sha256": "1c0ff832351e075df2c4cda52f67c149fdefb6513ccc86f41f99be300b57605b",
+        "ids_sha256": "57ff06005a7615189ddeeabae1ac95188578f057ed17cf6a40725d635acee819"
+      },
+      "ood_size": {
+        "count": 40,
+        "nodes": 8,
+        "topology": "chain",
+        "state_sha256": "309581cb0a045ac0a686fe2173cc5167de93ef841e64e9f9056df8e29ca8a833",
+        "ids_sha256": "9e89c77aa092e0e11506349e40b044bc1146384a9df232017213c594a862d94a"
+      },
+      "ood_topology": {
+        "count": 40,
+        "nodes": 8,
+        "topology": "ring",
+        "state_sha256": "d5d3295f18fea6067e59598ba0dfa7525b95d6a7fa425a3d220cfcd154778dc7",
+        "ids_sha256": "4156f2881d230e78fcbe7a2d08bbc65ad90662c2290a75b867fd8b8652998570"
+      }
+    },
+    "R3": {
+      "train": {
+        "count": 200,
+        "nodes": 6,
+        "topology": "chain",
+        "state_sha256": "ae8c193bf74a6e5d7c655d53cc9cf82ca7afacf3108fc673c322403e83f94ab6",
+        "ids_sha256": "019eec5e23268f607f54ae8067abe39c56d10730726a7f1f00893ea4f902052c"
+      },
+      "val": {
+        "count": 40,
+        "nodes": 6,
+        "topology": "chain",
+        "state_sha256": "47ef1cf11b4e9fd90e1a92830fcd7f8c0a74b1e1651f7cb26ee3c0838e7530ed",
+        "ids_sha256": "2c8e72041c2621126ad7e71ab2190b5d9c8bdfe1666f64b6001e0d95d7ab4a44"
+      },
+      "test": {
+        "count": 40,
+        "nodes": 6,
+        "topology": "chain",
+        "state_sha256": "8b72d394599d70ce75c188d974ca0f3f7a3c941de0eca8383964c9145ad74ec8",
+        "ids_sha256": "9a3c30c577c2c2aab59ff936fd22888822f891b79faf432634639cd37ca455b5"
+      },
+      "ood_energy": {
+        "count": 40,
+        "nodes": 6,
+        "topology": "chain",
+        "state_sha256": "b5048d74aeabc1ad9fe954fdca9a7842a0058f47afd31d344e119837a55d0848",
+        "ids_sha256": "8cbb60eea1e5bcf03ba6daf4923ac251fce61a147d62200fe6fb9465203c6dd3"
+      },
+      "ood_size": {
+        "count": 40,
+        "nodes": 8,
+        "topology": "chain",
+        "state_sha256": "1bee13226198a6c657057e0eee709a723d1b396000d7b39cfd0748b7d7e1e5bc",
+        "ids_sha256": "77d14e74e27b31abc667f5e4ca433df005ed91e788ece72c837feba865d22549"
+      },
+      "ood_topology": {
+        "count": 40,
+        "nodes": 8,
+        "topology": "ring",
+        "state_sha256": "257e8c2e7555416a39f32fde734de03cdb43131b5ecc262b00647f597072dc01",
+        "ids_sha256": "13427011b293a7f7e745e53952bb170d61078165e8e28fb6038bc099a8e40355"
+      }
+    }
+  }
+}

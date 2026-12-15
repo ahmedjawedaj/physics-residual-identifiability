@@ -1,0 +1,46 @@
+{
+ "protocol": {
+  "id": "TA_LABELFREE_V1",
+  "status": "exploratory, frozen locally before training, no outside timestamp",
+  "models": "M4 at lambdas below, same regimes, seeds and settings as TA_VALSWEEP_V1, retrained to read the weights",
+  "regimes": [
+   "R0",
+   "R1",
+   "R2",
+   "R3"
+  ],
+  "seeds": [
+   41,
+   42,
+   43,
+   44,
+   45
+  ],
+  "lambdas": [
+   0.0,
+   0.001,
+   0.01,
+   0.1,
+   1.0
+  ],
+  "iterations": 160,
+  "hidden": 16,
+  "reproducibility_check": "retrained fitted_k equals the TA_VALSWEEP_V1 stored fitted_k within 1e-5, else reported",
+  "diagnostic": "D = |residual linear slope at the origin| (from effective(model), no labels). Index H = slope / k_eff",
+  "tangent_stiffness": {
+   "R0": 1.0,
+   "R1": 1.0,
+   "R2": 1.0,
+   "R3": 1.3
+  },
+  "target": "stiffness error = |fitted_k - tangent stiffness|, wrong if above 0.10 (labels used only for scoring)",
+  "flag_threshold": "D above 0.10, chosen before training to match the wrong threshold",
+  "analysis_plan": [
+   "Spearman correlation of D with stiffness error over all 100 models and per regime",
+   "confusion counts of flag (D above 0.10) against wrong (error above 0.10), all 100 and the 20 validation-selected",
+   "AUC of validation MSE as a predictor of wrong, as a comparison that also uses no labels",
+   "maximum of |D - stiffness error| and of |k_eff - tangent stiffness|, to show the identity behind the diagnostic"
+  ]
+ },
+ "sha256": "6fdfeca3b52a4066e85dfa4243a64c739287694d6dcc9fbeb1ee8c0a5f6fe279"
+}

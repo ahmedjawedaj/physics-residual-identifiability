@@ -1,0 +1,29 @@
+{
+  "config": {
+    "seed": 1301,
+    "settings": {
+      "beta": 0.45,
+      "c": 0.22,
+      "dt": 0.06,
+      "k": 1.1,
+      "noise_std": 0.012,
+      "ood_amplitude": 2.0,
+      "ood_init": 1.15,
+      "ood_n": 32,
+      "steps": 90,
+      "test_n": 32,
+      "train_amplitude": 0.8,
+      "train_init": 0.5,
+      "train_n": 90,
+      "val_n": 24
+    },
+    "source": "locally_generated_Duffing; NOT published benchmark data"
+  },
+  "files": {
+    "ood_excitation.npz": "1fd8a25a6fd55f582831980e14ec3798b9e93d679c54b5204a710388c031cf1c",
+    "ood_parameters.npz": "4c9edea2c1db8ac0f3ce1c74cfddd20e47ff89aed54230177ba49f74a90490d2",
+    "test.npz": "f870727175057bb123f73e441288e2b4f425631f2d23a3bd39a3fd51722c013d",
+    "train.npz": "d51b27975547eba90d4562e66e6e08b27b14ce7a1b611bc5bdf819ae2b87869d",
+    "val.npz": "eaf7df8d09d212d53cd32257ea3b428187c8450f3dbadfa578759bb607939f4c"
+  }
+}

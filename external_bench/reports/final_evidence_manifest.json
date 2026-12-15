@@ -1,0 +1,58 @@
+{
+  "date": "2026-11-14",
+  "status": "local fixtures trained; official external download blocked",
+  "source_package": "Cycle 12 validated project",
+  "torch": "2.10.0+cpu",
+  "artifacts": {
+    "data/manifest.json": {
+      "bytes": 1212,
+      "sha256": "81cbcfd646dc71c3a792f04d8bbee97cf810603e047f6dc6dcb9ad22cbdc3831"
+    },
+    "damped_fixture/data/manifest.json": {
+      "bytes": 1231,
+      "sha256": "3d9b8b88a96a0ee480d151f0bff26c16a680d44ba3cf781e72b0f981a2daadb5"
+    },
+    "reports/three_seed_summary.json": {
+      "bytes": 1241,
+      "sha256": "ba9ed866e2560834b22d474b2ee9a1f699f460a4cd6208415573b9a14f282d4a"
+    },
+    "damped_fixture/all_models_three_seed_summary.json": {
+      "bytes": 1368,
+      "sha256": "c0888eb518aee55fd76d52b5a3f7cf41d7ab8085c5b1242637e8502c4281019e"
+    },
+    "reports/ood_comparison.json": {
+      "bytes": 1651,
+      "sha256": "beeba95f0b6c373f37b07864b3a41ce4540c702abcbf5a82374d62f16a59d674"
+    },
+    "reports/heldout_inference.npz": {
+      "bytes": 19168,
+      "sha256": "d4efbe599845f86e5d9380aef28d3af5d8e70889c149064875a593b57137f3a6"
+    }
+  },
+  "model_checkpoints": {
+    "count": 21,
+    "sha256": {
+      "checkpoints/M2.pt": "f370e031bbcf992f36e080780883bd822770f7b759023f8b3be060ce43b58d8b",
+      "checkpoints/M0.pt": "fddc68354c604d672d7e2bdf182dcfd2319ab58fbb38b169292a173fc05a8f7e",
+      "checkpoints/M1.pt": "1715558a1026752eca79dd2d448c128fe30e3b15531e5f8dee67ee68d3a71903",
+      "replicates/seed_11/M2.pt": "af697da0ed2c43caa28ed8bd3a4a0cbb91f9763fca9cf76c3d408e75a96a732d",
+      "replicates/seed_11/M0.pt": "a00f90b73797aef1cd8a4a42b0e8883518f6e7859604bb7e7f37c3a93af4813f",
+      "replicates/seed_11/M1.pt": "ef1062c799a8dd5e39839008eaa11b306916d01c53b03572a743247c76b19d4c",
+      "replicates/seed_22/M2.pt": "89d341af7b086efd4579b8b5294c18895b48838a0db3ab90d669c67d35bf8e7e",
+      "replicates/seed_22/M0.pt": "d51c0bcc2c60b3737336b4e36f5c5cebcd8ce4ba657702ea234b561c2b8c48ad",
+      "replicates/seed_22/M1.pt": "10cb00018b1fa09557fd50766d73a4480dc37e139b52820a132c66fb49202aa6",
+      "damped_fixture/checkpoints/M2.pt": "40304427dfefed1e8fd0484a8e85425d47ebf9aacd852d293c2fbaa379287027",
+      "damped_fixture/checkpoints/M0.pt": "40d073e724176f5cdda44808539a7cde10712c8c5d6f80a87792a1840df699f9",
+      "damped_fixture/checkpoints/O1.pt": "fc0adfa258df0631b04125fe8babc641de1a3a28bd12de5e05475857353eec07",
+      "damped_fixture/checkpoints/M1.pt": "11f32d9535c10c736f1c5c2df3223ccac4c1f274217fadcda87c4c10d813de9c",
+      "damped_fixture/replicates/seed_11/M2.pt": "ea0f4b77f16acb2ceee3f56715e729b1d694536ff3cf98cfc3a193ea1d9b828e",
+      "damped_fixture/replicates/seed_11/M0.pt": "31bc5c8802aa4e22703a4f579d06bec6d5f04c088eb0331c74e473afa42aab22",
+      "damped_fixture/replicates/seed_11/O1.pt": "1e1d1a49e6cdf92990c50710d90817b1de9e0ac2a1c848e0eeb884a88cff8156",
+      "damped_fixture/replicates/seed_11/M1.pt": "3423552aadd9d3cb3bec1d5867de80487ef215bcefa952960fbaa3887dbfdf9a",
+      "damped_fixture/replicates/seed_22/M2.pt": "b5d216ceec13a75fcc186afc21fd9a71ff3d737a51feed3ae1433138c6d215f2",
+      "damped_fixture/replicates/seed_22/M0.pt": "1b09b55a830fccc950cb0bfdbe1e706acb1801038e892172ee825c2c3d81f2ca",
+      "damped_fixture/replicates/seed_22/O1.pt": "0f3e64f48fa2acc5daaa7509ce74d03c0e6c5ee959767a1fe85c63d935e92954",
+      "damped_fixture/replicates/seed_22/M1.pt": "5b0e27eb22b282bea68c9066c7dc063cd332d56d11d55e509a0500e1796e4b88"
+    }
+  }
+}

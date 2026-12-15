@@ -1,0 +1,51 @@
+{
+  "phase18_inputs": {
+    "ALL_RESULTS.json": "9b555e0d120029d6cd8a29fc555d1a04096755b77fa1e14a915528548c9b1f5f",
+    "EVIDENCE_MANIFEST.json": "5c3e695424b2e36ea5cad6f80dbb87b65d147d149cbf2a12ae367ebbdee36d85",
+    "FROZEN_PROTOCOL.json": "75a3b5f9bca776bf6ab9e6209e3e53767775c0b92a7b985f83d38e7e476d9de0",
+    "TRAINING_AUDIT.json": "a29746527f1d32925f8b2392068e706d4e4304ff87d3bbacff08c8cfb13bfd2a"
+  },
+  "protocol": {
+    "claim_limits": "Synthetic, noise-free, fully observed. The wrong form is one specific omission (cubic term). No external data, physical measurement or independent reproduction.",
+    "coefficient_clip": [
+      0.0,
+      3.0
+    ],
+    "comparators": [
+      "M2 (mean of optimizer seeds 11 and 23)",
+      "shared_correct_form (Phase 18)"
+    ],
+    "draws": [
+      281400,
+      281401,
+      281402,
+      281403,
+      281404,
+      281405,
+      281406,
+      281407,
+      281408,
+      281409
+    ],
+    "forecast": 50,
+    "id": "MISSPEC_PHYSICS19_V1",
+    "inputs": "external_bench/shared_physics18 (frozen Phase 18 draws, checkpoints and records, read only)",
+    "method": "misspecified_linear_k_c_only",
+    "no_retraining": true,
+    "origin": 20,
+    "primary": "ordinary_test_draw_mean_step50_position_RMSE_misspecified_minus_M2",
+    "ridge_grid": [
+      0.0,
+      1e-05,
+      0.001,
+      0.1
+    ],
+    "secondary": [
+      "same for ood_parameters, ood_size, ood_topology",
+      "misspecified minus shared_correct_form on every split"
+    ],
+    "test": "exact two-sided sign-flip over the 10 draw-level differences"
+  },
+  "protocol_sha256": "921f7efd23fea2cf8c8a96b85e252a709d697a1c6065010b46c2c9a110753877",
+  "written_before_any_phase19_evaluation": true
+}

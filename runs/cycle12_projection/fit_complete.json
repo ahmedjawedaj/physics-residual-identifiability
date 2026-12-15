@@ -1,0 +1,194 @@
+[
+  {
+    "data_seed": 1202,
+    "regime": "R1",
+    "train_seed": 11,
+    "beta": 10.0,
+    "validation": 1.7976715769307816e-06,
+    "fitted_k": 0.9549407958984375
+  },
+  {
+    "data_seed": 1202,
+    "regime": "R1",
+    "train_seed": 22,
+    "beta": 10.0,
+    "validation": 1.9435640877437286e-06,
+    "fitted_k": 0.9546436667442322
+  },
+  {
+    "data_seed": 1202,
+    "regime": "R1",
+    "train_seed": 33,
+    "beta": 10.0,
+    "validation": 4.126515279108863e-07,
+    "fitted_k": 0.9560127854347229
+  },
+  {
+    "data_seed": 1202,
+    "regime": "R2",
+    "train_seed": 11,
+    "beta": 1.0,
+    "validation": 1.5802920951083859e-06,
+    "fitted_k": 1.0869009494781494
+  },
+  {
+    "data_seed": 1202,
+    "regime": "R2",
+    "train_seed": 22,
+    "beta": 1.0,
+    "validation": 3.860612307467666e-06,
+    "fitted_k": 1.086414098739624
+  },
+  {
+    "data_seed": 1202,
+    "regime": "R2",
+    "train_seed": 33,
+    "beta": 1.0,
+    "validation": 2.4163449528676515e-06,
+    "fitted_k": 1.0862935781478882
+  },
+  {
+    "data_seed": 1203,
+    "regime": "R1",
+    "train_seed": 11,
+    "beta": 10.0,
+    "validation": 1.2808258042322034e-06,
+    "fitted_k": 0.9567592144012451
+  },
+  {
+    "data_seed": 1203,
+    "regime": "R1",
+    "train_seed": 22,
+    "beta": 10.0,
+    "validation": 1.624218313622805e-06,
+    "fitted_k": 0.956743597984314
+  },
+  {
+    "data_seed": 1203,
+    "regime": "R1",
+    "train_seed": 33,
+    "beta": 10.0,
+    "validation": 1.1188590169908252e-06,
+    "fitted_k": 0.9576627016067505
+  },
+  {
+    "data_seed": 1203,
+    "regime": "R2",
+    "train_seed": 11,
+    "beta": 1.0,
+    "validation": 1.3855721695913796e-06,
+    "fitted_k": 1.085417628288269
+  },
+  {
+    "data_seed": 1203,
+    "regime": "R2",
+    "train_seed": 22,
+    "beta": 1.0,
+    "validation": 2.963736748166449e-06,
+    "fitted_k": 1.084822177886963
+  },
+  {
+    "data_seed": 1203,
+    "regime": "R2",
+    "train_seed": 33,
+    "beta": 1.0,
+    "validation": 2.418877450338641e-06,
+    "fitted_k": 1.0853650569915771
+  },
+  {
+    "data_seed": 1204,
+    "regime": "R1",
+    "train_seed": 11,
+    "beta": 10.0,
+    "validation": 3.3144668991624826e-06,
+    "fitted_k": 0.9564662575721741
+  },
+  {
+    "data_seed": 1204,
+    "regime": "R1",
+    "train_seed": 22,
+    "beta": 10.0,
+    "validation": 1.7094689305589366e-06,
+    "fitted_k": 0.9567326903343201
+  },
+  {
+    "data_seed": 1204,
+    "regime": "R1",
+    "train_seed": 33,
+    "beta": 10.0,
+    "validation": 9.374148787581286e-07,
+    "fitted_k": 0.9570192098617554
+  },
+  {
+    "data_seed": 1204,
+    "regime": "R2",
+    "train_seed": 11,
+    "beta": 1.0,
+    "validation": 1.8244984948031135e-06,
+    "fitted_k": 1.0880131721496582
+  },
+  {
+    "data_seed": 1204,
+    "regime": "R2",
+    "train_seed": 22,
+    "beta": 1.0,
+    "validation": 4.46760998092562e-06,
+    "fitted_k": 1.0882748365402222
+  },
+  {
+    "data_seed": 1204,
+    "regime": "R2",
+    "train_seed": 33,
+    "beta": 1.0,
+    "validation": 1.6925329191508354e-06,
+    "fitted_k": 1.0881637334823608
+  },
+  {
+    "data_seed": 1205,
+    "regime": "R1",
+    "train_seed": 11,
+    "beta": 10.0,
+    "validation": 1.3134777684757164e-06,
+    "fitted_k": 0.9521970152854919
+  },
+  {
+    "data_seed": 1205,
+    "regime": "R1",
+    "train_seed": 22,
+    "beta": 10.0,
+    "validation": 1.256573703238099e-06,
+    "fitted_k": 0.9515240788459778
+  },
+  {
+    "data_seed": 1205,
+    "regime": "R1",
+    "train_seed": 33,
+    "beta": 10.0,
+    "validation": 4.4526225599176666e-07,
+    "fitted_k": 0.9526323080062866
+  },
+  {
+    "data_seed": 1205,
+    "regime": "R2",
+    "train_seed": 11,
+    "beta": 1.0,
+    "validation": 4.2644290942917e-06,
+    "fitted_k": 1.0719574689865112
+  },
+  {
+    "data_seed": 1205,
+    "regime": "R2",
+    "train_seed": 22,
+    "beta": 1.0,
+    "validation": 6.667551782394791e-06,
+    "fitted_k": 1.0717977285385132
+  },
+  {
+    "data_seed": 1205,
+    "regime": "R2",
+    "train_seed": 33,
+    "beta": 1.0,
+    "validation": 5.530108315573064e-06,
+    "fitted_k": 1.0698000192642212
+  }
+]

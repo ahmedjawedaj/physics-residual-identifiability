@@ -1,0 +1,26 @@
+[
+  {
+    "variant": "physics",
+    "seed": 22,
+    "best_iteration": 80,
+    "best_val_mse": 0.004274123813956976,
+    "k": 0.8762250542640686,
+    "b": 0.1642354428768158
+  },
+  {
+    "variant": "neural",
+    "seed": 22,
+    "best_iteration": 460,
+    "best_val_mse": 0.003480181097984314,
+    "k": null,
+    "b": null
+  },
+  {
+    "variant": "hybrid",
+    "seed": 22,
+    "best_iteration": 360,
+    "best_val_mse": 0.0033489938359707594,
+    "k": 0.8040216565132141,
+    "b": -0.014135335572063923
+  }
+]

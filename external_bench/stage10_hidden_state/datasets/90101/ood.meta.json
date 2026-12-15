@@ -1,0 +1,16 @@
+{
+  "config": {
+    "seed": 90601,
+    "n": 12,
+    "steps": 82,
+    "dt": 0.2,
+    "noise_std": 0.03,
+    "amplitude": 3.0,
+    "hold_steps": [
+      4,
+      12
+    ]
+  },
+  "observed_sha": "f0322afb075749d2fd975f9835f369b21e9128c88835c9f067b1d7f0547014d6",
+  "sealed_sha": "fb57bd805d420679f5865a79dc9fa8c8a92035e3de61cefc9ec192914ee4f0fa"
+}

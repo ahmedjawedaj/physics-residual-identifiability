@@ -1,0 +1,840 @@
+{
+  "protocol": {
+    "source": "LOCAL SYNTHETIC FOUR-CART EQUATIONS; NOT OFFICIAL STUTTGART DATA",
+    "training": "frozen Stage9 model weights; only per-trajectory latent x0 optimized",
+    "fit_uses": [
+      "u",
+      "y observed prefix"
+    ],
+    "fit_excludes": [
+      "test future y",
+      "reference y_clean",
+      "oracle true x0",
+      "parameter labels"
+    ],
+    "checkpoint_sha256": {
+      "structured": "622cd1e308edba7f59801925d18188ac18bff0aeb8450cdd0c1698df80b4b1a6",
+      "hybrid": "00bc1ab4765bb5e45b4c5857addbed01306762c3b50b8f8658c04a6e62cb8d8b",
+      "scalar_neural": "03148733cd3f7ce44521be2545213449d8cd064e78d2fa856ad15949869b8b0a",
+      "scalar_hybrid": "99ffd48dc876dc3d3ab4ed8c52e770aca08ad3b9d63699fc3fa980f3fb2460c5"
+    },
+    "protocol": {
+      "prefix": 40,
+      "horizon": 30,
+      "iterations": 85,
+      "learning_rate": 0.3,
+      "prior_strength": 1e-05,
+      "fit_substeps": 2,
+      "eval_substeps": 4,
+      "provenance": "Stage6 preset (not tuned to Stage10 held-out)"
+    },
+    "independent_seed_list": [
+      90101,
+      90102,
+      90103
+    ]
+  },
+  "n_model_inference_records": 72,
+  "results": [
+    {
+      "data_seed": 90101,
+      "split": "test",
+      "model": "structured_zero",
+      "rmse": 0.12621675431728363,
+      "final5_rmse": 0.08373633027076721,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90101,
+      "split": "test",
+      "model": "structured_visible",
+      "rmse": 0.1263444572687149,
+      "final5_rmse": 0.08147256821393967,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90101,
+      "split": "test",
+      "model": "structured_fitted",
+      "rmse": 0.04880165681242943,
+      "final5_rmse": 0.0597572922706604,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90101,
+      "split": "test",
+      "model": "hybrid_zero",
+      "rmse": 0.13156723976135254,
+      "final5_rmse": 0.11327880620956421,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90101,
+      "split": "test",
+      "model": "hybrid_visible",
+      "rmse": 0.1305793970823288,
+      "final5_rmse": 0.10858535021543503,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90101,
+      "split": "test",
+      "model": "hybrid_fitted",
+      "rmse": 0.08009965717792511,
+      "final5_rmse": 0.0915161669254303,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90101,
+      "split": "test",
+      "model": "oracle_coefficients_zero",
+      "rmse": 0.12642906606197357,
+      "final5_rmse": 0.08557478338479996,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90101,
+      "split": "test",
+      "model": "oracle_coefficients_visible",
+      "rmse": 0.12633682787418365,
+      "final5_rmse": 0.08261792361736298,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90101,
+      "split": "test",
+      "model": "oracle_coefficients_fitted",
+      "rmse": 0.04988952726125717,
+      "final5_rmse": 0.059917788952589035,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90101,
+      "split": "test",
+      "model": "scalar_neural",
+      "rmse": 0.4686006009578705,
+      "final5_rmse": 0.572532057762146,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90101,
+      "split": "test",
+      "model": "scalar_hybrid",
+      "rmse": 0.4927031397819519,
+      "final5_rmse": 0.538948655128479,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90101,
+      "split": "test",
+      "model": "fully_privileged_true_z0_reference",
+      "rmse": 2.35829265875509e-05,
+      "final5_rmse": 2.627197500260081e-05,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90101,
+      "split": "ood",
+      "model": "structured_zero",
+      "rmse": 0.13924264907836914,
+      "final5_rmse": 0.13973818719387054,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90101,
+      "split": "ood",
+      "model": "structured_visible",
+      "rmse": 0.12217783182859421,
+      "final5_rmse": 0.12159916013479233,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90101,
+      "split": "ood",
+      "model": "structured_fitted",
+      "rmse": 0.05120012164115906,
+      "final5_rmse": 0.0406029038131237,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90101,
+      "split": "ood",
+      "model": "hybrid_zero",
+      "rmse": 0.21019887924194336,
+      "final5_rmse": 0.2287588268518448,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90101,
+      "split": "ood",
+      "model": "hybrid_visible",
+      "rmse": 0.204476997256279,
+      "final5_rmse": 0.2302727848291397,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90101,
+      "split": "ood",
+      "model": "hybrid_fitted",
+      "rmse": 0.17175135016441345,
+      "final5_rmse": 0.2239035964012146,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90101,
+      "split": "ood",
+      "model": "oracle_coefficients_zero",
+      "rmse": 0.1390470415353775,
+      "final5_rmse": 0.13545826077461243,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90101,
+      "split": "ood",
+      "model": "oracle_coefficients_visible",
+      "rmse": 0.12204424291849136,
+      "final5_rmse": 0.1173393651843071,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90101,
+      "split": "ood",
+      "model": "oracle_coefficients_fitted",
+      "rmse": 0.045107610523700714,
+      "final5_rmse": 0.032074809074401855,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90101,
+      "split": "ood",
+      "model": "scalar_neural",
+      "rmse": 0.5743294954299927,
+      "final5_rmse": 0.9898291826248169,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90101,
+      "split": "ood",
+      "model": "scalar_hybrid",
+      "rmse": 0.8338814973831177,
+      "final5_rmse": 1.2632081508636475,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90101,
+      "split": "ood",
+      "model": "fully_privileged_true_z0_reference",
+      "rmse": 7.831153197912499e-05,
+      "final5_rmse": 0.00010171475150855258,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90102,
+      "split": "test",
+      "model": "structured_zero",
+      "rmse": 0.16459912061691284,
+      "final5_rmse": 0.16486915946006775,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90102,
+      "split": "test",
+      "model": "structured_visible",
+      "rmse": 0.1648227870464325,
+      "final5_rmse": 0.1685178428888321,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90102,
+      "split": "test",
+      "model": "structured_fitted",
+      "rmse": 0.04308069869875908,
+      "final5_rmse": 0.04996379837393761,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90102,
+      "split": "test",
+      "model": "hybrid_zero",
+      "rmse": 0.16682861745357513,
+      "final5_rmse": 0.16487282514572144,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90102,
+      "split": "test",
+      "model": "hybrid_visible",
+      "rmse": 0.1685989648103714,
+      "final5_rmse": 0.16993071138858795,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90102,
+      "split": "test",
+      "model": "hybrid_fitted",
+      "rmse": 0.10842551290988922,
+      "final5_rmse": 0.12606407701969147,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90102,
+      "split": "test",
+      "model": "oracle_coefficients_zero",
+      "rmse": 0.16448315978050232,
+      "final5_rmse": 0.1640101671218872,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90102,
+      "split": "test",
+      "model": "oracle_coefficients_visible",
+      "rmse": 0.16447192430496216,
+      "final5_rmse": 0.16754479706287384,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90102,
+      "split": "test",
+      "model": "oracle_coefficients_fitted",
+      "rmse": 0.042512696236371994,
+      "final5_rmse": 0.049384262412786484,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90102,
+      "split": "test",
+      "model": "scalar_neural",
+      "rmse": 0.4866558313369751,
+      "final5_rmse": 0.6296667456626892,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90102,
+      "split": "test",
+      "model": "scalar_hybrid",
+      "rmse": 0.4692873954772949,
+      "final5_rmse": 0.567638635635376,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90102,
+      "split": "test",
+      "model": "fully_privileged_true_z0_reference",
+      "rmse": 3.0112501917756163e-05,
+      "final5_rmse": 4.035064921481535e-05,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90102,
+      "split": "ood",
+      "model": "structured_zero",
+      "rmse": 0.12255606055259705,
+      "final5_rmse": 0.1495313048362732,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90102,
+      "split": "ood",
+      "model": "structured_visible",
+      "rmse": 0.11810611188411713,
+      "final5_rmse": 0.14424145221710205,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90102,
+      "split": "ood",
+      "model": "structured_fitted",
+      "rmse": 0.04918216913938522,
+      "final5_rmse": 0.05548349767923355,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90102,
+      "split": "ood",
+      "model": "hybrid_zero",
+      "rmse": 0.17446216940879822,
+      "final5_rmse": 0.19114364683628082,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90102,
+      "split": "ood",
+      "model": "hybrid_visible",
+      "rmse": 0.16473060846328735,
+      "final5_rmse": 0.18682731688022614,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90102,
+      "split": "ood",
+      "model": "hybrid_fitted",
+      "rmse": 0.12776537239551544,
+      "final5_rmse": 0.158626526594162,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90102,
+      "split": "ood",
+      "model": "oracle_coefficients_zero",
+      "rmse": 0.12391706556081772,
+      "final5_rmse": 0.14890393614768982,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90102,
+      "split": "ood",
+      "model": "oracle_coefficients_visible",
+      "rmse": 0.11921047419309616,
+      "final5_rmse": 0.14308401942253113,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90102,
+      "split": "ood",
+      "model": "oracle_coefficients_fitted",
+      "rmse": 0.051695603877305984,
+      "final5_rmse": 0.05976050719618797,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90102,
+      "split": "ood",
+      "model": "scalar_neural",
+      "rmse": 0.5115402936935425,
+      "final5_rmse": 0.7385361790657043,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90102,
+      "split": "ood",
+      "model": "scalar_hybrid",
+      "rmse": 0.5148518085479736,
+      "final5_rmse": 0.7121729850769043,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90102,
+      "split": "ood",
+      "model": "fully_privileged_true_z0_reference",
+      "rmse": 8.829148282529786e-05,
+      "final5_rmse": 8.845073898555711e-05,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90103,
+      "split": "test",
+      "model": "structured_zero",
+      "rmse": 0.12941963970661163,
+      "final5_rmse": 0.11353379487991333,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90103,
+      "split": "test",
+      "model": "structured_visible",
+      "rmse": 0.12938660383224487,
+      "final5_rmse": 0.10861677676439285,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90103,
+      "split": "test",
+      "model": "structured_fitted",
+      "rmse": 0.07528404891490936,
+      "final5_rmse": 0.08756051957607269,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90103,
+      "split": "test",
+      "model": "hybrid_zero",
+      "rmse": 0.14657510817050934,
+      "final5_rmse": 0.1519707590341568,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90103,
+      "split": "test",
+      "model": "hybrid_visible",
+      "rmse": 0.14201194047927856,
+      "final5_rmse": 0.14235742390155792,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90103,
+      "split": "test",
+      "model": "hybrid_fitted",
+      "rmse": 0.09246322512626648,
+      "final5_rmse": 0.09941384941339493,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90103,
+      "split": "test",
+      "model": "oracle_coefficients_zero",
+      "rmse": 0.12963679432868958,
+      "final5_rmse": 0.11374389380216599,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90103,
+      "split": "test",
+      "model": "oracle_coefficients_visible",
+      "rmse": 0.12980596721172333,
+      "final5_rmse": 0.10855407267808914,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90103,
+      "split": "test",
+      "model": "oracle_coefficients_fitted",
+      "rmse": 0.0723787397146225,
+      "final5_rmse": 0.08357986807823181,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90103,
+      "split": "test",
+      "model": "scalar_neural",
+      "rmse": 0.31691470742225647,
+      "final5_rmse": 0.36561304330825806,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90103,
+      "split": "test",
+      "model": "scalar_hybrid",
+      "rmse": 0.36500856280326843,
+      "final5_rmse": 0.4204958379268646,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90103,
+      "split": "test",
+      "model": "fully_privileged_true_z0_reference",
+      "rmse": 5.6950459111249074e-05,
+      "final5_rmse": 4.1805877117440104e-05,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90103,
+      "split": "ood",
+      "model": "structured_zero",
+      "rmse": 0.11891262233257294,
+      "final5_rmse": 0.14312492311000824,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90103,
+      "split": "ood",
+      "model": "structured_visible",
+      "rmse": 0.11086307466030121,
+      "final5_rmse": 0.13301047682762146,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90103,
+      "split": "ood",
+      "model": "structured_fitted",
+      "rmse": 0.09296481311321259,
+      "final5_rmse": 0.08409149199724197,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90103,
+      "split": "ood",
+      "model": "hybrid_zero",
+      "rmse": 0.17823240160942078,
+      "final5_rmse": 0.24612973630428314,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90103,
+      "split": "ood",
+      "model": "hybrid_visible",
+      "rmse": 0.17982617020606995,
+      "final5_rmse": 0.240984708070755,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90103,
+      "split": "ood",
+      "model": "hybrid_fitted",
+      "rmse": 0.12052394449710846,
+      "final5_rmse": 0.18605422973632812,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90103,
+      "split": "ood",
+      "model": "oracle_coefficients_zero",
+      "rmse": 0.11842039227485657,
+      "final5_rmse": 0.14152514934539795,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90103,
+      "split": "ood",
+      "model": "oracle_coefficients_visible",
+      "rmse": 0.1098712682723999,
+      "final5_rmse": 0.13081006705760956,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90103,
+      "split": "ood",
+      "model": "oracle_coefficients_fitted",
+      "rmse": 0.08788125962018967,
+      "final5_rmse": 0.08178428560495377,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90103,
+      "split": "ood",
+      "model": "scalar_neural",
+      "rmse": 1.011414885520935,
+      "final5_rmse": 1.651488184928894,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90103,
+      "split": "ood",
+      "model": "scalar_hybrid",
+      "rmse": 0.6610066890716553,
+      "final5_rmse": 0.8805553913116455,
+      "n_trajectories": 12
+    },
+    {
+      "data_seed": 90103,
+      "split": "ood",
+      "model": "fully_privileged_true_z0_reference",
+      "rmse": 7.861216727178544e-05,
+      "final5_rmse": 0.00011559818813111633,
+      "n_trajectories": 12
+    }
+  ],
+  "summary": {
+    "test": {
+      "fully_privileged_true_z0_reference": {
+        "mean_rmse_across_draws": 3.6881962538852044e-05,
+        "sd_rmse_across_draws": 1.768381334739314e-05,
+        "per_draw": [
+          2.35829265875509e-05,
+          3.0112501917756163e-05,
+          5.6950459111249074e-05
+        ]
+      },
+      "hybrid_fitted": {
+        "mean_rmse_across_draws": 0.0936627984046936,
+        "sd_rmse_across_draws": 0.014200977352800346,
+        "per_draw": [
+          0.08009965717792511,
+          0.10842551290988922,
+          0.09246322512626648
+        ]
+      },
+      "hybrid_visible": {
+        "mean_rmse_across_draws": 0.14706343412399292,
+        "sd_rmse_across_draws": 0.019506667413701058,
+        "per_draw": [
+          0.1305793970823288,
+          0.1685989648103714,
+          0.14201194047927856
+        ]
+      },
+      "hybrid_zero": {
+        "mean_rmse_across_draws": 0.148323655128479,
+        "sd_rmse_across_draws": 0.017695599778943975,
+        "per_draw": [
+          0.13156723976135254,
+          0.16682861745357513,
+          0.14657510817050934
+        ]
+      },
+      "oracle_coefficients_fitted": {
+        "mean_rmse_across_draws": 0.05492698773741722,
+        "sd_rmse_across_draws": 0.015557221612416638,
+        "per_draw": [
+          0.04988952726125717,
+          0.042512696236371994,
+          0.0723787397146225
+        ]
+      },
+      "oracle_coefficients_visible": {
+        "mean_rmse_across_draws": 0.14020490646362305,
+        "sd_rmse_across_draws": 0.021087314862725394,
+        "per_draw": [
+          0.12633682787418365,
+          0.16447192430496216,
+          0.12980596721172333
+        ]
+      },
+      "oracle_coefficients_zero": {
+        "mean_rmse_across_draws": 0.14018300672372183,
+        "sd_rmse_across_draws": 0.021105578861890784,
+        "per_draw": [
+          0.12642906606197357,
+          0.16448315978050232,
+          0.12963679432868958
+        ]
+      },
+      "scalar_hybrid": {
+        "mean_rmse_across_draws": 0.44233303268750507,
+        "sd_rmse_across_draws": 0.06798072890528561,
+        "per_draw": [
+          0.4927031397819519,
+          0.4692873954772949,
+          0.36500856280326843
+        ]
+      },
+      "scalar_neural": {
+        "mean_rmse_across_draws": 0.42405704657236737,
+        "sd_rmse_across_draws": 0.09322611471539867,
+        "per_draw": [
+          0.4686006009578705,
+          0.4866558313369751,
+          0.31691470742225647
+        ]
+      },
+      "structured_fitted": {
+        "mean_rmse_across_draws": 0.05572213480869929,
+        "sd_rmse_across_draws": 0.017180911007820515,
+        "per_draw": [
+          0.04880165681242943,
+          0.04308069869875908,
+          0.07528404891490936
+        ]
+      },
+      "structured_visible": {
+        "mean_rmse_across_draws": 0.14018461604913077,
+        "sd_rmse_across_draws": 0.021391429744122052,
+        "per_draw": [
+          0.1263444572687149,
+          0.1648227870464325,
+          0.12938660383224487
+        ]
+      },
+      "structured_zero": {
+        "mean_rmse_across_draws": 0.14007850488026938,
+        "sd_rmse_across_draws": 0.02129577577319944,
+        "per_draw": [
+          0.12621675431728363,
+          0.16459912061691284,
+          0.12941963970661163
+        ]
+      }
+    },
+    "ood": {
+      "fully_privileged_true_z0_reference": {
+        "mean_rmse_across_draws": 8.173839402540277e-05,
+        "sd_rmse_across_draws": 5.677131759020675e-06,
+        "per_draw": [
+          7.831153197912499e-05,
+          8.829148282529786e-05,
+          7.861216727178544e-05
+        ]
+      },
+      "hybrid_fitted": {
+        "mean_rmse_across_draws": 0.1400135556856791,
+        "sd_rmse_across_draws": 0.02772319008127927,
+        "per_draw": [
+          0.17175135016441345,
+          0.12776537239551544,
+          0.12052394449710846
+        ]
+      },
+      "hybrid_visible": {
+        "mean_rmse_across_draws": 0.18301125864187875,
+        "sd_rmse_across_draws": 0.020063709696336196,
+        "per_draw": [
+          0.204476997256279,
+          0.16473060846328735,
+          0.17982617020606995
+        ]
+      },
+      "hybrid_zero": {
+        "mean_rmse_across_draws": 0.1876311500867208,
+        "sd_rmse_across_draws": 0.01963492964411294,
+        "per_draw": [
+          0.21019887924194336,
+          0.17446216940879822,
+          0.17823240160942078
+        ]
+      },
+      "oracle_coefficients_fitted": {
+        "mean_rmse_across_draws": 0.06156149134039879,
+        "sd_rmse_across_draws": 0.02303037268116175,
+        "per_draw": [
+          0.045107610523700714,
+          0.051695603877305984,
+          0.08788125962018967
+        ]
+      },
+      "oracle_coefficients_visible": {
+        "mean_rmse_across_draws": 0.1170419951279958,
+        "sd_rmse_across_draws": 0.006369619613872578,
+        "per_draw": [
+          0.12204424291849136,
+          0.11921047419309616,
+          0.1098712682723999
+        ]
+      },
+      "oracle_coefficients_zero": {
+        "mean_rmse_across_draws": 0.12712816645701727,
+        "sd_rmse_across_draws": 0.01068166848639843,
+        "per_draw": [
+          0.1390470415353775,
+          0.12391706556081772,
+          0.11842039227485657
+        ]
+      },
+      "scalar_hybrid": {
+        "mean_rmse_across_draws": 0.6699133316675822,
+        "sd_rmse_across_draws": 0.15970122667440878,
+        "per_draw": [
+          0.8338814973831177,
+          0.5148518085479736,
+          0.6610066890716553
+        ]
+      },
+      "scalar_neural": {
+        "mean_rmse_across_draws": 0.6990948915481567,
+        "sd_rmse_across_draws": 0.2722929579332568,
+        "per_draw": [
+          0.5743294954299927,
+          0.5115402936935425,
+          1.011414885520935
+        ]
+      },
+      "structured_fitted": {
+        "mean_rmse_across_draws": 0.06444903463125229,
+        "sd_rmse_across_draws": 0.024715991784652832,
+        "per_draw": [
+          0.05120012164115906,
+          0.04918216913938522,
+          0.09296481311321259
+        ]
+      },
+      "structured_visible": {
+        "mean_rmse_across_draws": 0.11704900612433751,
+        "sd_rmse_across_draws": 0.005730971722568423,
+        "per_draw": [
+          0.12217783182859421,
+          0.11810611188411713,
+          0.11086307466030121
+        ]
+      },
+      "structured_zero": {
+        "mean_rmse_across_draws": 0.12690377732117972,
+        "sd_rmse_across_draws": 0.010839948233089418,
+        "per_draw": [
+          0.13924264907836914,
+          0.12255606055259705,
+          0.11891262233257294
+        ]
+      }
+    }
+  },
+  "statistical_limit": "Three synthetic dataset draws; exploratory, no claim of general population significance.",
+  "comparison_limit": "Structured model assumes exact force form and frozen learned parameters. Scalar models have four-history inputs; mechanics fits 40-observation prefix. These are NOT equal-prior/equal-input comparisons."
+}

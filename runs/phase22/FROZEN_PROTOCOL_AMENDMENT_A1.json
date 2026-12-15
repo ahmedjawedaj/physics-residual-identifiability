@@ -1,0 +1,84 @@
+{
+  "arms": {
+    "G": {
+      "draws": 10,
+      "methods": [
+        "M2",
+        "M5"
+      ],
+      "question": "Is M5 optimisation-limited? M2 and M5 with iterations 720 and or k learning rate multiplied by 10 (separate Adam group for log_k).",
+      "regimes": [
+        "R1",
+        "R2"
+      ],
+      "seed": 11,
+      "settings": [
+        [
+          720,
+          1.0
+        ],
+        [
+          180,
+          10.0
+        ],
+        [
+          720,
+          10.0
+        ]
+      ]
+    },
+    "H": {
+      "draws": 10,
+      "methods": [
+        "M0",
+        "M1",
+        "M2",
+        "M5"
+      ],
+      "n_train": [
+        2,
+        5
+      ],
+      "question": "Where does data scarcity start? n_train 2 and 5.",
+      "regimes": [
+        "R1",
+        "R2"
+      ],
+      "seed": 11
+    },
+    "N": {
+      "draws": 10,
+      "methods": [
+        "M0",
+        "M1",
+        "M2",
+        "M5"
+      ],
+      "n_train": [
+        10,
+        200
+      ],
+      "question": "Noisy measurements. Gaussian noise of sigma 0.003, 0.01, 0.03 added once to every coordinate of the training and validation states (fixed noisy dataset, own seed stream). Test states are clean.",
+      "regimes": [
+        "R1",
+        "R2"
+      ],
+      "seed": 11,
+      "sigma": [
+        0.003,
+        0.01,
+        0.03
+      ]
+    }
+  },
+  "id": "PHASE22_GAUGE_AMENDMENT_A1",
+  "reason": "The base results showed (i) fitted k follows k_init for M2 and M4 (gauge freedom), (ii) the gauge-fixed M5 identifies k but forecasts 3 to 4 times worse at the 180-iteration budget, (iii) no data-scarcity crossover down to n_train = 10 (M0 stays at its model-error floor, all methods flat in n), so the n axis did not bind. Arms G, H and N follow up those three readings.",
+  "status": "ALL ARMS BELOW ARE EXPLORATORY. No confirmatory family. Paired sign-flip p values are reported unadjusted and labelled exploratory. The base families and base results are not changed.",
+  "unchanged": [
+    "base protocol and families",
+    "budget",
+    "optimizer",
+    "data draws"
+  ],
+  "written": "after the 800 base jobs of PHASE22_GAUGE_V1 were trained, evaluated and analysed, before any job of arms G, H or N was run"
+}

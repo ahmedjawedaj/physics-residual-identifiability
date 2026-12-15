@@ -1,0 +1,45 @@
+{
+ "protocol": {
+  "baseline": "M0 physics only, same seeds",
+  "forecast_metric": "position RMSE at step 50 (q_rmse_50), also 10 and 200",
+  "id": "TA_VALSWEEP_V1",
+  "iterations": 160,
+  "lambdas": [
+   0.0,
+   0.001,
+   0.01,
+   0.1,
+   1.0
+  ],
+  "physics_wrong_threshold": 0.1,
+  "regimes": [
+   "R0",
+   "R1",
+   "R2",
+   "R3"
+  ],
+  "seeds": [
+   41,
+   42,
+   43,
+   44,
+   45
+  ],
+  "selection_rule": "per (regime, seed) the penalty with the lowest best_val_mse. Test splits are read only after training.",
+  "splits": [
+   "test",
+   "ood_energy",
+   "ood_size",
+   "ood_topology"
+  ],
+  "status": "exploratory, frozen locally before training, no outside timestamp",
+  "tangent_stiffness": {
+   "R0": 1.0,
+   "R1": 1.0,
+   "R2": 1.0,
+   "R3": 1.3
+  },
+  "training": "e2lab.train.fit defaults (horizon 5, batch 40, lr 0.012, hidden 16)"
+ },
+ "sha256": "331b0c1221df3493e65f03edab2bc32e2d88ce12d8e495d753c732e5aa093f6c"
+}

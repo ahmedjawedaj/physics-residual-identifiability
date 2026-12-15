@@ -1,0 +1,9 @@
+{
+  "observed_sha": "903ccf0d17d1d574808e112b5ccf49ac5ec8a309594d54ec7e01551e2f9e47d5",
+  "model": "hybrid",
+  "fit_diagnostics": {
+    "initial_fit_loss": 0.050513993948698044,
+    "final_fit_loss": 0.0015645652310922742
+  },
+  "prediction_sha": "70cdf260af07a3196a149f63cf02475c2240a63e00af4f389c28f863925e350f"
+}

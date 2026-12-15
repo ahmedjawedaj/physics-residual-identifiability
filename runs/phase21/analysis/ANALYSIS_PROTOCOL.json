@@ -1,0 +1,65 @@
+{
+  "calibration": {
+    "conformal": "per step, scale c is the 0.90 quantile of |y-mean|/std over all val coordinates of the same draw, applied to test",
+    "crps": "Gaussian closed form with ensemble mean and sample std (ddof 1), std floor 1e-8",
+    "levels": [
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9
+    ],
+    "members": [
+      11,
+      22,
+      33,
+      44,
+      55
+    ],
+    "methods": [
+      "M2",
+      "M4",
+      "P25"
+    ],
+    "steps": [
+      10,
+      50,
+      200
+    ]
+  },
+  "deviation_A2": "The frozen primary unit says mean over 5 optimizer seeds. Amendment A1 gave M0 only seeds 11, 22 and 33. The primary analysis therefore uses seeds 11, 22 and 33, which every method has. A sensitivity analysis uses every available seed (5 for M2, M4 and P25, 3 for M0) and is reported separately.",
+  "difference_sign": "first minus second, so a negative difference means the first method has lower error",
+  "exploratory": "everything except the primary family",
+  "failure_detection": {
+    "label": "ensemble-mean position RMSE at step 200 above 0.10 on test trajectories",
+    "scores": [
+      "ensemble std at step 200 (mean over coordinates)",
+      "ensemble std at step 50"
+    ],
+    "statistic": "AUROC, Mann-Whitney form"
+  },
+  "id": "MATCHED_BUDGET21_ANALYSIS_V1",
+  "primary_family": "14 tests, exact two-sided sign-flip on 10 paired draw differences, Holm over 14",
+  "primary_tests": {
+    "abs_fitted_k_error_vs_1": [
+      "M4-M2",
+      "P25-M2",
+      "P25-M4"
+    ],
+    "position_rmse_step50_test": [
+      "M4-M2",
+      "P25-M2",
+      "P25-M4",
+      "M2-M0"
+    ],
+    "regimes": [
+      "R1",
+      "R2"
+    ]
+  },
+  "written": "2026-12-08, after all training and after 'eval_groups_left' reached zero or while evaluation was still running, before any aggregate of test, OOD or stress results was computed. One M0 R2 draw 301000 eval record was opened earlier only to read its field names"
+}

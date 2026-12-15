@@ -1,0 +1,23 @@
+{
+  "name": "Stage5 matched mechanistic and hybrid input-output validation",
+  "dataset_origin": "locally generated from upstream CoupledMsd equations, NOT official Stuttgart release",
+  "data_seeds": [20261114, 20261115],
+  "optimizer_seeds": [11],
+  "variants": ["structured", "hybrid"],
+  "iterations_each": 75,
+  "batch_size": 8,
+  "train_horizon": 64,
+  "training_rk4_substeps": 2,
+  "evaluation_rk4_substeps": 4,
+  "learning_rate": 0.004,
+  "checkpoint": "minimum fixed full-validation-set MSE at measured output",
+  "test_policy": "test and OOD sets are not accessed until all fits for each dataset are finished",
+  "public_physics_prior": "assume published masses, relative coefficients, nonlinear Gamma force law, and zero initial conditions",
+  "variants_description": {
+    "oracle": "Privileged true relative K,C and true global scales=1. Not a fair fit baseline",
+    "wrong": "Published mechanics with half damping. No fitting",
+    "structured": "Published form with trainable global stiffness and damping scales; trained from scalar output only",
+    "hybrid": "Published form with half damping, trainable global stiffness scale, shared NN correction; trained from scalar output only"
+  },
+  "status": "frozen before matching experiment"
+}

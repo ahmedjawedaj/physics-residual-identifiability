@@ -1,0 +1,32 @@
+{
+  "config": {
+    "variant": "hybrid",
+    "seed": 11,
+    "best_validation_mse": 0.0234523992985487,
+    "best_step": 19,
+    "k_scale": 0.8575347065925598,
+    "c_scale": 0.5,
+    "data_root": "external_bench/statesim_source_eq/dataset_20261115/data",
+    "horizon": 64,
+    "substeps": 2,
+    "iters": 20,
+    "source": "locally_generated_from_published_equations_NOT_official_Stuttgart_data"
+  },
+  "history": [
+    {
+      "step": 0,
+      "train_mse": 0.20833507180213928,
+      "val_mse": 0.17238785326480865
+    },
+    {
+      "step": 10,
+      "train_mse": 0.08594288676977158,
+      "val_mse": 0.05661724507808685
+    },
+    {
+      "step": 19,
+      "train_mse": 0.041078150272369385,
+      "val_mse": 0.0234523992985487
+    }
+  ]
+}

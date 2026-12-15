@@ -1,0 +1,24 @@
+{
+  "dataset_id": "local_2mass_input_output_PROXY_NOT_STUTTGART",
+  "is_official_stuttgart": false,
+  "is_official_nri": false,
+  "physical_system": "locally designed nonlinear two-mass forced oscillator",
+  "original_dataset_url": "https://doi.org/10.18419/DARUS-4768",
+  "relationship": "input/output shape analogue only, not equivalent equations",
+  "sampling_interval": 0.075,
+  "samples_per_trajectory": 120,
+  "noise_ratio": 0.006,
+  "split_count": {
+    "train": 80,
+    "val": 20,
+    "test": 20,
+    "ood": 24
+  },
+  "sha256": {
+    "train": "94ed307ad44fa15fc67297bca842d69d9bb60f59c431faa309f2e1948bf8b301",
+    "val": "598a9e262d24c923bf17b6f10b4143eab4242505d84a9609bcf4f9f214dba48f",
+    "test": "9769cc124ec7de8aaaa15681e51aab325a7aac6803fc0eeca4304621c647fe47",
+    "ood": "8d6347842e8c65d12291721e805026c824cf652182c42ca8d023f926c1b097d0"
+  },
+  "seed": 1202
+}

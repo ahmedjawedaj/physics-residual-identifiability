@@ -1,0 +1,63 @@
+{
+  "output": "external_sources/nri_source_port/generated_n7",
+  "origin": "locally_reconstructed_NRI_upstream_SpringSim",
+  "shapes": {
+    "train": {
+      "loc": [
+        2,
+        79,
+        2,
+        7
+      ],
+      "vel": [
+        2,
+        79,
+        2,
+        7
+      ],
+      "edges": [
+        2,
+        7,
+        7
+      ]
+    },
+    "valid": {
+      "loc": [
+        2,
+        79,
+        2,
+        7
+      ],
+      "vel": [
+        2,
+        79,
+        2,
+        7
+      ],
+      "edges": [
+        2,
+        7,
+        7
+      ]
+    },
+    "test": {
+      "loc": [
+        24,
+        79,
+        2,
+        7
+      ],
+      "vel": [
+        24,
+        79,
+        2,
+        7
+      ],
+      "edges": [
+        24,
+        7,
+        7
+      ]
+    }
+  }
+}

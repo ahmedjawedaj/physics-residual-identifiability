@@ -1,0 +1,292 @@
+{
+  "n_primary_training_fits": 24,
+  "n_primary_model_evaluations": 72,
+  "n_neural_noise_fits": 24,
+  "n_neural_noise_evaluations": 24,
+  "n_force_strength_fits": 12,
+  "n_force_strength_evaluations": 12,
+  "projections_by_training_dataset": [
+    {
+      "regime": "R1",
+      "train_data_seed": 1202,
+      "ideal_node_projection": 0.9565388741014965,
+      "fitted_global_projection_k": 0.9551990826924642,
+      "difference": -0.001339791409032287
+    },
+    {
+      "regime": "R1",
+      "train_data_seed": 1203,
+      "ideal_node_projection": 0.9583018269438636,
+      "fitted_global_projection_k": 0.9570551713307699,
+      "difference": -0.0012466556130936723
+    },
+    {
+      "regime": "R1",
+      "train_data_seed": 1204,
+      "ideal_node_projection": 0.9580314730439913,
+      "fitted_global_projection_k": 0.9567393859227499,
+      "difference": -0.0012920871212414031
+    },
+    {
+      "regime": "R1",
+      "train_data_seed": 1205,
+      "ideal_node_projection": 0.9534574982461584,
+      "fitted_global_projection_k": 0.9521178007125854,
+      "difference": -0.0013396975335729921
+    },
+    {
+      "regime": "R2",
+      "train_data_seed": 1202,
+      "ideal_node_projection": 1.0861396796699823,
+      "fitted_global_projection_k": 1.086536208788554,
+      "difference": 0.0003965291185716868
+    },
+    {
+      "regime": "R2",
+      "train_data_seed": 1203,
+      "ideal_node_projection": 1.0846117986370487,
+      "fitted_global_projection_k": 1.085201621055603,
+      "difference": 0.0005898224185543199
+    },
+    {
+      "regime": "R2",
+      "train_data_seed": 1204,
+      "ideal_node_projection": 1.0874328443873484,
+      "fitted_global_projection_k": 1.0881505807240803,
+      "difference": 0.000717736336731889
+    },
+    {
+      "regime": "R2",
+      "train_data_seed": 1205,
+      "ideal_node_projection": 1.0713452362342006,
+      "fitted_global_projection_k": 1.0711850722630818,
+      "difference": -0.00016016397111884295
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "regime": "R1",
+      "contrast": "M4_minus_M2",
+      "metric": "position_rmse_200",
+      "paired_cluster_values": [
+        0.001979093542710568,
+        0.0015680843983621646,
+        0.0015108651423361152,
+        0.0016107027671144654
+      ],
+      "mean_difference": 0.0016671864626308281,
+      "bootstrap95": [
+        0.0015358245485307027,
+        0.001876341256623467
+      ],
+      "exact_signflip_two_sided_p_exploratory": 0.125,
+      "significance_warning": "Only four train-data clusters, do not infer significance."
+    },
+    {
+      "regime": "R1",
+      "contrast": "M4_minus_M2",
+      "metric": "velocity_rmse_200",
+      "paired_cluster_values": [
+        0.0013186766300350428,
+        0.0010931308837219451,
+        0.000865971533736835,
+        0.001191091476357542
+      ],
+      "mean_difference": 0.0011172176309628412,
+      "bootstrap95": [
+        0.0009472515193920117,
+        0.0012622901934567683
+      ],
+      "exact_signflip_two_sided_p_exploratory": 0.125,
+      "significance_warning": "Only four train-data clusters, do not infer significance."
+    },
+    {
+      "regime": "R1",
+      "contrast": "M4_minus_M2",
+      "metric": "k",
+      "paired_cluster_values": [
+        0.05316054821014404,
+        0.05336648225784302,
+        0.061946094036102295,
+        0.05989891290664673
+      ],
+      "mean_difference": 0.05709300935268402,
+      "bootstrap95": [
+        0.05326351523399353,
+        0.06092250347137451
+      ],
+      "exact_signflip_two_sided_p_exploratory": 0.125,
+      "significance_warning": "Only four train-data clusters, do not infer significance."
+    },
+    {
+      "regime": "R1",
+      "contrast": "P25_minus_M2",
+      "metric": "position_rmse_200",
+      "paired_cluster_values": [
+        0.00023506107875922075,
+        0.00011758699353473884,
+        -3.653646369153893e-07,
+        0.00014804742143799862
+      ],
+      "mean_difference": 0.0001250825322737607,
+      "bootstrap95": [
+        3.6737831881813113e-05,
+        0.00020569255745310028
+      ],
+      "exact_signflip_two_sided_p_exploratory": 0.25,
+      "significance_warning": "Only four train-data clusters, do not infer significance."
+    },
+    {
+      "regime": "R1",
+      "contrast": "P25_minus_M2",
+      "metric": "velocity_rmse_200",
+      "paired_cluster_values": [
+        0.00018978022368780029,
+        0.00014338872764104357,
+        -6.420320035734523e-05,
+        9.033819272493324e-05
+      ],
+      "mean_difference": 8.982598592410795e-05,
+      "bootstrap95": [
+        -1.2305218357748026e-05,
+        0.00016658447566442194
+      ],
+      "exact_signflip_two_sided_p_exploratory": 0.25,
+      "significance_warning": "Only four train-data clusters, do not infer significance."
+    },
+    {
+      "regime": "R1",
+      "contrast": "P25_minus_M2",
+      "metric": "k",
+      "paired_cluster_values": [
+        0.20092503229777026,
+        0.2033203045527141,
+        0.20116337140401208,
+        0.1992147366205851
+      ],
+      "mean_difference": 0.20115586121877038,
+      "bootstrap95": [
+        0.19970189531644184,
+        0.20272148648897814
+      ],
+      "exact_signflip_two_sided_p_exploratory": 0.125,
+      "significance_warning": "Only four train-data clusters, do not infer significance."
+    },
+    {
+      "regime": "R2",
+      "contrast": "M4_minus_M2",
+      "metric": "position_rmse_200",
+      "paired_cluster_values": [
+        0.001609615981578827,
+        0.0017690655464927358,
+        0.003527321619912982,
+        0.00167550565674901
+      ],
+      "mean_difference": 0.002145377201183389,
+      "bootstrap95": [
+        0.0016425608191639185,
+        0.003064367629121989
+      ],
+      "exact_signflip_two_sided_p_exploratory": 0.125,
+      "significance_warning": "Only four train-data clusters, do not infer significance."
+    },
+    {
+      "regime": "R2",
+      "contrast": "M4_minus_M2",
+      "metric": "velocity_rmse_200",
+      "paired_cluster_values": [
+        0.0009490476610759897,
+        0.001369041157886386,
+        0.00371339467043678,
+        0.0018772681554158526
+      ],
+      "mean_difference": 0.0019771879112037523,
+      "bootstrap95": [
+        0.0011590444094811878,
+        0.0031273062922991812
+      ],
+      "exact_signflip_two_sided_p_exploratory": 0.125,
+      "significance_warning": "Only four train-data clusters, do not infer significance."
+    },
+    {
+      "regime": "R2",
+      "contrast": "M4_minus_M2",
+      "metric": "k",
+      "paired_cluster_values": [
+        0.04963231086730957,
+        0.07700375715891516,
+        0.05176740884780884,
+        0.06797184546788526
+      ],
+      "mean_difference": 0.06159383058547971,
+      "bootstrap95": [
+        0.050699859857559204,
+        0.07248780131340021
+      ],
+      "exact_signflip_two_sided_p_exploratory": 0.125,
+      "significance_warning": "Only four train-data clusters, do not infer significance."
+    },
+    {
+      "regime": "R2",
+      "contrast": "P25_minus_M2",
+      "metric": "position_rmse_200",
+      "paired_cluster_values": [
+        -0.004971744958311319,
+        -0.002900764811784029,
+        -0.0018310949866039057,
+        -0.003805935538063447
+      ],
+      "mean_difference": -0.003377385073690675,
+      "bootstrap95": [
+        -0.004453999921679497,
+        -0.002324805124468791
+      ],
+      "exact_signflip_two_sided_p_exploratory": 0.125,
+      "significance_warning": "Only four train-data clusters, do not infer significance."
+    },
+    {
+      "regime": "R2",
+      "contrast": "P25_minus_M2",
+      "metric": "velocity_rmse_200",
+      "paired_cluster_values": [
+        -0.004863774015878637,
+        -0.0018861747036377587,
+        -0.0027880904963240027,
+        -0.003699069299424688
+      ],
+      "mean_difference": -0.0033092771288162717,
+      "bootstrap95": [
+        -0.004344853135989979,
+        -0.0023371325999808805
+      ],
+      "exact_signflip_two_sided_p_exploratory": 0.125,
+      "significance_warning": "Only four train-data clusters, do not infer significance."
+    },
+    {
+      "regime": "R2",
+      "contrast": "P25_minus_M2",
+      "metric": "k",
+      "paired_cluster_values": [
+        0.3274359107017518,
+        0.3268401622772217,
+        0.3289196093877156,
+        0.31374794244766224
+      ],
+      "mean_difference": 0.32423590620358783,
+      "bootstrap95": [
+        0.31716993451118464,
+        0.3283997476100921
+      ],
+      "exact_signflip_two_sided_p_exploratory": 0.125,
+      "significance_warning": "Only four train-data clusters, do not infer significance."
+    }
+  ],
+  "caveats": [
+    "P25 transfers the 2025 equation to continuous-time node acceleration; no author replication",
+    "Four independent training-dataset clusters in primary comparison",
+    "Noise comparison uses only two independent datasets and one optimizer seed",
+    "Strength pilot uses only one independent dataset and optimizer seed",
+    "Ground-truth force coefficients are for posthoc ideal projection checks only",
+    "Exudyn cross-engine run remains unavailable"
+  ]
+}

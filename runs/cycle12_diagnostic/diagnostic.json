@@ -1,0 +1,74 @@
+[
+  {
+    "regime": "R0",
+    "model": "M2",
+    "seed": 11,
+    "learned_k_train_projection": 0.9998976565330379,
+    "learned_k_high_excitation_projection": 0.9925426551847498,
+    "projection_shift": -0.007355001348288037,
+    "note": "Gauge invariant slope of TOTAL learned force; exploratory diagnostic only"
+  },
+  {
+    "regime": "R0",
+    "model": "M4",
+    "seed": 11,
+    "learned_k_train_projection": 1.0002070134537169,
+    "learned_k_high_excitation_projection": 1.0062596181028638,
+    "projection_shift": 0.00605260464914692,
+    "note": "Gauge invariant slope of TOTAL learned force; exploratory diagnostic only"
+  },
+  {
+    "regime": "R1",
+    "model": "M2",
+    "seed": 11,
+    "learned_k_train_projection": 0.9512906909633315,
+    "learned_k_high_excitation_projection": 0.9468097998168885,
+    "projection_shift": -0.004480891146443011,
+    "note": "Gauge invariant slope of TOTAL learned force; exploratory diagnostic only"
+  },
+  {
+    "regime": "R1",
+    "model": "M4",
+    "seed": 11,
+    "learned_k_train_projection": 0.9649581070154456,
+    "learned_k_high_excitation_projection": 0.9582000322249304,
+    "projection_shift": -0.006758074790515156,
+    "note": "Gauge invariant slope of TOTAL learned force; exploratory diagnostic only"
+  },
+  {
+    "regime": "R2",
+    "model": "M2",
+    "seed": 11,
+    "learned_k_train_projection": 1.0734841381466922,
+    "learned_k_high_excitation_projection": 1.2077843701264714,
+    "projection_shift": 0.13430023197977925,
+    "note": "Gauge invariant slope of TOTAL learned force; exploratory diagnostic only"
+  },
+  {
+    "regime": "R2",
+    "model": "M4",
+    "seed": 11,
+    "learned_k_train_projection": 1.0733047183949664,
+    "learned_k_high_excitation_projection": 1.1733444366622041,
+    "projection_shift": 0.10003971826723768,
+    "note": "Gauge invariant slope of TOTAL learned force; exploratory diagnostic only"
+  },
+  {
+    "regime": "R3",
+    "model": "M2",
+    "seed": 11,
+    "learned_k_train_projection": 1.298461864066113,
+    "learned_k_high_excitation_projection": 1.28115929349449,
+    "projection_shift": -0.01730257057162299,
+    "note": "Gauge invariant slope of TOTAL learned force; exploratory diagnostic only"
+  },
+  {
+    "regime": "R3",
+    "model": "M4",
+    "seed": 11,
+    "learned_k_train_projection": 1.2998355072226575,
+    "learned_k_high_excitation_projection": 1.3046868643724632,
+    "projection_shift": 0.0048513571498056685,
+    "note": "Gauge invariant slope of TOTAL learned force; exploratory diagnostic only"
+  }
+]

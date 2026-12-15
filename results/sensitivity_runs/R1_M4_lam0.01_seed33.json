@@ -1,0 +1,11 @@
+{
+  "regime": "R1",
+  "variant": "M4",
+  "lambda": 0.01,
+  "seed": 33,
+  "iterations": 160,
+  "best_iter": 100,
+  "validation_mse": 9.255982149625197e-07,
+  "estimated_k": 0.9600013494491577,
+  "heldout_rmse_200": 0.014334487728774548
+}

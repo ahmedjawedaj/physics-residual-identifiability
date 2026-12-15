@@ -1,0 +1,77 @@
+{
+  "spec": {
+    "draw": 301005,
+    "regime": "R2",
+    "method": "M1",
+    "seed": 11,
+    "k_init": 0.7,
+    "n_train": 80,
+    "hp": {
+      "lr": 0.012,
+      "hidden": 16,
+      "iterations": 180,
+      "horizon": 5,
+      "batch": 32,
+      "penalty": 0.0
+    }
+  },
+  "job": "4d308f35394673",
+  "best_validation": 0.00013041271070809066,
+  "best_step": 180,
+  "fitted_k": null,
+  "seconds": 3.58,
+  "trace": [
+    {
+      "step": 1,
+      "val": 2.559312902080516,
+      "train_mse": 0.05180509015917778
+    },
+    {
+      "step": 20,
+      "val": 0.03158313421105655,
+      "train_mse": 0.0012782131088897586
+    },
+    {
+      "step": 40,
+      "val": 0.007012863181444118,
+      "train_mse": 9.126213262788951e-05
+    },
+    {
+      "step": 60,
+      "val": 0.0016637711029640438,
+      "train_mse": 2.3699567464063875e-05
+    },
+    {
+      "step": 80,
+      "val": 0.0005231203899711545,
+      "train_mse": 2.1003930669394322e-05
+    },
+    {
+      "step": 100,
+      "val": 0.00023052095457387622,
+      "train_mse": 4.235271626384929e-05
+    },
+    {
+      "step": 120,
+      "val": 0.00021399569080434352,
+      "train_mse": 1.758282996888738e-05
+    },
+    {
+      "step": 140,
+      "val": 0.0002948693678111643,
+      "train_mse": 6.686782398901414e-06
+    },
+    {
+      "step": 160,
+      "val": 0.00024839261527631606,
+      "train_mse": 1.5279505532816984e-05
+    },
+    {
+      "step": 180,
+      "val": 0.00013041271070809066,
+      "train_mse": 3.597319846448954e-06
+    }
+  ],
+  "integrity": "Only train (first n_train trajectories) and val files were read.",
+  "model_sha256": "5e2caa8cd8d3622e2a7f28b8ccd6a9bb9e45a4f48652be946fa1ac8bcaea8be8"
+}

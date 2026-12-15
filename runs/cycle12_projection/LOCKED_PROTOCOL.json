@@ -1,0 +1,8 @@
+{
+  "purpose": "Equation-aligned Györök-2025 global projection port into continuous-time node acceleration output; not full paper reproduction",
+  "calibration": {"training_data_seed": 1201, "optimizer_seed": 11, "regimes": ["R1","R2"], "beta_grid": [0.01,0.1,1.0,10.0], "selection": "Minimum deterministic multi-horizon VALIDATION score per regime; tie smaller beta"},
+  "comparison": {"training_data_seeds": [1202,1203,1204,1205], "optimizer_seeds": [11,22,33], "models": ["M2_legacy_fixed","M4_legacy_fixed","P25_port"], "learning_iterations": 180, "lr": 0.012, "train_horizon": 5, "batch": 32, "hidden": 16},
+  "prospective_test": {"sampling_seeds": [8402,8403,8404,8405], "trajectories_per_regime_per_seed": 12, "start_amplitude": 0.55, "separate_from_calibration": true, "read_only_after_all_P25_models_train": true},
+  "primary_metrics": ["position_rmse_200", "velocity_rmse_200", "fitted_k"],
+  "interpretation_limits": ["4 independent train-data clusters only", "published penalty port on acceleration rather than discrete transition", "Beta selected on 1201 validation only", "no experimental claim of original method"]
+}

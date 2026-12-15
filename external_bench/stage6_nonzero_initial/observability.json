@@ -1,0 +1,107 @@
+[
+  {
+    "prefix": 8,
+    "dt": 0.2,
+    "rank": 8,
+    "dimension": 8,
+    "condition_number": 253807052.97678912,
+    "min_singular_value": 1.2171532617788787e-08,
+    "max_singular_value": 3.0892208239318353,
+    "singular_values": [
+      3.0892208239318353,
+      0.8252434588865155,
+      0.09052344621104448,
+      0.010053540957013584,
+      0.0007289850382439283,
+      9.333959822275497e-05,
+      1.713123586297782e-06,
+      1.2171532617788787e-08
+    ],
+    "explanation": "full rank does not imply well-conditioned recovery under noisy partial observation",
+    "scope": "local linearization around equilibrium; known equations; synthetic system"
+  },
+  {
+    "prefix": 16,
+    "dt": 0.2,
+    "rank": 8,
+    "dimension": 8,
+    "condition_number": 999315.7798688046,
+    "min_singular_value": 5.297131858128399e-06,
+    "max_singular_value": 5.293507453873471,
+    "singular_values": [
+      5.293507453873471,
+      1.6305198796025546,
+      0.2344999789680185,
+      0.03787632830071942,
+      0.01054783465463245,
+      0.0012168540012794996,
+      0.00022511845835776034,
+      5.297131858128399e-06
+    ],
+    "explanation": "full rank does not imply well-conditioned recovery under noisy partial observation",
+    "scope": "local linearization around equilibrium; known equations; synthetic system"
+  },
+  {
+    "prefix": 24,
+    "dt": 0.2,
+    "rank": 8,
+    "dimension": 8,
+    "condition_number": 96903.15836708878,
+    "min_singular_value": 7.918449904295619e-05,
+    "max_singular_value": 7.673228050978174,
+    "singular_values": [
+      7.673228050978174,
+      2.183578618538074,
+      0.3285359626022818,
+      0.09508818094814979,
+      0.028693922110361092,
+      0.003915425288630822,
+      0.0013748129504610029,
+      7.918449904295619e-05
+    ],
+    "explanation": "full rank does not imply well-conditioned recovery under noisy partial observation",
+    "scope": "local linearization around equilibrium; known equations; synthetic system"
+  },
+  {
+    "prefix": 40,
+    "dt": 0.2,
+    "rank": 8,
+    "dimension": 8,
+    "condition_number": 7761.605455959751,
+    "min_singular_value": 0.001485592204940517,
+    "max_singular_value": 11.530580563197594,
+    "singular_values": [
+      11.530580563197594,
+      2.809858443017472,
+      0.4797604691128211,
+      0.3215294775664876,
+      0.04661056092751064,
+      0.029086816524657423,
+      0.0024792639112033404,
+      0.001485592204940517
+    ],
+    "explanation": "full rank does not imply well-conditioned recovery under noisy partial observation",
+    "scope": "local linearization around equilibrium; known equations; synthetic system"
+  },
+  {
+    "prefix": 60,
+    "dt": 0.2,
+    "rank": 8,
+    "dimension": 8,
+    "condition_number": 5011.184283644336,
+    "min_singular_value": 0.0026359120600663723,
+    "max_singular_value": 13.20904108847317,
+    "singular_values": [
+      13.20904108847317,
+      3.211972648716232,
+      1.0369854336687774,
+      0.3988867557643383,
+      0.10778831172438456,
+      0.0456028018588775,
+      0.00902548051243461,
+      0.0026359120600663723
+    ],
+    "explanation": "full rank does not imply well-conditioned recovery under noisy partial observation",
+    "scope": "local linearization around equilibrium; known equations; synthetic system"
+  }
+]

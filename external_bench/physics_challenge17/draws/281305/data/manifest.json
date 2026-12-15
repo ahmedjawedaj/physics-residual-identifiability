@@ -1,0 +1,41 @@
+{
+  "protocol": "PHYSICS_CHALLENGE17_DRAW",
+  "splits": {
+    "ood_parameters": {
+      "count": 16,
+      "file_sha256": "caf3a0c5d653d629337ec4c3c1867029680227984c88d270724454b28a06c2ca",
+      "nodes": 6,
+      "topology": "chain"
+    },
+    "ood_size": {
+      "count": 16,
+      "file_sha256": "f0e02109c4944ddb78979b6222ffbbb74b673c91ee69e8608e28c0445597e5cc",
+      "nodes": 8,
+      "topology": "chain"
+    },
+    "ood_topology": {
+      "count": 16,
+      "file_sha256": "328342c74e18e1f6be252d02cbd7ad614f2a3f378362eb89c7b414098d1e2111",
+      "nodes": 8,
+      "topology": "ring"
+    },
+    "test": {
+      "count": 16,
+      "file_sha256": "b8120f63cab2135b3e65e68ed5717c584d987b317dd3e3ee245adb0b529c78ad",
+      "nodes": 6,
+      "topology": "chain"
+    },
+    "train": {
+      "count": 48,
+      "file_sha256": "32a09b3043715ccc6e99b8a34da5b1cf7165c4f20869ce2ec6e46126aba56f29",
+      "nodes": 6,
+      "topology": "chain"
+    },
+    "val": {
+      "count": 16,
+      "file_sha256": "2289983e4ae94c90f6088dfb7beda95bcd9338c2fa31ec8d269cdc1fb8f20f95",
+      "nodes": 6,
+      "topology": "chain"
+    }
+  }
+}

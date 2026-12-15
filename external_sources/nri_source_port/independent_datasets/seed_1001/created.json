@@ -1,0 +1,63 @@
+{
+  "output": "external_sources/nri_source_port/independent_datasets/seed_1001",
+  "origin": "locally_reconstructed_NRI_upstream_SpringSim",
+  "shapes": {
+    "train": {
+      "loc": [
+        80,
+        79,
+        2,
+        5
+      ],
+      "vel": [
+        80,
+        79,
+        2,
+        5
+      ],
+      "edges": [
+        80,
+        5,
+        5
+      ]
+    },
+    "valid": {
+      "loc": [
+        20,
+        79,
+        2,
+        5
+      ],
+      "vel": [
+        20,
+        79,
+        2,
+        5
+      ],
+      "edges": [
+        20,
+        5,
+        5
+      ]
+    },
+    "test": {
+      "loc": [
+        20,
+        79,
+        2,
+        5
+      ],
+      "vel": [
+        20,
+        79,
+        2,
+        5
+      ],
+      "edges": [
+        20,
+        5,
+        5
+      ]
+    }
+  }
+}

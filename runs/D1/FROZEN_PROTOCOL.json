@@ -1,0 +1,276 @@
+{
+  "amplitude_id": [
+    0.2,
+    0.8
+  ],
+  "amplitude_ood_energy": [
+    1.0,
+    1.6
+  ],
+  "dt": 0.05,
+  "families_in_distribution": [
+    "chain",
+    "ring",
+    "star",
+    "tree",
+    "er"
+  ],
+  "families_ood": [
+    "grid",
+    "complete"
+  ],
+  "force": "edge force f = k_e*d + c*w + c3*w^3 + beta*d^3 with d = q_j - q_i and w = v_j - v_i, applied equal and opposite",
+  "grid_dims": {
+    "6": [
+      2,
+      3
+    ],
+    "8": [
+      2,
+      4
+    ],
+    "9": [
+      3,
+      3
+    ]
+  },
+  "id": "D1_COVERAGE22_V1",
+  "integrator": "scipy DOP853 rtol 1e-10 atol 1e-12, unit masses",
+  "laws_in_distribution": [
+    "linear",
+    "damped",
+    "hardening",
+    "softening",
+    "mixed",
+    "offset"
+  ],
+  "laws_ood": [
+    "nonlinear_damping",
+    "hetero_edges"
+  ],
+  "nodes": {
+    "chain": [
+      4,
+      6,
+      8,
+      10
+    ],
+    "complete": [
+      4,
+      5,
+      6
+    ],
+    "er": [
+      4,
+      6,
+      8,
+      10
+    ],
+    "grid": [
+      6,
+      8,
+      9
+    ],
+    "ring": [
+      4,
+      6,
+      8,
+      10
+    ],
+    "star": [
+      4,
+      6,
+      8,
+      10
+    ],
+    "tree": [
+      4,
+      6,
+      8,
+      10
+    ]
+  },
+  "noise_sigma": [
+    0.0,
+    0.003,
+    0.01,
+    0.03
+  ],
+  "observation": "clean state plus Gaussian noise sigma on every coordinate (positions and velocities)",
+  "param_ranges": {
+    "beta_hard": [
+      0.05,
+      0.5
+    ],
+    "beta_soft": [
+      -0.06,
+      -0.01
+    ],
+    "c": [
+      0.05,
+      0.4
+    ],
+    "c3": [
+      0.05,
+      0.5
+    ],
+    "c_nl_lin": [
+      0.05,
+      0.3
+    ],
+    "delta_k": [
+      -0.3,
+      0.3
+    ],
+    "edge_k_spread": 0.3,
+    "k": [
+      0.5,
+      2.0
+    ]
+  },
+  "scope": "locally generated synthetic data. Not external, not measured, not independently reproduced",
+  "seed": 220000,
+  "split_plan": {
+    "ood_energy": {
+      "amplitude": [
+        1.0,
+        1.6
+      ],
+      "cells": 20,
+      "families": [
+        "chain",
+        "ring",
+        "star",
+        "tree",
+        "er"
+      ],
+      "laws": [
+        "linear",
+        "damped",
+        "hardening",
+        "softening",
+        "mixed",
+        "offset"
+      ],
+      "per_cell": 50
+    },
+    "ood_force": {
+      "amplitude": [
+        0.2,
+        0.8
+      ],
+      "cells": 30,
+      "families": [
+        "chain",
+        "ring",
+        "star",
+        "tree",
+        "er"
+      ],
+      "laws": [
+        "nonlinear_damping",
+        "hetero_edges"
+      ],
+      "per_cell": 50
+    },
+    "ood_graph": {
+      "amplitude": [
+        0.2,
+        0.8
+      ],
+      "cells": 30,
+      "families": [
+        "grid",
+        "complete"
+      ],
+      "laws": [
+        "linear",
+        "damped",
+        "hardening",
+        "softening",
+        "mixed",
+        "offset"
+      ],
+      "per_cell": 50
+    },
+    "test": {
+      "amplitude": [
+        0.2,
+        0.8
+      ],
+      "cells": 50,
+      "families": [
+        "chain",
+        "ring",
+        "star",
+        "tree",
+        "er"
+      ],
+      "laws": [
+        "linear",
+        "damped",
+        "hardening",
+        "softening",
+        "mixed",
+        "offset"
+      ],
+      "per_cell": 40
+    },
+    "train": {
+      "amplitude": [
+        0.2,
+        0.8
+      ],
+      "cells": 300,
+      "families": [
+        "chain",
+        "ring",
+        "star",
+        "tree",
+        "er"
+      ],
+      "laws": [
+        "linear",
+        "damped",
+        "hardening",
+        "softening",
+        "mixed",
+        "offset"
+      ],
+      "per_cell": 40
+    },
+    "val": {
+      "amplitude": [
+        0.2,
+        0.8
+      ],
+      "cells": 50,
+      "families": [
+        "chain",
+        "ring",
+        "star",
+        "tree",
+        "er"
+      ],
+      "laws": [
+        "linear",
+        "damped",
+        "hardening",
+        "softening",
+        "mixed",
+        "offset"
+      ],
+      "per_cell": 40
+    }
+  },
+  "steps": [
+    101,
+    201,
+    401
+  ],
+  "total_trajectories": 20000,
+  "velocity_amplitude": [
+    0.05,
+    0.3
+  ]
+}

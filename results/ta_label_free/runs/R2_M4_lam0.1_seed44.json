@@ -1,0 +1,11 @@
+{
+ "regime": "R2",
+ "lambda": 0.1,
+ "seed": 44,
+ "fitted_k": 1.0506489276885986,
+ "validation_mse": 9.058347814061563e-07,
+ "k_eff": 1.0264302492141724,
+ "residual_slope": -0.02421877719461918,
+ "stored_fitted_k": 1.0506489276885986,
+ "stored_validation_mse": 9.058347814061563e-07
+}

@@ -1,0 +1,34 @@
+{
+  "draws": [
+    281300,
+    281301,
+    281302,
+    281303,
+    281304,
+    281305,
+    281306,
+    281307,
+    281308,
+    281309
+  ],
+  "forecast": 50,
+  "id": "PHYSICS_CHALLENGE17_V1",
+  "models": [
+    "M0",
+    "M2",
+    "M4"
+  ],
+  "optimizer_seeds": [
+    11,
+    23
+  ],
+  "origin": 20,
+  "physical_baselines": [
+    "identified_k",
+    "identified_k_c_beta",
+    "oracle_k_c_beta"
+  ],
+  "primary": "ordinary_test_draw_mean_position_rmse_correct_form_vs_M2",
+  "scope": "local_synthetic; identified_baseline_has_history_and_form_advantage",
+  "updates": 120
+}

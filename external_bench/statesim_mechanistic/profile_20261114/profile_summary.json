@@ -1,0 +1,8 @@
+{
+  "source": "local Stage4 train observations; no test/OOD data",
+  "grid_optimum_k": 1.0,
+  "grid_optimum_c": 1.0,
+  "grid_min_train_mse": 0.000925192900467664,
+  "assumption": "published relative mechanics; zero initial latent state; only global K,C scaling identified",
+  "limitation": "grid profile is not a statistical confidence interval and does not resolve hybrid gauge ambiguity"
+}

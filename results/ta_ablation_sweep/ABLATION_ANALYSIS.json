@@ -1,0 +1,304 @@
+{
+ "conditions": {
+  "data": {
+   "R1": {
+    "selected_by_validation_counts": {
+     "0.0": 5
+    },
+    "validation_selected_beats_m0_all_splits_seeds_of_5": 5,
+    "validation_selected_mean_stiffness_error": 0.24770948886871338,
+    "validation_selected_stiffness_errors": [
+     0.2523335814476013,
+     0.2521250247955322,
+     0.24761301279067993,
+     0.23936384916305542,
+     0.247111976146698
+    ],
+    "validation_selected_stiffness_wrong_runs": 5
+   },
+   "R2": {
+    "selected_by_validation_counts": {
+     "0.0": 2,
+     "0.001": 1,
+     "0.01": 2
+    },
+    "validation_selected_beats_m0_all_splits_seeds_of_5": 5,
+    "validation_selected_mean_stiffness_error": 0.15187671184539794,
+    "validation_selected_stiffness_errors": [
+     0.24818068742752075,
+     0.031659841537475586,
+     0.20821839570999146,
+     0.2356410026550293,
+     0.035683631896972656
+    ],
+    "validation_selected_stiffness_wrong_runs": 3
+   },
+   "changed": [
+    "data"
+   ]
+  },
+  "default": {
+   "R1": {
+    "selected_by_validation_counts": {
+     "0.0": 5
+    },
+    "validation_selected_beats_m0_all_splits_seeds_of_5": 5,
+    "validation_selected_mean_stiffness_error": 0.24808826446533203,
+    "validation_selected_stiffness_errors": [
+     0.2535111904144287,
+     0.24944555759429932,
+     0.24613481760025024,
+     0.24214309453964233,
+     0.24920666217803955
+    ],
+    "validation_selected_stiffness_wrong_runs": 5
+   },
+   "R2": {
+    "selected_by_validation_counts": {
+     "0.0": 5
+    },
+    "validation_selected_beats_m0_all_splits_seeds_of_5": 5,
+    "validation_selected_mean_stiffness_error": 0.24123563766479492,
+    "validation_selected_stiffness_errors": [
+     0.24079638719558716,
+     0.24212592840194702,
+     0.2416093349456787,
+     0.23808801174163818,
+     0.24355852603912354
+    ],
+    "validation_selected_stiffness_wrong_runs": 5
+   },
+   "changed": []
+  },
+  "full": {
+   "R1": {
+    "selected_by_validation_counts": {
+     "0.0": 5
+    },
+    "validation_selected_beats_m0_all_splits_seeds_of_5": 5,
+    "validation_selected_mean_stiffness_error": 0.25870972871780396,
+    "validation_selected_stiffness_errors": [
+     0.25221818685531616,
+     0.2568303346633911,
+     0.26169753074645996,
+     0.2583582401275635,
+     0.26444435119628906
+    ],
+    "validation_selected_stiffness_wrong_runs": 5
+   },
+   "R2": {
+    "selected_by_validation_counts": {
+     "0.0": 1,
+     "0.001": 4
+    },
+    "validation_selected_beats_m0_all_splits_seeds_of_5": 5,
+    "validation_selected_mean_stiffness_error": 0.08040186166763305,
+    "validation_selected_stiffness_errors": [
+     0.04027295112609863,
+     0.04507017135620117,
+     0.04082286357879639,
+     0.24364572763442993,
+     0.03219759464263916
+    ],
+    "validation_selected_stiffness_wrong_runs": 1
+   },
+   "changed": [
+    "width",
+    "updates",
+    "data"
+   ]
+  },
+  "updates": {
+   "R1": {
+    "selected_by_validation_counts": {
+     "0.0": 5
+    },
+    "validation_selected_beats_m0_all_splits_seeds_of_5": 5,
+    "validation_selected_mean_stiffness_error": 0.2473171830177307,
+    "validation_selected_stiffness_errors": [
+     0.2529335618019104,
+     0.24819403886795044,
+     0.24568533897399902,
+     0.24161088466644287,
+     0.24816209077835083
+    ],
+    "validation_selected_stiffness_wrong_runs": 5
+   },
+   "R2": {
+    "selected_by_validation_counts": {
+     "0.0": 5
+    },
+    "validation_selected_beats_m0_all_splits_seeds_of_5": 5,
+    "validation_selected_mean_stiffness_error": 0.23509205579757692,
+    "validation_selected_stiffness_errors": [
+     0.23476189374923706,
+     0.23678994178771973,
+     0.23508667945861816,
+     0.23029625415802002,
+     0.23852550983428955
+    ],
+    "validation_selected_stiffness_wrong_runs": 5
+   },
+   "changed": [
+    "updates"
+   ]
+  },
+  "updates_data": {
+   "R1": {
+    "selected_by_validation_counts": {
+     "0.0": 5
+    },
+    "validation_selected_beats_m0_all_splits_seeds_of_5": 5,
+    "validation_selected_mean_stiffness_error": 0.247198748588562,
+    "validation_selected_stiffness_errors": [
+     0.25191766023635864,
+     0.2515918016433716,
+     0.2473425269126892,
+     0.2393195629119873,
+     0.24582219123840332
+    ],
+    "validation_selected_stiffness_wrong_runs": 5
+   },
+   "R2": {
+    "selected_by_validation_counts": {
+     "0.0": 2,
+     "0.001": 3
+    },
+    "validation_selected_beats_m0_all_splits_seeds_of_5": 5,
+    "validation_selected_mean_stiffness_error": 0.1217492699623108,
+    "validation_selected_stiffness_errors": [
+     0.2478744387626648,
+     0.04517948627471924,
+     0.04166817665100098,
+     0.03836178779602051,
+     0.23566246032714844
+    ],
+    "validation_selected_stiffness_wrong_runs": 2
+   },
+   "changed": [
+    "updates",
+    "data"
+   ]
+  },
+  "width": {
+   "R1": {
+    "selected_by_validation_counts": {
+     "0.0": 5
+    },
+    "validation_selected_beats_m0_all_splits_seeds_of_5": 5,
+    "validation_selected_mean_stiffness_error": 0.2584527611732483,
+    "validation_selected_stiffness_errors": [
+     0.2551153302192688,
+     0.2529716491699219,
+     0.26299262046813965,
+     0.25657129287719727,
+     0.26461291313171387
+    ],
+    "validation_selected_stiffness_wrong_runs": 5
+   },
+   "R2": {
+    "selected_by_validation_counts": {
+     "0.0": 1,
+     "0.001": 1,
+     "0.01": 3
+    },
+    "validation_selected_beats_m0_all_splits_seeds_of_5": 5,
+    "validation_selected_mean_stiffness_error": 0.09910204410552978,
+    "validation_selected_stiffness_errors": [
+     0.034174442291259766,
+     0.034993529319763184,
+     0.25148528814315796,
+     0.15691214799880981,
+     0.017944812774658203
+    ],
+    "validation_selected_stiffness_wrong_runs": 2
+   },
+   "changed": [
+    "width"
+   ]
+  },
+  "width_data": {
+   "R1": {
+    "selected_by_validation_counts": {
+     "0.0": 5
+    },
+    "validation_selected_beats_m0_all_splits_seeds_of_5": 5,
+    "validation_selected_mean_stiffness_error": 0.25973422527313234,
+    "validation_selected_stiffness_errors": [
+     0.25324946641921997,
+     0.2570914626121521,
+     0.2641857862472534,
+     0.2596243619918823,
+     0.2645200490951538
+    ],
+    "validation_selected_stiffness_wrong_runs": 5
+   },
+   "R2": {
+    "selected_by_validation_counts": {
+     "0.0": 1,
+     "0.001": 1,
+     "0.01": 3
+    },
+    "validation_selected_beats_m0_all_splits_seeds_of_5": 5,
+    "validation_selected_mean_stiffness_error": 0.10274488925933838,
+    "validation_selected_stiffness_errors": [
+     0.01767897605895996,
+     0.026342034339904785,
+     0.04191887378692627,
+     0.24942952394485474,
+     0.17835503816604614
+    ],
+    "validation_selected_stiffness_wrong_runs": 2
+   },
+   "changed": [
+    "width",
+    "data"
+   ]
+  },
+  "width_updates": {
+   "R1": {
+    "selected_by_validation_counts": {
+     "0.0": 5
+    },
+    "validation_selected_beats_m0_all_splits_seeds_of_5": 5,
+    "validation_selected_mean_stiffness_error": 0.25628526210784913,
+    "validation_selected_stiffness_errors": [
+     0.25307703018188477,
+     0.25019174814224243,
+     0.2591911554336548,
+     0.25526946783065796,
+     0.26369690895080566
+    ],
+    "validation_selected_stiffness_wrong_runs": 5
+   },
+   "R2": {
+    "selected_by_validation_counts": {
+     "0.0": 4,
+     "0.001": 1
+    },
+    "validation_selected_beats_m0_all_splits_seeds_of_5": 5,
+    "validation_selected_mean_stiffness_error": 0.19944790601730347,
+    "validation_selected_stiffness_errors": [
+     0.007274150848388672,
+     0.251667320728302,
+     0.24586427211761475,
+     0.23656952381134033,
+     0.2558642625808716
+    ],
+    "validation_selected_stiffness_wrong_runs": 4
+   },
+   "changed": [
+    "width",
+    "updates"
+   ]
+  }
+ },
+ "definitions": {
+  "data": "200 to 1000 training trajectories",
+  "selection": "lowest validation MSE among M4 at 5 penalties, per condition, regime and seed",
+  "updates": "160 to 720",
+  "width": "hidden 16 to 64",
+  "wrong": "stiffness error above 0.1"
+ },
+ "protocol_sha256": "e4daa0d42dd433f700ecb5898279da4b643015bf014b36feb473cf291b1d5bd3"
+}

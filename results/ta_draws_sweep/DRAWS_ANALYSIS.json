@@ -1,0 +1,121 @@
+{
+ "conditions": {
+  "default": {
+   "R1": {
+    "beats_m0_all_splits": 15,
+    "draws_with_all_selected_wrong": 5,
+    "selected_by_validation_counts": {
+     "0.0": 15
+    },
+    "selected_models": 15,
+    "wrong": 15,
+    "wrong_interval_95": [
+     0.7819806390894659,
+     1.0
+    ],
+    "wrong_per_draw": {
+     "701": 3,
+     "702": 3,
+     "703": 3,
+     "704": 3,
+     "705": 3
+    }
+   },
+   "R2": {
+    "beats_m0_all_splits": 15,
+    "draws_with_all_selected_wrong": 4,
+    "selected_by_validation_counts": {
+     "0.0": 13,
+     "0.001": 1,
+     "0.01": 1
+    },
+    "selected_models": 15,
+    "wrong": 14,
+    "wrong_interval_95": [
+     0.6805154334216966,
+     0.9983135697586473
+    ],
+    "wrong_per_draw": {
+     "701": 3,
+     "702": 2,
+     "703": 3,
+     "704": 3,
+     "705": 3
+    }
+   },
+   "setup": {
+    "hidden": 16,
+    "iterations": 160,
+    "n_train": 200,
+    "optimizer_seeds": [
+     41,
+     42,
+     43
+    ]
+   }
+  },
+  "full": {
+   "R1": {
+    "beats_m0_all_splits": 5,
+    "draws_with_all_selected_wrong": 5,
+    "selected_by_validation_counts": {
+     "0.0": 5
+    },
+    "selected_models": 5,
+    "wrong": 5,
+    "wrong_interval_95": [
+     0.4781762498950185,
+     1.0
+    ],
+    "wrong_per_draw": {
+     "701": 1,
+     "702": 1,
+     "703": 1,
+     "704": 1,
+     "705": 1
+    }
+   },
+   "R2": {
+    "beats_m0_all_splits": 5,
+    "draws_with_all_selected_wrong": 0,
+    "selected_by_validation_counts": {
+     "0.001": 5
+    },
+    "selected_models": 5,
+    "wrong": 0,
+    "wrong_interval_95": [
+     0.0,
+     0.5218237501049814
+    ],
+    "wrong_per_draw": {
+     "701": 0,
+     "702": 0,
+     "703": 0,
+     "704": 0,
+     "705": 0
+    }
+   },
+   "setup": {
+    "hidden": 64,
+    "iterations": 720,
+    "n_train": 1000,
+    "optimizer_seeds": [
+     41
+    ]
+   }
+  }
+ },
+ "dataset_seeds": [
+  701,
+  702,
+  703,
+  704,
+  705
+ ],
+ "definitions": {
+  "interval": "Clopper-Pearson 95%, optimistic because models in a draw share data",
+  "wrong": "stiffness error above 0.1"
+ },
+ "original_dataset_seed": 651,
+ "protocol_sha256": "0556999cc34e720189ed82d65bd03a9ca584d985c35842ab863f381490649770"
+}

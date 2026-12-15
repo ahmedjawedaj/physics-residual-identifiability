@@ -1,0 +1,42 @@
+[
+  {
+    "regime": "R0",
+    "variant": "M4",
+    "k_fixed": 0.6,
+    "val_mse": 0.00017839953943621367,
+    "sampled_projection_penalty": 0.026874015107750893,
+    "val_objective_proxy": 0.005541794141754508
+  },
+  {
+    "regime": "R0",
+    "variant": "M4",
+    "k_fixed": 0.8,
+    "val_mse": 4.272405567462556e-05,
+    "sampled_projection_penalty": 0.007182834204286337,
+    "val_objective_proxy": 0.0014018683112226428
+  },
+  {
+    "regime": "R0",
+    "variant": "M4",
+    "k_fixed": 1.0,
+    "val_mse": 7.225137710342722e-10,
+    "sampled_projection_penalty": 5.4406960714459274e-08,
+    "val_objective_proxy": 1.700091640799428e-08
+  },
+  {
+    "regime": "R0",
+    "variant": "M4",
+    "k_fixed": 1.2,
+    "val_mse": 4.252879443811253e-05,
+    "sampled_projection_penalty": 0.007204738911241293,
+    "val_objective_proxy": 0.00140093460213393
+  },
+  {
+    "regime": "R0",
+    "variant": "M4",
+    "k_fixed": 1.4,
+    "val_mse": 0.00017754897999111563,
+    "sampled_projection_penalty": 0.026930084452033043,
+    "val_objective_proxy": 0.005533792125061155
+  }
+]

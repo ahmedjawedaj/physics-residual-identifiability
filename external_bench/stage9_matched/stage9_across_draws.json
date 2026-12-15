@@ -1,0 +1,434 @@
+{
+  "source": "LOCAL_SYNTHETIC_PUBLISHED_EQUATIONS_REPLICATION_NOT_ORIGINAL_STUTTGART",
+  "data_draws": [
+    "20261115",
+    "20261116",
+    "20261117"
+  ],
+  "n_draws": 3,
+  "independent_training_datasets": 3,
+  "dataset_20261117_prospective": "protocol frozen before generation (see confirmatory_protocol_20261117.json)",
+  "scalar_training_budget": 1200,
+  "structured_training_budget": 100,
+  "test_horizon": 20,
+  "windows_per_trajectory": 4,
+  "trajectories_per_split": 24,
+  "critical_limitations": [
+    "Different architectural prior information: 8-state exact structure and z0=0 vs 4-step observed history",
+    "Optimizer budgets and training horizons differ; not compute matched",
+    "Only 3 dataset draws; no strong population confidence or publication claim",
+    "Generated data from published equations, NOT original Stuttgart archive"
+  ],
+  "aggregates": [
+    {
+      "split": "test",
+      "model": "persistence",
+      "draws": [
+        "20261115",
+        "20261116",
+        "20261117"
+      ],
+      "mean_clean_rmse": 1.228407,
+      "range_clean_rmse": [
+        1.216851,
+        1.250428
+      ],
+      "per_draw_clean_rmse": [
+        1.217944,
+        1.250428,
+        1.216851
+      ],
+      "mean_observed_rmse": 1.228199
+    },
+    {
+      "split": "test",
+      "model": "linear",
+      "draws": [
+        "20261115",
+        "20261116",
+        "20261117"
+      ],
+      "mean_clean_rmse": 1.033773,
+      "range_clean_rmse": [
+        0.983253,
+        1.116857
+      ],
+      "per_draw_clean_rmse": [
+        1.001208,
+        1.116857,
+        0.983253
+      ],
+      "mean_observed_rmse": 1.033762
+    },
+    {
+      "split": "test",
+      "model": "scalar_physics",
+      "draws": [
+        "20261115",
+        "20261116",
+        "20261117"
+      ],
+      "mean_clean_rmse": 0.626662,
+      "range_clean_rmse": [
+        0.618322,
+        0.633539
+      ],
+      "per_draw_clean_rmse": [
+        0.618322,
+        0.633539,
+        0.628126
+      ],
+      "mean_observed_rmse": 0.627632
+    },
+    {
+      "split": "test",
+      "model": "scalar_neural",
+      "draws": [
+        "20261115",
+        "20261116",
+        "20261117"
+      ],
+      "mean_clean_rmse": 0.381086,
+      "range_clean_rmse": [
+        0.339091,
+        0.407682
+      ],
+      "per_draw_clean_rmse": [
+        0.396483,
+        0.407682,
+        0.339091
+      ],
+      "mean_observed_rmse": 0.38251
+    },
+    {
+      "split": "test",
+      "model": "scalar_hybrid",
+      "draws": [
+        "20261115",
+        "20261116",
+        "20261117"
+      ],
+      "mean_clean_rmse": 0.36792,
+      "range_clean_rmse": [
+        0.339052,
+        0.385448
+      ],
+      "per_draw_clean_rmse": [
+        0.37926,
+        0.385448,
+        0.339052
+      ],
+      "mean_observed_rmse": 0.369454
+    },
+    {
+      "split": "test",
+      "model": "mechanistic_wrong",
+      "draws": [
+        "20261115",
+        "20261116",
+        "20261117"
+      ],
+      "mean_clean_rmse": 0.736342,
+      "range_clean_rmse": [
+        0.625725,
+        0.878476
+      ],
+      "per_draw_clean_rmse": [
+        0.625725,
+        0.878476,
+        0.704823
+      ],
+      "mean_observed_rmse": 0.737013
+    },
+    {
+      "split": "test",
+      "model": "mechanistic_hybrid",
+      "draws": [
+        "20261115",
+        "20261116",
+        "20261117"
+      ],
+      "mean_clean_rmse": 0.058904,
+      "range_clean_rmse": [
+        0.055906,
+        0.064075
+      ],
+      "per_draw_clean_rmse": [
+        0.064075,
+        0.055906,
+        0.056732
+      ],
+      "mean_observed_rmse": 0.066004
+    },
+    {
+      "split": "test",
+      "model": "structured_fit",
+      "draws": [
+        "20261115",
+        "20261116",
+        "20261117"
+      ],
+      "mean_clean_rmse": 0.010409,
+      "range_clean_rmse": [
+        0.008955,
+        0.012253
+      ],
+      "per_draw_clean_rmse": [
+        0.012253,
+        0.010018,
+        0.008955
+      ],
+      "mean_observed_rmse": 0.031971
+    },
+    {
+      "split": "test",
+      "model": "mechanistic_oracle",
+      "draws": [
+        "20261115",
+        "20261116",
+        "20261117"
+      ],
+      "mean_clean_rmse": 3.6e-05,
+      "range_clean_rmse": [
+        3.4e-05,
+        3.9e-05
+      ],
+      "per_draw_clean_rmse": [
+        3.4e-05,
+        3.4e-05,
+        3.9e-05
+      ],
+      "mean_observed_rmse": 0.030247
+    },
+    {
+      "split": "ood",
+      "model": "persistence",
+      "draws": [
+        "20261115",
+        "20261116",
+        "20261117"
+      ],
+      "mean_clean_rmse": 1.940305,
+      "range_clean_rmse": [
+        1.746069,
+        2.11881
+      ],
+      "per_draw_clean_rmse": [
+        1.746069,
+        2.11881,
+        1.956036
+      ],
+      "mean_observed_rmse": 1.940895
+    },
+    {
+      "split": "ood",
+      "model": "linear",
+      "draws": [
+        "20261115",
+        "20261116",
+        "20261117"
+      ],
+      "mean_clean_rmse": 1.761555,
+      "range_clean_rmse": [
+        1.545338,
+        1.959142
+      ],
+      "per_draw_clean_rmse": [
+        1.545338,
+        1.959142,
+        1.780184
+      ],
+      "mean_observed_rmse": 1.761806
+    },
+    {
+      "split": "ood",
+      "model": "scalar_physics",
+      "draws": [
+        "20261115",
+        "20261116",
+        "20261117"
+      ],
+      "mean_clean_rmse": 0.85007,
+      "range_clean_rmse": [
+        0.71957,
+        0.91939
+      ],
+      "per_draw_clean_rmse": [
+        0.71957,
+        0.91125,
+        0.91939
+      ],
+      "mean_observed_rmse": 0.850323
+    },
+    {
+      "split": "ood",
+      "model": "scalar_neural",
+      "draws": [
+        "20261115",
+        "20261116",
+        "20261117"
+      ],
+      "mean_clean_rmse": 0.628449,
+      "range_clean_rmse": [
+        0.58134,
+        0.708697
+      ],
+      "per_draw_clean_rmse": [
+        0.59531,
+        0.708697,
+        0.58134
+      ],
+      "mean_observed_rmse": 0.629029
+    },
+    {
+      "split": "ood",
+      "model": "scalar_hybrid",
+      "draws": [
+        "20261115",
+        "20261116",
+        "20261117"
+      ],
+      "mean_clean_rmse": 0.633155,
+      "range_clean_rmse": [
+        0.584303,
+        0.723828
+      ],
+      "per_draw_clean_rmse": [
+        0.584303,
+        0.723828,
+        0.591333
+      ],
+      "mean_observed_rmse": 0.633503
+    },
+    {
+      "split": "ood",
+      "model": "mechanistic_wrong",
+      "draws": [
+        "20261115",
+        "20261116",
+        "20261117"
+      ],
+      "mean_clean_rmse": 0.905733,
+      "range_clean_rmse": [
+        0.796134,
+        1.095121
+      ],
+      "per_draw_clean_rmse": [
+        0.796134,
+        1.095121,
+        0.825945
+      ],
+      "mean_observed_rmse": 0.906532
+    },
+    {
+      "split": "ood",
+      "model": "mechanistic_hybrid",
+      "draws": [
+        "20261115",
+        "20261116",
+        "20261117"
+      ],
+      "mean_clean_rmse": 0.227621,
+      "range_clean_rmse": [
+        0.192581,
+        0.252169
+      ],
+      "per_draw_clean_rmse": [
+        0.252169,
+        0.238113,
+        0.192581
+      ],
+      "mean_observed_rmse": 0.229674
+    },
+    {
+      "split": "ood",
+      "model": "structured_fit",
+      "draws": [
+        "20261115",
+        "20261116",
+        "20261117"
+      ],
+      "mean_clean_rmse": 0.017303,
+      "range_clean_rmse": [
+        0.014774,
+        0.01989
+      ],
+      "per_draw_clean_rmse": [
+        0.01989,
+        0.017245,
+        0.014774
+      ],
+      "mean_observed_rmse": 0.034524
+    },
+    {
+      "split": "ood",
+      "model": "mechanistic_oracle",
+      "draws": [
+        "20261115",
+        "20261116",
+        "20261117"
+      ],
+      "mean_clean_rmse": 0.000114,
+      "range_clean_rmse": [
+        0.000103,
+        0.000123
+      ],
+      "per_draw_clean_rmse": [
+        0.000103,
+        0.000123,
+        0.000117
+      ],
+      "mean_observed_rmse": 0.029746
+    }
+  ],
+  "exploratory_budget_comparison": [
+    {
+      "draw": "20261115",
+      "model": "scalar_physics",
+      "val_mse_260": 0.6738803125917912,
+      "val_mse_1200": 0.15186205133795738,
+      "step_260": 259,
+      "step_1200": 1199
+    },
+    {
+      "draw": "20261115",
+      "model": "scalar_neural",
+      "val_mse_260": 0.07253731042146683,
+      "val_mse_1200": 0.06347644235938787,
+      "step_260": 259,
+      "step_1200": 1140
+    },
+    {
+      "draw": "20261115",
+      "model": "scalar_hybrid",
+      "val_mse_260": 0.08634638786315918,
+      "val_mse_1200": 0.061643428169190884,
+      "step_260": 259,
+      "step_1200": 1199
+    },
+    {
+      "draw": "20261116",
+      "model": "scalar_physics",
+      "val_mse_260": 0.7481963764876127,
+      "val_mse_1200": 0.17991976626217365,
+      "step_260": 259,
+      "step_1200": 1199
+    },
+    {
+      "draw": "20261116",
+      "model": "scalar_neural",
+      "val_mse_260": 0.08255569636821747,
+      "val_mse_1200": 0.07456974498927593,
+      "step_260": 180,
+      "step_1200": 1040
+    },
+    {
+      "draw": "20261116",
+      "model": "scalar_hybrid",
+      "val_mse_260": 0.09410444647073746,
+      "val_mse_1200": 0.07789109740406275,
+      "step_260": 259,
+      "step_1200": 1080
+    }
+  ]
+}

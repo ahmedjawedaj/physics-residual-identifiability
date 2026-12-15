@@ -1,0 +1,45 @@
+{
+  "created_on": "2026-11-09",
+  "method": "validation-selected M2 vs simplified M4",
+  "research_design": "5 independent TRAIN dataset seeds x 3 optimizer seeds, paired heldout tests, no source ground-truth in training",
+  "data_seeds": [
+    1201,
+    1202,
+    1203,
+    1204,
+    1205
+  ],
+  "optimizer_seeds": [
+    11,
+    22,
+    33
+  ],
+  "regimes": [
+    "R1",
+    "R2"
+  ],
+  "models": [
+    "M2",
+    "M4"
+  ],
+  "lambda_M4": 0.01,
+  "iterations": 180,
+  "training_horizon": 5,
+  "validation_horizons": [
+    5,
+    25,
+    50
+  ],
+  "primary": "position_rmse_200",
+  "secondary": [
+    "velocity_rmse_200",
+    "fitted_k"
+  ],
+  "statistical_unit": "independent training-data seed, optimizer seeds nested, trajectory observations nested",
+  "sealing": "test files not in train-root data directory and evaluated only if every fit exists",
+  "limitations": [
+    "Regimes still share same scalar-coordinate force family",
+    "M4 not faithful reproduction of Gy\u00f6r\u00f6k method",
+    "single lambda selected using prior exploratory experiments"
+  ]
+}

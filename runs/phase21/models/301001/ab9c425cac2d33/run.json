@@ -1,0 +1,145 @@
+{
+  "regime": "R2",
+  "variant": "M1",
+  "seed": 11,
+  "iterations": 180,
+  "best_step": 140,
+  "best_validation": 0.00010784469160777614,
+  "fixed_k": null,
+  "fitted_k": null,
+  "lambda_pen": 0.0,
+  "hidden": 16,
+  "lr": 0.004,
+  "train_horizon": 5,
+  "validation_horizons": [
+    5,
+    25,
+    50
+  ],
+  "val_starts": [
+    0,
+    40,
+    80,
+    120
+  ],
+  "train_scales_qv": [
+    0.21769115328788757,
+    0.31656894087791443
+  ],
+  "n_val_trajectories": 8,
+  "parameter_count": 354,
+  "seconds": 7.6,
+  "trace": [
+    {
+      "step": 1,
+      "val_multihorizon_normalized_mse": 3.060200498594592,
+      "by_horizon": {
+        "5": 0.08518830267712474,
+        "25": 2.1625957936048508,
+        "50": 6.9328173995018005
+      },
+      "train_mse": 0.045694585889577866,
+      "penalty": 0.0
+    },
+    {
+      "step": 20,
+      "val_multihorizon_normalized_mse": 0.07113532802516905,
+      "by_horizon": {
+        "5": 0.00368179808720015,
+        "25": 0.044713301584124565,
+        "50": 0.16501088440418243
+      },
+      "train_mse": 0.001914709573611617,
+      "penalty": 0.0
+    },
+    {
+      "step": 40,
+      "val_multihorizon_normalized_mse": 0.02254990231206951,
+      "by_horizon": {
+        "5": 0.0012075199920218438,
+        "25": 0.011998217552900314,
+        "50": 0.05444396939128637
+      },
+      "train_mse": 0.0004053254669997841,
+      "penalty": 0.0
+    },
+    {
+      "step": 60,
+      "val_multihorizon_normalized_mse": 0.001776828698590786,
+      "by_horizon": {
+        "5": 0.00016115782273118384,
+        "25": 0.00116166882799007,
+        "50": 0.004007659445051104
+      },
+      "train_mse": 9.954276902135462e-05,
+      "penalty": 0.0
+    },
+    {
+      "step": 80,
+      "val_multihorizon_normalized_mse": 0.00022591976327627586,
+      "by_horizon": {
+        "5": 4.5665419747820124e-05,
+        "25": 0.00017518277309136465,
+        "50": 0.00045691109698964283
+      },
+      "train_mse": 1.5937866919557564e-05,
+      "penalty": 0.0
+    },
+    {
+      "step": 100,
+      "val_multihorizon_normalized_mse": 0.00017187228058901383,
+      "by_horizon": {
+        "5": 2.759547260211548e-05,
+        "25": 0.00012787909327016678,
+        "50": 0.0003601422758947592
+      },
+      "train_mse": 1.2562945812533144e-05,
+      "penalty": 0.0
+    },
+    {
+      "step": 120,
+      "val_multihorizon_normalized_mse": 0.00013217368147403855,
+      "by_horizon": {
+        "5": 1.736221838655183e-05,
+        "25": 9.736028914630879e-05,
+        "50": 0.00028179853688925505
+      },
+      "train_mse": 9.30868827708764e-06,
+      "penalty": 0.0
+    },
+    {
+      "step": 140,
+      "val_multihorizon_normalized_mse": 0.00010784469160777614,
+      "by_horizon": {
+        "5": 1.1994300848527928e-05,
+        "25": 7.838742749299854e-05,
+        "50": 0.00023315234648180194
+      },
+      "train_mse": 4.519955382420449e-06,
+      "penalty": 0.0
+    },
+    {
+      "step": 160,
+      "val_multihorizon_normalized_mse": 0.00011578564097665851,
+      "by_horizon": {
+        "5": 1.0438768867970794e-05,
+        "25": 7.992778046173044e-05,
+        "50": 0.0002569903736002743
+      },
+      "train_mse": 4.482616532186512e-06,
+      "penalty": 0.0
+    },
+    {
+      "step": 180,
+      "val_multihorizon_normalized_mse": 0.00011816229736420307,
+      "by_horizon": {
+        "5": 9.902958254315308e-06,
+        "25": 8.285854528367054e-05,
+        "50": 0.00026172538855462335
+      },
+      "train_mse": 7.765056579955854e-06,
+      "penalty": 0.0
+    }
+  ],
+  "selection_integrity": "Only train and val files were read; test not accessed."
+}

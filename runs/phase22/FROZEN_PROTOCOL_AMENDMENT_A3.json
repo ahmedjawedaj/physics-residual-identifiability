@@ -1,0 +1,116 @@
+{
+  "arms": {
+    "F": {
+      "draws": 10,
+      "iterations": 180,
+      "k_init": 0.7,
+      "methods": [
+        "M2",
+        "M5"
+      ],
+      "ood": "evaluated on the OOD splits too",
+      "question": "M5 versus M2 over fresh optimiser seeds with M2 also given the Phase 21 learning rate 0.024.",
+      "regimes": [
+        "R1",
+        "R2"
+      ],
+      "seeds": [
+        44,
+        55,
+        66,
+        77,
+        88
+      ],
+      "settings": [
+        {
+          "k_lr_mult": 10.0,
+          "lr": 0.012
+        },
+        {
+          "k_lr_mult": 10.0,
+          "lr": 0.024
+        }
+      ]
+    },
+    "L": {
+      "draws": 10,
+      "iterations": 180,
+      "k_init": [
+        0.3,
+        0.7,
+        1.0,
+        1.5
+      ],
+      "k_lr_mult": [
+        3.0,
+        30.0,
+        100.0
+      ],
+      "methods": [
+        "M2",
+        "M5"
+      ],
+      "note": "multipliers 1 and 10 already exist as arm B and arm K",
+      "question": "Dose response of the fitted-k dependence on k_init against the k learning rate multiplier.",
+      "regimes": [
+        "R1",
+        "R2"
+      ],
+      "seed": 11
+    },
+    "P": {
+      "draws": 10,
+      "iterations": 180,
+      "k_init": [
+        0.3,
+        0.7,
+        1.0,
+        1.5
+      ],
+      "methods": [
+        "M4"
+      ],
+      "penalty": [
+        0.1,
+        1.0
+      ],
+      "question": "Does a larger residual penalty identify k for M4?",
+      "regimes": [
+        "R1",
+        "R2"
+      ],
+      "seed": 11
+    },
+    "Z": {
+      "draws": 10,
+      "iterations": 180,
+      "k_init": [
+        0.3,
+        0.7,
+        1.0,
+        1.5
+      ],
+      "k_lr_mult": 10.0,
+      "methods": [
+        "M2",
+        "M5"
+      ],
+      "question": "Controls R0 and R3 at the tuned optimiser. In R3 the true total linear stiffness is 1.30.",
+      "regimes": [
+        "R0",
+        "R3"
+      ],
+      "seed": 11
+    }
+  },
+  "id": "PHASE22_GAUGE_AMENDMENT_A3",
+  "reason": "The review raised five objections that need new jobs: (i) the M2 slope fell from 0.88 to 0.34 under a k learning rate multiplier of 10, so a dose response over the multiplier is needed to see whether a large enough multiplier makes M2 look identified, (ii) the M4 penalty was tested at 0.01 only while Phase 21 selected larger penalties, (iii) the regimes R0 and R3 were run only at the base optimiser and R3 is the one regime where the all-linear-stiffness-in-k convention can be wrong, (iv) M2 was run at lr 0.012 while Phase 21 selected 0.024 for most cells, and (v) optimiser seeds 22 and 33 are too few and seed 11 motivated A2.",
+  "status": "ALL ARMS BELOW ARE EXPLORATORY. No confirmatory family. Exact sign-flip p values are reported with Holm inside each arm. Arm F adds fresh optimiser seeds and is the only arm meant to support a seed-level statement.",
+  "unchanged": [
+    "base protocol and families",
+    "Amendments A1 and A2 arms",
+    "budget",
+    "data draws"
+  ],
+  "written": "after the 1760 jobs of the base protocol and Amendments A1 and A2 were trained, evaluated and analysed, and after an adversarial review of the report, before any job of arms L, P, Z or F was run"
+}

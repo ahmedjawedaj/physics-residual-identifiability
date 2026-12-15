@@ -1,0 +1,66 @@
+{
+  "ood_energy": {
+    "count": 16,
+    "measured_sha256": "3ca79e72f5c4ec527c547856a4b818d24ceca8d4643ff8961c36322c7f3007a1",
+    "nodes": 6,
+    "noise_std": 0.01,
+    "oracle_sha256": "90ba5caf63af7c346085d36ee5d1963321342ff0d9c10a3ace69d9ef690aef12",
+    "topology": "chain"
+  },
+  "ood_noise": {
+    "count": 16,
+    "measured_sha256": "72bcff1e0053cf7dad10bae9fe1b6b936c64c351da7b7f431c74ff7e28c2f44f",
+    "nodes": 6,
+    "noise_std": 0.06,
+    "oracle_sha256": "fb8d88038c12626f62f0f8ec93bb85f2405637bf948157b65026c8eac6abaac1",
+    "topology": "chain"
+  },
+  "ood_parameters": {
+    "count": 16,
+    "measured_sha256": "e748149278c7cd875109030ac11b2bcd5d497f90add054656456097224080d1b",
+    "nodes": 6,
+    "noise_std": 0.01,
+    "oracle_sha256": "0efb18af16b46f14cb647c87b88fd3b64c40e9b23a84b3ca5cce81430b318342",
+    "topology": "chain"
+  },
+  "ood_size": {
+    "count": 16,
+    "measured_sha256": "cde215cc09d30be867d37bbfe802897f015a53e2e63d9723226ca72b8ab11200",
+    "nodes": 8,
+    "noise_std": 0.01,
+    "oracle_sha256": "d32ca8d7d55a906ba8576aa11b1638e4b8f9f3874db4bf0ad244b8798cd877c9",
+    "topology": "chain"
+  },
+  "ood_topology": {
+    "count": 16,
+    "measured_sha256": "daa73d3171c374388ae246c8e2c7d1633123b987dccd3a7b56bff165782d74a7",
+    "nodes": 8,
+    "noise_std": 0.01,
+    "oracle_sha256": "f6af45e0fa18f4946e50c05a821d5685fc6c2302a818ffe29e7094edf6f85cf1",
+    "topology": "ring"
+  },
+  "test": {
+    "count": 16,
+    "measured_sha256": "8766cf576b740bafdd77ec7b97a1ae2f7e5b9dfdbd1f4c9bd6dcc9958c635e2a",
+    "nodes": 6,
+    "noise_std": 0.01,
+    "oracle_sha256": "365e42a0eebb9f56b553c028d43e7c1c04b145a9021df84e90f9a41954e96a25",
+    "topology": "chain"
+  },
+  "train": {
+    "count": 64,
+    "measured_sha256": "77a29244755c7e6fa9681a68d04ea22382ba32d85e9323857073ed21d52161bc",
+    "nodes": 6,
+    "noise_std": 0.01,
+    "oracle_sha256": "2dfe1527866285dbb9355dc0e5c2b9d1a1973fcae2036d73dc3fb9fe5d5ef8a3",
+    "topology": "chain"
+  },
+  "val": {
+    "count": 16,
+    "measured_sha256": "78b1d66d3cdbacf695754183c7753846c4bb9ae58db9a3128b603c66702aee1c",
+    "nodes": 6,
+    "noise_std": 0.01,
+    "oracle_sha256": "c519bea6e0c41f7eb8d8a431a2bc94865ab8621e1fa0718909cd475a6d056994",
+    "topology": "chain"
+  }
+}

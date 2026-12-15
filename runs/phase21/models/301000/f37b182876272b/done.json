@@ -1,0 +1,23 @@
+{
+  "spec": {
+    "draw": 301000,
+    "regime": "R2",
+    "method": "P25",
+    "seed": 44,
+    "hp": {
+      "lr": 0.012,
+      "penalty": 0.01,
+      "hidden": 16,
+      "iterations": 180,
+      "horizon": 5,
+      "batch": 32
+    }
+  },
+  "job": "f37b182876272b",
+  "best_validation": 2.3352728334202766e-05,
+  "best_step": 160,
+  "fitted_k": 0.7773190140724182,
+  "parameters": 355,
+  "seconds": 5.52,
+  "model_sha256": "a5874832c34a7bb5ba74ce63361c5ecafd122bd5e646e9615fd808f063497130"
+}

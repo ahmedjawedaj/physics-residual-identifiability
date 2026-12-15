@@ -1,0 +1,11 @@
+{
+  "python": "3.13.5",
+  "torch": "2.10.0+cpu",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "pytest": "9.0.2",
+  "matplotlib": "3.10.8",
+  "reportlab": "4.4.9",
+  "hardware": "CPU only",
+  "reviewers": "single assistant with scripted tests; no independent agent"
+}

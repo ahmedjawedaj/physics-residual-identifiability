@@ -1,0 +1,640 @@
+{
+  "source": "LOCAL_SOURCE_EQUATIONS_NOT_OFFICIAL_STUTTGART",
+  "comparison_type": "same_dataset_and_forecast_targets_NOT_equal_information",
+  "conditioning_asymmetry": {
+    "scalar": "four observed noisy outputs plus force history",
+    "structured": "correct relative four-mass physics and known zero initial hidden state; integrates force from time zero"
+  },
+  "dataset_sha256": {
+    "train": "cb6b7a6f61f8676d2ec40a03586acf13f6da0dbe18cccf07621e0ad445b62a27",
+    "val": "730a0b4b4742f9d14eb8128bf06b22b20414b9d4e272679352a6b670869f041d",
+    "test": "07cfcd60cf81b7162863f52b74ee561368441900d12383769c71a84720a3bfc0",
+    "ood": "1c75dd8eb65c1648546414025caeb59118558fcd66a9d4f4e65cef64391b80bc"
+  },
+  "stage5_checkpoint_sha256": {
+    "structured": "48878d99583fae9e696867a3f537132b526e3214485568675c6be3d9936e8541",
+    "hybrid": "f01d1f45198426471a3cdd192551a3260bcc20f6c2622a7dfefdeba7c4d16ddd"
+  },
+  "n_records": 1728,
+  "summary": [
+    {
+      "dataset": "dataset_20261115",
+      "split": "test",
+      "model": "persistence",
+      "rmse_clean": 1.2179437390053254,
+      "rmse_observed": 1.2173923976956038,
+      "rmse_clean_final5": 1.805349334673171,
+      "n_trajectories": 24,
+      "n_windows": 4
+    },
+    {
+      "dataset": "dataset_20261115",
+      "split": "test",
+      "model": "linear",
+      "rmse_clean": 1.0012081732953146,
+      "rmse_observed": 1.0011233850275156,
+      "rmse_clean_final5": 1.6412704678774122,
+      "n_trajectories": 24,
+      "n_windows": 4
+    },
+    {
+      "dataset": "dataset_20261115",
+      "split": "test",
+      "model": "scalar_physics",
+      "rmse_clean": 1.4130011869161232,
+      "rmse_observed": 1.4137268701159782,
+      "rmse_clean_final5": 2.197031244364971,
+      "n_trajectories": 24,
+      "n_windows": 4
+    },
+    {
+      "dataset": "dataset_20261115",
+      "split": "test",
+      "model": "scalar_neural",
+      "rmse_clean": 0.3884287140135027,
+      "rmse_observed": 0.38945368598509605,
+      "rmse_clean_final5": 0.5316094840833601,
+      "n_trajectories": 24,
+      "n_windows": 4
+    },
+    {
+      "dataset": "dataset_20261115",
+      "split": "test",
+      "model": "scalar_hybrid",
+      "rmse_clean": 0.46706266660384216,
+      "rmse_observed": 0.4684461823057003,
+      "rmse_clean_final5": 0.6732626452014129,
+      "n_trajectories": 24,
+      "n_windows": 4
+    },
+    {
+      "dataset": "dataset_20261115",
+      "split": "test",
+      "model": "structured_fit",
+      "rmse_clean": 0.012253353713327846,
+      "rmse_observed": 0.032746542229642496,
+      "rmse_clean_final5": 0.01240620906446841,
+      "n_trajectories": 24,
+      "n_windows": 4
+    },
+    {
+      "dataset": "dataset_20261115",
+      "split": "test",
+      "model": "mechanistic_hybrid",
+      "rmse_clean": 0.06407500767256698,
+      "rmse_observed": 0.0707464073984396,
+      "rmse_clean_final5": 0.06668569634872792,
+      "n_trajectories": 24,
+      "n_windows": 4
+    },
+    {
+      "dataset": "dataset_20261115",
+      "split": "test",
+      "model": "mechanistic_wrong",
+      "rmse_clean": 0.6257248655811541,
+      "rmse_observed": 0.6268812176866219,
+      "rmse_clean_final5": 0.5938522694651508,
+      "n_trajectories": 24,
+      "n_windows": 4
+    },
+    {
+      "dataset": "dataset_20261115",
+      "split": "test",
+      "model": "mechanistic_oracle",
+      "rmse_clean": 3.430326552020006e-05,
+      "rmse_observed": 0.030355441961027595,
+      "rmse_clean_final5": 3.9001922901935885e-05,
+      "n_trajectories": 24,
+      "n_windows": 4
+    },
+    {
+      "dataset": "dataset_20261115",
+      "split": "ood",
+      "model": "persistence",
+      "rmse_clean": 1.7460689099765214,
+      "rmse_observed": 1.7469060274225479,
+      "rmse_clean_final5": 2.507442861390224,
+      "n_trajectories": 24,
+      "n_windows": 4
+    },
+    {
+      "dataset": "dataset_20261115",
+      "split": "ood",
+      "model": "linear",
+      "rmse_clean": 1.5453376744677707,
+      "rmse_observed": 1.5456943732301016,
+      "rmse_clean_final5": 2.5881504332269927,
+      "n_trajectories": 24,
+      "n_windows": 4
+    },
+    {
+      "dataset": "dataset_20261115",
+      "split": "ood",
+      "model": "scalar_physics",
+      "rmse_clean": 1.5130529633495708,
+      "rmse_observed": 1.5135890415430524,
+      "rmse_clean_final5": 2.258350003853044,
+      "n_trajectories": 24,
+      "n_windows": 4
+    },
+    {
+      "dataset": "dataset_20261115",
+      "split": "ood",
+      "model": "scalar_neural",
+      "rmse_clean": 0.5822303312105789,
+      "rmse_observed": 0.5824270679770576,
+      "rmse_clean_final5": 0.8606194206615189,
+      "n_trajectories": 24,
+      "n_windows": 4
+    },
+    {
+      "dataset": "dataset_20261115",
+      "split": "ood",
+      "model": "scalar_hybrid",
+      "rmse_clean": 0.6977382919142158,
+      "rmse_observed": 0.6985712229316284,
+      "rmse_clean_final5": 0.9817690494456459,
+      "n_trajectories": 24,
+      "n_windows": 4
+    },
+    {
+      "dataset": "dataset_20261115",
+      "split": "ood",
+      "model": "structured_fit",
+      "rmse_clean": 0.019889600164347394,
+      "rmse_observed": 0.03622188793727807,
+      "rmse_clean_final5": 0.019323208169222922,
+      "n_trajectories": 24,
+      "n_windows": 4
+    },
+    {
+      "dataset": "dataset_20261115",
+      "split": "ood",
+      "model": "mechanistic_hybrid",
+      "rmse_clean": 0.2521692717724263,
+      "rmse_observed": 0.25375635959529,
+      "rmse_clean_final5": 0.2761525870858685,
+      "n_trajectories": 24,
+      "n_windows": 4
+    },
+    {
+      "dataset": "dataset_20261115",
+      "split": "ood",
+      "model": "mechanistic_wrong",
+      "rmse_clean": 0.7961335212503727,
+      "rmse_observed": 0.797177461414298,
+      "rmse_clean_final5": 0.8979389780569659,
+      "n_trajectories": 24,
+      "n_windows": 4
+    },
+    {
+      "dataset": "dataset_20261115",
+      "split": "ood",
+      "model": "mechanistic_oracle",
+      "rmse_clean": 0.00010325087981818894,
+      "rmse_observed": 0.02991058195358511,
+      "rmse_clean_final5": 0.00011610147660709266,
+      "n_trajectories": 24,
+      "n_windows": 4
+    }
+  ],
+  "prediction_hashes": [
+    {
+      "split": "test",
+      "start": 16,
+      "model": "persistence",
+      "prediction_hash": "b82886a8c13a1bdd0bc845e4a02a2b0191284abb3be7dfbe4ce3330c3048aae4"
+    },
+    {
+      "split": "test",
+      "start": 16,
+      "model": "linear",
+      "prediction_hash": "b69d48f77e722cf4360580af2279d66ee03a984dcc54b937c8b2bda3dc58f8e1"
+    },
+    {
+      "split": "test",
+      "start": 16,
+      "model": "scalar_physics",
+      "prediction_hash": "2ab499f58c7dc8aefdd6c0ea8916b52c17c0ed3c14408139fd377a198a79b23c"
+    },
+    {
+      "split": "test",
+      "start": 16,
+      "model": "scalar_neural",
+      "prediction_hash": "84bb7c6a451b5982a3fe9f69ff49a781c97331154662bdb4d242d81d1ef33647"
+    },
+    {
+      "split": "test",
+      "start": 16,
+      "model": "scalar_hybrid",
+      "prediction_hash": "edd94c9216a7f54a2d66cce0ba12adaa3f170708abe21e18a6f4a09c71b9ad09"
+    },
+    {
+      "split": "test",
+      "start": 16,
+      "model": "structured_fit",
+      "prediction_hash": "e5d1cc0cec6ba693fc74ef77dcc07f272eb9a57c2bd60593f2c8eadc8e9ccf10"
+    },
+    {
+      "split": "test",
+      "start": 16,
+      "model": "mechanistic_hybrid",
+      "prediction_hash": "afc4cc4db65feba956b46875e71873bdf66e5aa65e650605802332ce2a1160ad"
+    },
+    {
+      "split": "test",
+      "start": 16,
+      "model": "mechanistic_wrong",
+      "prediction_hash": "14c570fd3dd17c0c55016b641dfa3df4da36375aa923b70dce55e3c984f37ed7"
+    },
+    {
+      "split": "test",
+      "start": 16,
+      "model": "mechanistic_oracle",
+      "prediction_hash": "53c98cbdd3c94d4f5aa03b95f372aae0d61e76b6b7d5a768df8eb619f763e227"
+    },
+    {
+      "split": "test",
+      "start": 57,
+      "model": "persistence",
+      "prediction_hash": "4beafc3d3d16d8d6e982560485c8a38a86fda95c124a1bc709b5c47139491010"
+    },
+    {
+      "split": "test",
+      "start": 57,
+      "model": "linear",
+      "prediction_hash": "273a39684a64893c2c841541499bd1580c014f3076a9a5d1a1d382281ad6a066"
+    },
+    {
+      "split": "test",
+      "start": 57,
+      "model": "scalar_physics",
+      "prediction_hash": "433536cbc0cdd12e3ae9d80fa1f8db3dee7e878f6832af595983500ccc8e6a0d"
+    },
+    {
+      "split": "test",
+      "start": 57,
+      "model": "scalar_neural",
+      "prediction_hash": "0f6044c6900c5a499ea8b971693076a253a88c3dedf9aadaa5a4006661a776f1"
+    },
+    {
+      "split": "test",
+      "start": 57,
+      "model": "scalar_hybrid",
+      "prediction_hash": "6f7218e3db81c170372058db46dc26a555138f94072ff12e86f25b73e5a1e5bf"
+    },
+    {
+      "split": "test",
+      "start": 57,
+      "model": "structured_fit",
+      "prediction_hash": "012bd79d3287e1e47abd3a37aa3f7e91ddfe41f668d7231348e15b450e11c3c2"
+    },
+    {
+      "split": "test",
+      "start": 57,
+      "model": "mechanistic_hybrid",
+      "prediction_hash": "0dd767dbb4e0997d599bd3acdf49dacea6957adcc41ddbeddb578a3682e9745b"
+    },
+    {
+      "split": "test",
+      "start": 57,
+      "model": "mechanistic_wrong",
+      "prediction_hash": "a8fddf3e9d1d18195cab696989268f0dda811ee8b38c9e3294a3eed8957f063f"
+    },
+    {
+      "split": "test",
+      "start": 57,
+      "model": "mechanistic_oracle",
+      "prediction_hash": "1cac354bb86e08bd408e412639034dd714d6dff8a2c8356958479084ea7751ad"
+    },
+    {
+      "split": "test",
+      "start": 98,
+      "model": "persistence",
+      "prediction_hash": "899bf177f6c28271da83f41eb9356d8f30611ed6174b808071899a54bfc57025"
+    },
+    {
+      "split": "test",
+      "start": 98,
+      "model": "linear",
+      "prediction_hash": "34a75f71b8c1ad991c5308141ec35866a29f298fdbec6158998f86b2acf9d812"
+    },
+    {
+      "split": "test",
+      "start": 98,
+      "model": "scalar_physics",
+      "prediction_hash": "8f170ac08ec080d85816a880526439362e6c011c4ccfe2784a076d6100237f67"
+    },
+    {
+      "split": "test",
+      "start": 98,
+      "model": "scalar_neural",
+      "prediction_hash": "b4f2f2c6fdb94f34b9acc7cbd31466e50e98a526929d00cbde3129167fd442fd"
+    },
+    {
+      "split": "test",
+      "start": 98,
+      "model": "scalar_hybrid",
+      "prediction_hash": "d20ba235d636ce47cfab79fbe25c55459b2ed48c4f7481279186c5e07721c79b"
+    },
+    {
+      "split": "test",
+      "start": 98,
+      "model": "structured_fit",
+      "prediction_hash": "9b60192bb869be10170889c5a7e6a2fd8aebf61e3dbad67ed2a5bc941fdddbc8"
+    },
+    {
+      "split": "test",
+      "start": 98,
+      "model": "mechanistic_hybrid",
+      "prediction_hash": "0de5d0ab8b5eeee3ec3b83a1066445638daf51bbbf8d28449af39927bdef010a"
+    },
+    {
+      "split": "test",
+      "start": 98,
+      "model": "mechanistic_wrong",
+      "prediction_hash": "275272a444a84bb4c16cfd9dee9bd4e4bdb1c7a743db002ba98f8fffa13d2634"
+    },
+    {
+      "split": "test",
+      "start": 98,
+      "model": "mechanistic_oracle",
+      "prediction_hash": "d9de211afb09b10796c90f63a911ec7df95038e1dc6d175b278346ca51ada2d4"
+    },
+    {
+      "split": "test",
+      "start": 139,
+      "model": "persistence",
+      "prediction_hash": "02e0dc92e1e12525f57f943a30d5115c8d7231e0f4f1246502a6406675393b94"
+    },
+    {
+      "split": "test",
+      "start": 139,
+      "model": "linear",
+      "prediction_hash": "b954e5509af6880f9287188ffac641b3e5ebb19da71ba79573988567bd20a72b"
+    },
+    {
+      "split": "test",
+      "start": 139,
+      "model": "scalar_physics",
+      "prediction_hash": "c8ce21d7b599d516afc8737ef6a77e54eb692247db619ad76cdc6e2f2fcc061d"
+    },
+    {
+      "split": "test",
+      "start": 139,
+      "model": "scalar_neural",
+      "prediction_hash": "6d51a61bf4057256da565aa8a711f618b00ccd3a228259d45efd53d53e200d1b"
+    },
+    {
+      "split": "test",
+      "start": 139,
+      "model": "scalar_hybrid",
+      "prediction_hash": "8779b7b15000bbfc6b9307cdbcec55a3ae55de067c1a3be4555a269623d85b1f"
+    },
+    {
+      "split": "test",
+      "start": 139,
+      "model": "structured_fit",
+      "prediction_hash": "780609d52c965391b71426405617aa0f352e4535fd69b70cacac1f2786262b71"
+    },
+    {
+      "split": "test",
+      "start": 139,
+      "model": "mechanistic_hybrid",
+      "prediction_hash": "a47debba93a6842180c7aa8962b6a9c8c7db312056acef58b2b22ee75087603a"
+    },
+    {
+      "split": "test",
+      "start": 139,
+      "model": "mechanistic_wrong",
+      "prediction_hash": "324ef54ce91b131572efdb44297188cbbc37c22ca439f2ff67c7a1f7658b4806"
+    },
+    {
+      "split": "test",
+      "start": 139,
+      "model": "mechanistic_oracle",
+      "prediction_hash": "359f71003b2479a6324292825ba9a5eadb0b43a5da2fb15b242e43a7de8ae9af"
+    },
+    {
+      "split": "ood",
+      "start": 16,
+      "model": "persistence",
+      "prediction_hash": "c0125f4a6128f153715616678a4e776d7b8c63929caa3a91a32e70456b2bd7b5"
+    },
+    {
+      "split": "ood",
+      "start": 16,
+      "model": "linear",
+      "prediction_hash": "71349c91f1b87a1824feeb6f2e418a02830d859c17884e6e540d9b057eac78d3"
+    },
+    {
+      "split": "ood",
+      "start": 16,
+      "model": "scalar_physics",
+      "prediction_hash": "ac9315334c135cd75adb6293548a609faaf24815b275dcd2f1d2ea5d7976f299"
+    },
+    {
+      "split": "ood",
+      "start": 16,
+      "model": "scalar_neural",
+      "prediction_hash": "f17ee681ac72ba9ab608f98f7c1b6b698f345a83628d860c585eaba41c8c295e"
+    },
+    {
+      "split": "ood",
+      "start": 16,
+      "model": "scalar_hybrid",
+      "prediction_hash": "764508cadebe86ac75251160b92dab4dd095353217d19e3eaa069d13b8848758"
+    },
+    {
+      "split": "ood",
+      "start": 16,
+      "model": "structured_fit",
+      "prediction_hash": "e75b02387a3c3a553f9529f180165a7d53b1796131db5c6c2a41deb99920e468"
+    },
+    {
+      "split": "ood",
+      "start": 16,
+      "model": "mechanistic_hybrid",
+      "prediction_hash": "5a016f52d45f3fa96b41f48ccd8a526530528b43c6b7e0b94586b11492deae2c"
+    },
+    {
+      "split": "ood",
+      "start": 16,
+      "model": "mechanistic_wrong",
+      "prediction_hash": "8f9a910e52cb94bb75a17d7f466a38dff30c7041e36989a816e5822e93d39e25"
+    },
+    {
+      "split": "ood",
+      "start": 16,
+      "model": "mechanistic_oracle",
+      "prediction_hash": "bed1f60ba16264e57f41988cf504bf89def004b6d47349bb35eb3d89f3683481"
+    },
+    {
+      "split": "ood",
+      "start": 57,
+      "model": "persistence",
+      "prediction_hash": "259492bf78438d8abc002d3e0bd9d44fe6feafaeb1a5a15f781b04f6f117d10f"
+    },
+    {
+      "split": "ood",
+      "start": 57,
+      "model": "linear",
+      "prediction_hash": "13ef1aaa7e3fb0dae99b704bc9d2df1eeccab99ad9f5ffa8d2774a9dbccf737d"
+    },
+    {
+      "split": "ood",
+      "start": 57,
+      "model": "scalar_physics",
+      "prediction_hash": "a48eb1fd32e090ec23ee5045a407ae0fc825da17eb2981555153e75f4f617f1a"
+    },
+    {
+      "split": "ood",
+      "start": 57,
+      "model": "scalar_neural",
+      "prediction_hash": "978726dedadec44d91c587466732778aa4909c679adaa14b86bfcaf446bb377c"
+    },
+    {
+      "split": "ood",
+      "start": 57,
+      "model": "scalar_hybrid",
+      "prediction_hash": "05fee4e7ff0399086f201a0ff7a7a15e5e1c5ed3dc56e2a15bb992d7aca4e0b1"
+    },
+    {
+      "split": "ood",
+      "start": 57,
+      "model": "structured_fit",
+      "prediction_hash": "947426f8b45c84440ff4f4db33bb5e26514b007ad601b019b5b82f6e0c9ac0db"
+    },
+    {
+      "split": "ood",
+      "start": 57,
+      "model": "mechanistic_hybrid",
+      "prediction_hash": "d4388883ae616543d275dcdddc81ee5e84b067f7ecc17361e4d7ab529ee67882"
+    },
+    {
+      "split": "ood",
+      "start": 57,
+      "model": "mechanistic_wrong",
+      "prediction_hash": "ded76a9b2ff5e057cfa0d5981689d918b016f42aee99c60ddeac9cc8d6708cbb"
+    },
+    {
+      "split": "ood",
+      "start": 57,
+      "model": "mechanistic_oracle",
+      "prediction_hash": "5d691027c10e8fd9c4dd07c684909ca7e66a550fdb608d568a36d00362540f0c"
+    },
+    {
+      "split": "ood",
+      "start": 98,
+      "model": "persistence",
+      "prediction_hash": "d31f4a878e29b501f730c18c095986d02dcda5da8327db76d1ecd892e79edd36"
+    },
+    {
+      "split": "ood",
+      "start": 98,
+      "model": "linear",
+      "prediction_hash": "cc549ef78748c53a18ca8b1a136d84e5c65db6f52b67438fba592593db838a51"
+    },
+    {
+      "split": "ood",
+      "start": 98,
+      "model": "scalar_physics",
+      "prediction_hash": "62f2e95a9b2e08ae85a44c807219484ff0113a53aceab18aa5358eb29393e803"
+    },
+    {
+      "split": "ood",
+      "start": 98,
+      "model": "scalar_neural",
+      "prediction_hash": "fb550bedb69ced5c89570901a9f7123489a7041a7dd9769ff33349e26dd6996f"
+    },
+    {
+      "split": "ood",
+      "start": 98,
+      "model": "scalar_hybrid",
+      "prediction_hash": "db0bb7db1a21cee67cbd799905fff3fdf79bad74842da9df35378741e55bf503"
+    },
+    {
+      "split": "ood",
+      "start": 98,
+      "model": "structured_fit",
+      "prediction_hash": "77eb6167deb14099f27e6b82ea95c8b44bbefe0774fd4a9c48bb7cadd128d92b"
+    },
+    {
+      "split": "ood",
+      "start": 98,
+      "model": "mechanistic_hybrid",
+      "prediction_hash": "0956552d012caaa8aefbff4b285cbf2dcc6590e7cce491ab52cdb486c3c36872"
+    },
+    {
+      "split": "ood",
+      "start": 98,
+      "model": "mechanistic_wrong",
+      "prediction_hash": "b8d82f520a2501d71ffd8385f8c2100b513d21e2447d72da83fed0114081bb73"
+    },
+    {
+      "split": "ood",
+      "start": 98,
+      "model": "mechanistic_oracle",
+      "prediction_hash": "c94b8043385f63dcec6307367184de7102468697c8db3df67eebebb0a30bbf82"
+    },
+    {
+      "split": "ood",
+      "start": 139,
+      "model": "persistence",
+      "prediction_hash": "827f9d134e9fbfc3f0c6288e7896a0e6326d951081fdacb2fa60a7588be1302d"
+    },
+    {
+      "split": "ood",
+      "start": 139,
+      "model": "linear",
+      "prediction_hash": "f16ee0c57ec5e477a0dca6494f1060e8d74dc9980aeb285ebbd3190546d6078a"
+    },
+    {
+      "split": "ood",
+      "start": 139,
+      "model": "scalar_physics",
+      "prediction_hash": "8ef0b0f068fcd9752f9b695f827eadd018515a1e26d0a141397896ba4185deeb"
+    },
+    {
+      "split": "ood",
+      "start": 139,
+      "model": "scalar_neural",
+      "prediction_hash": "9dfb7150d242f09aeb9c6ee2246d6258105dd95a26c3b74801ddfa39b46b1d01"
+    },
+    {
+      "split": "ood",
+      "start": 139,
+      "model": "scalar_hybrid",
+      "prediction_hash": "c5b5ecccc11d9d041617b0702f61d4977df73099688ccf2f2953717ce3610ff7"
+    },
+    {
+      "split": "ood",
+      "start": 139,
+      "model": "structured_fit",
+      "prediction_hash": "1d3751c337ac094ba4ecba25329c2fb218515286056943284a94a30e050d1315"
+    },
+    {
+      "split": "ood",
+      "start": 139,
+      "model": "mechanistic_hybrid",
+      "prediction_hash": "d3e308b8e9c642e44b8cad6e0f9d053a98c922ada78a86c5b8dbb96b5854362c"
+    },
+    {
+      "split": "ood",
+      "start": 139,
+      "model": "mechanistic_wrong",
+      "prediction_hash": "aebd208640b4be25a5339bf155bff89c9a433b46923698bcf14c63a1f4710f0b"
+    },
+    {
+      "split": "ood",
+      "start": 139,
+      "model": "mechanistic_oracle",
+      "prediction_hash": "703244755d719512a3049070f777327e92750b519a6a587596569e026c4c73c2"
+    }
+  ],
+  "notes": [
+    "Previously trained mechanistic controls reused without tuning on these test windows",
+    "Scalar controls trained only on matching train/val splits",
+    "Only two physical dataset draws; not formal cross-domain inference"
+  ]
+}

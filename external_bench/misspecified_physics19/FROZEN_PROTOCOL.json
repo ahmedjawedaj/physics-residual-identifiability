@@ -1,0 +1,41 @@
+{
+  "claim_limits": "Synthetic, noise-free, fully observed. The wrong form is one specific omission (cubic term). No external data, physical measurement or independent reproduction.",
+  "coefficient_clip": [
+    0.0,
+    3.0
+  ],
+  "comparators": [
+    "M2 (mean of optimizer seeds 11 and 23)",
+    "shared_correct_form (Phase 18)"
+  ],
+  "draws": [
+    281400,
+    281401,
+    281402,
+    281403,
+    281404,
+    281405,
+    281406,
+    281407,
+    281408,
+    281409
+  ],
+  "forecast": 50,
+  "id": "MISSPEC_PHYSICS19_V1",
+  "inputs": "external_bench/shared_physics18 (frozen Phase 18 draws, checkpoints and records, read only)",
+  "method": "misspecified_linear_k_c_only",
+  "no_retraining": true,
+  "origin": 20,
+  "primary": "ordinary_test_draw_mean_step50_position_RMSE_misspecified_minus_M2",
+  "ridge_grid": [
+    0.0,
+    1e-05,
+    0.001,
+    0.1
+  ],
+  "secondary": [
+    "same for ood_parameters, ood_size, ood_topology",
+    "misspecified minus shared_correct_form on every split"
+  ],
+  "test": "exact two-sided sign-flip over the 10 draw-level differences"
+}

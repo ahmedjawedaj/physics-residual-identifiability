@@ -1,0 +1,9 @@
+{
+  "observed_sha": "7df2dffbe165e8e9792495f6cc19f30f620b7ba850cc0617b2fbfff4a84f0784",
+  "model": "oracle_coefficients",
+  "fit_diagnostics": {
+    "initial_fit_loss": 0.06701306253671646,
+    "final_fit_loss": 0.0009630263666622341
+  },
+  "prediction_sha": "a5484463fcfbb17e7c90b74988b6efb7b8a0eb86e520a6ccde049da97b1dc947"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "PHASE13_EXPLORATORY_ANCHOR_SIZE_V1",
+  "datasets": [
+    1401,
+    1402,
+    1403,
+    1404,
+    1405
+  ],
+  "seeds": [
+    11,
+    23
+  ],
+  "sizes": [
+    128,
+    512,
+    1024
+  ],
+  "updates": 160,
+  "label": "POST_HOC_EXPLORATORY_ANCHOR_SIZE_SENSITIVITY_NOT_CONFIRMATORY"
+}

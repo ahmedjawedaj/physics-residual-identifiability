@@ -1,0 +1,118 @@
+{
+  "rows": [
+    {
+      "dataset_seed": 1001,
+      "train_seed": 11,
+      "model": "M0",
+      "pos_rmse": 4.0601546061225235e-05,
+      "k": 0.09999966621398926
+    },
+    {
+      "dataset_seed": 1001,
+      "train_seed": 11,
+      "model": "M1",
+      "pos_rmse": 0.00017509351891931146,
+      "k": null
+    },
+    {
+      "dataset_seed": 1001,
+      "train_seed": 11,
+      "model": "M2",
+      "pos_rmse": 5.537465403904207e-05,
+      "k": 0.07145135849714279
+    },
+    {
+      "dataset_seed": 1001,
+      "train_seed": 22,
+      "model": "M0",
+      "pos_rmse": 4.0546270611230284e-05,
+      "k": 0.09999986737966537
+    },
+    {
+      "dataset_seed": 1001,
+      "train_seed": 22,
+      "model": "M1",
+      "pos_rmse": 0.00014021950482856482,
+      "k": null
+    },
+    {
+      "dataset_seed": 1001,
+      "train_seed": 22,
+      "model": "M2",
+      "pos_rmse": 5.0530357839306816e-05,
+      "k": 0.07143712788820267
+    },
+    {
+      "dataset_seed": 1002,
+      "train_seed": 11,
+      "model": "M0",
+      "pos_rmse": 3.626793113653548e-05,
+      "k": 0.09999875724315643
+    },
+    {
+      "dataset_seed": 1002,
+      "train_seed": 11,
+      "model": "M1",
+      "pos_rmse": 0.0001317775750067085,
+      "k": null
+    },
+    {
+      "dataset_seed": 1002,
+      "train_seed": 11,
+      "model": "M2",
+      "pos_rmse": 6.113700510468334e-05,
+      "k": 0.07141561806201935
+    },
+    {
+      "dataset_seed": 1002,
+      "train_seed": 22,
+      "model": "M0",
+      "pos_rmse": 3.595863381633535e-05,
+      "k": 0.10000013560056686
+    },
+    {
+      "dataset_seed": 1002,
+      "train_seed": 22,
+      "model": "M1",
+      "pos_rmse": 0.0001120073429774493,
+      "k": null
+    },
+    {
+      "dataset_seed": 1002,
+      "train_seed": 22,
+      "model": "M2",
+      "pos_rmse": 3.7447785871336237e-05,
+      "k": 0.07143887132406235
+    }
+  ],
+  "summary": [
+    {
+      "model": "M0",
+      "n_runs": 4,
+      "data_seeds": 2,
+      "train_seeds_per_data": 2,
+      "position_rmse_mean": 3.834359540633159e-05,
+      "position_rmse_std": 2.578535964772501e-06,
+      "fitted_k_mean": 0.09999960660934448
+    },
+    {
+      "model": "M1",
+      "n_runs": 4,
+      "data_seeds": 2,
+      "train_seeds_per_data": 2,
+      "position_rmse_mean": 0.00013977448543300852,
+      "position_rmse_std": 2.634765609551506e-05,
+      "fitted_k_mean": null
+    },
+    {
+      "model": "M2",
+      "n_runs": 4,
+      "data_seeds": 2,
+      "train_seeds_per_data": 2,
+      "position_rmse_mean": 5.1122450713592116e-05,
+      "position_rmse_std": 1.009487601530104e-05,
+      "fitted_k_mean": 0.07143574394285679
+    }
+  ],
+  "note": "Exploratory only: 2 independent datasets x 2 optimizer seeds; no inference about population uncertainty"
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "variant": "M0",
+    "seed": 2026,
+    "test_pos_rmse": 0.024889647960662842,
+    "test_vel_rmse": 0.07640741765499115,
+    "k_fit": 0.09058684855699539,
+    "c_fit": null,
+    "saved_checkpoint": "external_bench/damped_fixture/checkpoints/M0.pt"
+  },
+  {
+    "variant": "M1",
+    "seed": 2026,
+    "test_pos_rmse": 0.0002369197754887864,
+    "test_vel_rmse": 0.0007926393882371485,
+    "k_fit": null,
+    "c_fit": null,
+    "saved_checkpoint": "external_bench/damped_fixture/checkpoints/M1.pt"
+  },
+  {
+    "variant": "M2",
+    "seed": 2026,
+    "test_pos_rmse": 0.00015815102960914373,
+    "test_vel_rmse": 0.00040755668305791914,
+    "k_fit": 0.07047196477651596,
+    "c_fit": null,
+    "saved_checkpoint": "external_bench/damped_fixture/checkpoints/M2.pt"
+  },
+  {
+    "variant": "O1",
+    "seed": 2026,
+    "test_pos_rmse": 5.349212369765155e-05,
+    "test_vel_rmse": 1.2981569852854591e-05,
+    "k_fit": 0.10003072768449783,
+    "c_fit": 0.18010379374027252,
+    "saved_checkpoint": "external_bench/damped_fixture/checkpoints/O1.pt"
+  },
+  {
+    "variant": "M0",
+    "seed": 11,
+    "test_pos_rmse": 0.02484055794775486,
+    "test_vel_rmse": 0.07622893899679184,
+    "k_fit": 0.09179739654064178,
+    "c_fit": null,
+    "saved_checkpoint": "external_bench/damped_fixture/replicates/seed_11/M0.pt"
+  },
+  {
+    "variant": "M1",
+    "seed": 11,
+    "test_pos_rmse": 0.00013747444609180093,
+    "test_vel_rmse": 0.00039617554284632206,
+    "k_fit": null,
+    "c_fit": null,
+    "saved_checkpoint": "external_bench/damped_fixture/replicates/seed_11/M1.pt"
+  },
+  {
+    "variant": "M2",
+    "seed": 11,
+    "test_pos_rmse": 0.00022112872102297843,
+    "test_vel_rmse": 0.0006024303729645908,
+    "k_fit": 0.07036129385232925,
+    "c_fit": null,
+    "saved_checkpoint": "external_bench/damped_fixture/replicates/seed_11/M2.pt"
+  },
+  {
+    "variant": "O1",
+    "seed": 11,
+    "test_pos_rmse": 5.349333878257312e-05,
+    "test_vel_rmse": 1.298949518968584e-05,
+    "k_fit": 0.1000305712223053,
+    "c_fit": 0.18010401725769043,
+    "saved_checkpoint": "external_bench/damped_fixture/replicates/seed_11/O1.pt"
+  },
+  {
+    "variant": "M0",
+    "seed": 22,
+    "test_pos_rmse": 0.02477181889116764,
+    "test_vel_rmse": 0.07597871869802475,
+    "k_fit": 0.09361791610717773,
+    "c_fit": null,
+    "saved_checkpoint": "external_bench/damped_fixture/replicates/seed_22/M0.pt"
+  },
+  {
+    "variant": "M1",
+    "seed": 22,
+    "test_pos_rmse": 0.00012617096945177764,
+    "test_vel_rmse": 0.00033293463638983667,
+    "k_fit": null,
+    "c_fit": null,
+    "saved_checkpoint": "external_bench/damped_fixture/replicates/seed_22/M1.pt"
+  },
+  {
+    "variant": "M2",
+    "seed": 22,
+    "test_pos_rmse": 0.00021552355610765517,
+    "test_vel_rmse": 0.0005654098931699991,
+    "k_fit": 0.07024262100458145,
+    "c_fit": null,
+    "saved_checkpoint": "external_bench/damped_fixture/replicates/seed_22/M2.pt"
+  },
+  {
+    "variant": "O1",
+    "seed": 22,
+    "test_pos_rmse": 5.356818292057142e-05,
+    "test_vel_rmse": 1.2859481103077997e-05,
+    "k_fit": 0.10003075003623962,
+    "c_fit": 0.180104598402977,
+    "saved_checkpoint": "external_bench/damped_fixture/replicates/seed_22/O1.pt"
+  }
+]

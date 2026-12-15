@@ -1,0 +1,214 @@
+{
+  "source": "NEW_SYNTHETIC_HIDDEN_STATE_SHIFT_NOT_OFFICIAL_STUTTGART",
+  "not_for_model_selection": true,
+  "zero_state_coefficient_oracle_is_NOT_a_full_state_oracle": true,
+  "true_x0_reference_RMSE": {
+    "test": 3.884260672713878e-05,
+    "ood": 9.872252511603482e-05
+  },
+  "splits": {
+    "test": {
+      "seed": 20261201,
+      "size": 24,
+      "x0_uniform": [
+        -0.25,
+        0.25
+      ],
+      "input_amplitude": 1.5,
+      "sha256": "0b8fb5cdc3d0fd2f9a3cd314a39be2b3ee83ba6d8b786c4061a4eb97b1fb01b7"
+    },
+    "ood": {
+      "seed": 20261202,
+      "size": 24,
+      "x0_uniform": [
+        -0.25,
+        0.25
+      ],
+      "input_amplitude": 3.0,
+      "sha256": "fca5e26795bd6acf277b89c5ed1dbb249d3a12ddbdcea75f90b84687da949e77"
+    }
+  },
+  "summary": [
+    {
+      "dataset": "latent_initial_state_shift",
+      "split": "test",
+      "model": "persistence",
+      "rmse_clean": 1.456796797324756,
+      "rmse_observed": 1.4568809550828603,
+      "rmse_clean_final5": 2.1210777666626512,
+      "n_trajectories": 24,
+      "n_windows": 4
+    },
+    {
+      "dataset": "latent_initial_state_shift",
+      "split": "test",
+      "model": "linear",
+      "rmse_clean": 0.9019600292737191,
+      "rmse_observed": 0.902603475671498,
+      "rmse_clean_final5": 1.4764760866462372,
+      "n_trajectories": 24,
+      "n_windows": 4
+    },
+    {
+      "dataset": "latent_initial_state_shift",
+      "split": "test",
+      "model": "scalar_physics",
+      "rmse_clean": 0.571880525630245,
+      "rmse_observed": 0.573196778157042,
+      "rmse_clean_final5": 0.8504836413211943,
+      "n_trajectories": 24,
+      "n_windows": 4
+    },
+    {
+      "dataset": "latent_initial_state_shift",
+      "split": "test",
+      "model": "scalar_neural",
+      "rmse_clean": 0.3883880137196043,
+      "rmse_observed": 0.39006638828429235,
+      "rmse_clean_final5": 0.5443033432545449,
+      "n_trajectories": 24,
+      "n_windows": 4
+    },
+    {
+      "dataset": "latent_initial_state_shift",
+      "split": "test",
+      "model": "scalar_hybrid",
+      "rmse_clean": 0.34043668695130674,
+      "rmse_observed": 0.342394647162492,
+      "rmse_clean_final5": 0.4675876995330162,
+      "n_trajectories": 24,
+      "n_windows": 4
+    },
+    {
+      "dataset": "latent_initial_state_shift",
+      "split": "test",
+      "model": "structured_fit",
+      "rmse_clean": 0.13990344684456946,
+      "rmse_observed": 0.14235584543664376,
+      "rmse_clean_final5": 0.13819303284278853,
+      "n_trajectories": 24,
+      "n_windows": 4
+    },
+    {
+      "dataset": "latent_initial_state_shift",
+      "split": "test",
+      "model": "mechanistic_hybrid",
+      "rmse_clean": 0.15200839807485814,
+      "rmse_observed": 0.15427874328864982,
+      "rmse_clean_final5": 0.15475530419696568,
+      "n_trajectories": 24,
+      "n_windows": 4
+    },
+    {
+      "dataset": "latent_initial_state_shift",
+      "split": "test",
+      "model": "mechanistic_wrong",
+      "rmse_clean": 0.7385060114294916,
+      "rmse_observed": 0.7383172869365963,
+      "rmse_clean_final5": 0.8802083323842155,
+      "n_trajectories": 24,
+      "n_windows": 4
+    },
+    {
+      "dataset": "latent_initial_state_shift",
+      "split": "test",
+      "model": "mechanistic_oracle",
+      "rmse_clean": 0.13894348552931743,
+      "rmse_observed": 0.14145030355523627,
+      "rmse_clean_final5": 0.13692868224940144,
+      "n_trajectories": 24,
+      "n_windows": 4
+    },
+    {
+      "dataset": "latent_initial_state_shift",
+      "split": "ood",
+      "model": "persistence",
+      "rmse_clean": 2.2442568526599582,
+      "rmse_observed": 2.244463408014699,
+      "rmse_clean_final5": 3.3219460047311697,
+      "n_trajectories": 24,
+      "n_windows": 4
+    },
+    {
+      "dataset": "latent_initial_state_shift",
+      "split": "ood",
+      "model": "linear",
+      "rmse_clean": 1.922407515671405,
+      "rmse_observed": 1.9226282505108243,
+      "rmse_clean_final5": 3.0982073193954234,
+      "n_trajectories": 24,
+      "n_windows": 4
+    },
+    {
+      "dataset": "latent_initial_state_shift",
+      "split": "ood",
+      "model": "scalar_physics",
+      "rmse_clean": 0.8989387335060869,
+      "rmse_observed": 0.898882571937912,
+      "rmse_clean_final5": 1.2922463727357067,
+      "n_trajectories": 24,
+      "n_windows": 4
+    },
+    {
+      "dataset": "latent_initial_state_shift",
+      "split": "ood",
+      "model": "scalar_neural",
+      "rmse_clean": 0.5980172983467323,
+      "rmse_observed": 0.599126694374442,
+      "rmse_clean_final5": 0.8501199319701992,
+      "n_trajectories": 24,
+      "n_windows": 4
+    },
+    {
+      "dataset": "latent_initial_state_shift",
+      "split": "ood",
+      "model": "scalar_hybrid",
+      "rmse_clean": 0.5438133307762856,
+      "rmse_observed": 0.5442288496694314,
+      "rmse_clean_final5": 0.7477862617933894,
+      "n_trajectories": 24,
+      "n_windows": 4
+    },
+    {
+      "dataset": "latent_initial_state_shift",
+      "split": "ood",
+      "model": "structured_fit",
+      "rmse_clean": 0.16569477712038774,
+      "rmse_observed": 0.16842906926418075,
+      "rmse_clean_final5": 0.14550369921961623,
+      "n_trajectories": 24,
+      "n_windows": 4
+    },
+    {
+      "dataset": "latent_initial_state_shift",
+      "split": "ood",
+      "model": "mechanistic_hybrid",
+      "rmse_clean": 0.2643117326696836,
+      "rmse_observed": 0.26590849815081935,
+      "rmse_clean_final5": 0.2661077424552364,
+      "n_trajectories": 24,
+      "n_windows": 4
+    },
+    {
+      "dataset": "latent_initial_state_shift",
+      "split": "ood",
+      "model": "mechanistic_wrong",
+      "rmse_clean": 1.0263968955241047,
+      "rmse_observed": 1.026290063266852,
+      "rmse_clean_final5": 1.1795939964451456,
+      "n_trajectories": 24,
+      "n_windows": 4
+    },
+    {
+      "dataset": "latent_initial_state_shift",
+      "split": "ood",
+      "model": "mechanistic_oracle",
+      "rmse_clean": 0.16369578785490926,
+      "rmse_observed": 0.1665822184057132,
+      "rmse_clean_final5": 0.14233540700372538,
+      "n_trajectories": 24,
+      "n_windows": 4
+    }
+  ],
+  "hypothesis": "Structured physical baseline can fail when a privileged known-zero initial state assumption is violated."
+}

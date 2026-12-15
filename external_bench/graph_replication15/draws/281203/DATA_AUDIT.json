@@ -1,0 +1,73 @@
+{
+  "cross_solver_checks": [
+    {
+      "index": 0,
+      "max_abs_error": 1.3724342967647019e-08,
+      "split": "train"
+    },
+    {
+      "index": 5,
+      "max_abs_error": 5.786957379960711e-08,
+      "split": "train"
+    },
+    {
+      "index": 0,
+      "max_abs_error": 4.3705635777158136e-08,
+      "split": "val"
+    },
+    {
+      "index": 5,
+      "max_abs_error": 3.159921227458007e-08,
+      "split": "val"
+    },
+    {
+      "index": 0,
+      "max_abs_error": 3.3266794652320186e-08,
+      "split": "test"
+    },
+    {
+      "index": 5,
+      "max_abs_error": 2.9887345820434064e-08,
+      "split": "test"
+    },
+    {
+      "index": 0,
+      "max_abs_error": 3.103560988759746e-08,
+      "split": "ood_parameters"
+    },
+    {
+      "index": 5,
+      "max_abs_error": 5.3179650238988074e-08,
+      "split": "ood_parameters"
+    },
+    {
+      "index": 0,
+      "max_abs_error": 4.357932381626739e-08,
+      "split": "ood_size"
+    },
+    {
+      "index": 5,
+      "max_abs_error": 4.103957129686364e-08,
+      "split": "ood_size"
+    },
+    {
+      "index": 0,
+      "max_abs_error": 2.9999871919983434e-08,
+      "split": "ood_topology"
+    },
+    {
+      "index": 5,
+      "max_abs_error": 2.381828789754792e-08,
+      "split": "ood_topology"
+    }
+  ],
+  "exact_duplicate_initial_states": 0,
+  "max_cross_solver_abs_error": 5.786957379960711e-08,
+  "protocol": "GRAPH_REPLICATION15_DRAW_V1",
+  "reference_methods": [
+    "DOP853",
+    "RK45"
+  ],
+  "scope": "Synthetic solver agreement on 12 representative trajectories; no physical validation.",
+  "trajectories": 128
+}

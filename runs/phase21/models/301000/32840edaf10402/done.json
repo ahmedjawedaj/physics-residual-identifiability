@@ -1,0 +1,23 @@
+{
+  "spec": {
+    "draw": 301000,
+    "regime": "R1",
+    "method": "M4",
+    "seed": 11,
+    "hp": {
+      "lr": 0.012,
+      "penalty": 0.01,
+      "hidden": 16,
+      "iterations": 90,
+      "horizon": 5,
+      "batch": 32
+    }
+  },
+  "job": "32840edaf10402",
+  "best_validation": 2.034330072812433e-05,
+  "best_step": 90,
+  "fitted_k": 0.7814088463783264,
+  "parameters": 355,
+  "seconds": 2.74,
+  "model_sha256": "a27c4f76b06a70189ed249079e90b616e0927f6ad1e1e402e190cc8f2993cfbe"
+}

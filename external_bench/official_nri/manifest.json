@@ -1,0 +1,43 @@
+{
+  "origin": "official_NRI_generator_outputs_unverified_source",
+  "official_dataset_downloaded": null,
+  "source": "https://github.com/ethanfetaya/NRI",
+  "upstream_synthetic_sim_blob_sha": null,
+  "dt": 0.02,
+  "suffix": "_springs5",
+  "splits": {
+    "train": {
+      "count": 80,
+      "shape": [
+        80,
+        79,
+        2,
+        2,
+        5
+      ],
+      "sha256": "0ba7d675a749ebe060c4bc9bc33d61e1a40670841ff9bad79e6d37fb27f6824e"
+    },
+    "val": {
+      "count": 20,
+      "shape": [
+        20,
+        79,
+        2,
+        2,
+        5
+      ],
+      "sha256": "fc8becf7e99d75ff95fb3b54b5cefad72be0307973b6b315df76c0aeddb7a2a9"
+    },
+    "test": {
+      "count": 20,
+      "shape": [
+        20,
+        79,
+        2,
+        2,
+        5
+      ],
+      "sha256": "89f8b365975919799467befd7156e03fdf65e2c8557e0c6e11bcf7d5183f692a"
+    }
+  }
+}

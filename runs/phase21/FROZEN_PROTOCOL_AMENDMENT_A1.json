@@ -1,0 +1,20 @@
+{
+  "changes": {
+    "ablation_arm": "first 5 of the 10 draws (exploratory).",
+    "default_arm": "R1 and R2 at seeds 11 and 22 for all methods plus O2. R0 and R3 at seed 11 only, default hyperparameters, no tuning.",
+    "final_seeds": "11, 22, 33 for every method. Seeds 44 and 55 only for M2, M4 and P25 (the five-member calibration ensembles).",
+    "tuned_arm_meaning_for_R0_R3": "there is no tuned arm for R0 or R3. Their results are default-hyperparameter controls and exploratory.",
+    "tuning_regimes": "R1 and R2 only (was R0 to R3). Tuning jobs already run for R0 or R3 are unused and are not selected from."
+  },
+  "id": "MATCHED_BUDGET21_AMENDMENT_A1",
+  "reason": "Measured throughput on the shared VM was about 28 jobs per minute, so the original 2,900-job plan needed about 100 minutes of wall time. The cut keeps every primary-family cell (R1 and R2, 10 draws, M0 to P25) and the full four-candidate tuning grids.",
+  "unchanged": [
+    "primary family and its 14 tests",
+    "grids",
+    "common budget",
+    "validation protocol",
+    "draw seeds",
+    "evaluation definitions"
+  ],
+  "written": "2026-12-08, after 92 tuning jobs had finished and before any selection, final-arm training, test, OOD or stress data"
+}

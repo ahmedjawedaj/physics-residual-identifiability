@@ -1,0 +1,12 @@
+{
+  "draws": [
+    1301,
+    1302
+  ],
+  "optimizer_seeds": [
+    11,
+    23
+  ],
+  "updates": 160,
+  "scientific_label": "NEW LOCAL SYNTHETIC DUFFING FAMILY; not external experimental data"
+}

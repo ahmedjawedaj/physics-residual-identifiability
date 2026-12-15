@@ -1,0 +1,32 @@
+{
+  "status": "numerical proof-of-concept executed",
+  "warning": "This validates equations, algebra, and SciPy integration only. No ML model or independent physics engine has been run.",
+  "n_nodes": 6,
+  "n_edges": 5,
+  "n_timesteps": 201,
+  "R0_analytic_closed_form_max_abs_state_error": 8.353318037279678e-12,
+  "R0_max_absolute_energy_drift": 1.2172762797746373e-11,
+  "R2_max_absolute_energy_drift": 2.398425902327972e-11,
+  "R1_total_energy_change": -0.46086682557985864,
+  "R1_max_adjacent_energy_increase": -0.00010485424760009465,
+  "R3_paired_world_max_abs_state_difference": 0.0,
+  "all_regimes_max_abs_com_position": 1.008452580701184e-15,
+  "all_regimes_max_abs_momentum": 1.2490009027033011e-15,
+  "R2_oracle_force_LS_stiffness": 1.0609900139366146,
+  "R2_analytic_projection_stiffness": 1.0609900139366146,
+  "R2_projection_formula_abs_error": 0.0,
+  "R2_projection_stiffness_bias": 0.06099001393661463,
+  "R1_damping_endpoint_identity_max_error": 4.931849331146765e-07,
+  "checks": {
+    "R0_analytic_agreement": true,
+    "R0_energy_conservation": true,
+    "R2_energy_conservation": true,
+    "R1_energy_dissipation": true,
+    "R3_equivalent_worlds": true,
+    "center_of_mass": true,
+    "momentum": true,
+    "R2_projection_analytic": true,
+    "R1_integration_identity": true
+  },
+  "passed": true
+}

@@ -1,0 +1,81 @@
+{
+  "kind": "Stage6 controlled local synthetic source-equation experiment",
+  "NOT_official_Stuttgart_data": true,
+  "dataset_seeds": [
+    20261114,
+    20261115,
+    20261116
+  ],
+  "split": "test",
+  "observation_prefix_points": 40,
+  "forecast_points": 30,
+  "fit_method": "Adam, 85 iterations, known exact physical equations",
+  "statistical_warning": "Three data draws; descriptive SD only, no significance claims",
+  "rows": [
+    {
+      "data_seed": 20261114,
+      "inferred_state_forecast_rmse": 0.09418521821498871,
+      "zero_state_forecast_rmse": 0.15663747489452362,
+      "persistence_rmse": 0.6044406890869141,
+      "prefix_observation_fit_rmse": 0.016047123819589615,
+      "fit_loss_first": 0.048483457416296005,
+      "fit_loss_final": 0.00025906399241648614,
+      "initial_state_rmse_oracle_only": 0.3754190937891805,
+      "true_initial_state_oracle_forecast_rmse": 1.307306138187414e-05,
+      "result_sha256": "1e04db8fac59adac766778c837e363c38fed0253bcbe04d1161d39f9cf73997d"
+    },
+    {
+      "data_seed": 20261115,
+      "inferred_state_forecast_rmse": 0.056411728262901306,
+      "zero_state_forecast_rmse": 0.2036430537700653,
+      "persistence_rmse": 0.64459228515625,
+      "prefix_observation_fit_rmse": 0.013105564750730991,
+      "fit_loss_first": 0.09956295043230057,
+      "fit_loss_final": 0.0001799913588911295,
+      "initial_state_rmse_oracle_only": 0.2806691128220452,
+      "true_initial_state_oracle_forecast_rmse": 9.151575795840472e-06,
+      "result_sha256": "44e4f9c283826dddf7b83b26bfb4cd020492997c9271a58f1849b247eb09ab72"
+    },
+    {
+      "data_seed": 20261116,
+      "inferred_state_forecast_rmse": 0.08747914433479309,
+      "zero_state_forecast_rmse": 0.18662628531455994,
+      "persistence_rmse": 0.5095442533493042,
+      "prefix_observation_fit_rmse": 0.016378287225961685,
+      "fit_loss_first": 0.0716552734375,
+      "fit_loss_final": 0.00027727879933081567,
+      "initial_state_rmse_oracle_only": 0.371870446256561,
+      "true_initial_state_oracle_forecast_rmse": 1.1315811207168736e-05,
+      "result_sha256": "af0806ac6079e0f1ee266d01ef961328f96d8c4aaecb1fb6983c62e9333168ed"
+    }
+  ],
+  "summary": {
+    "inferred_state_forecast_rmse": {
+      "mean": 0.07935869693756104,
+      "sd_across_dataset_draws": 0.02015354522754053
+    },
+    "zero_state_forecast_rmse": {
+      "mean": 0.18230227132638296,
+      "sd_across_dataset_draws": 0.02379924230062074
+    },
+    "persistence_rmse": {
+      "mean": 0.5861924091974894,
+      "sd_across_dataset_draws": 0.06934870231608192
+    },
+    "true_initial_state_oracle_forecast_rmse": {
+      "mean": 1.1180149461627783e-05,
+      "sd_across_dataset_draws": 1.964259499727536e-06
+    },
+    "initial_state_rmse_oracle_only": {
+      "mean": 0.3426528842892622,
+      "sd_across_dataset_draws": 0.05370883697123623
+    },
+    "forecast_relative_reduction_vs_zero": {
+      "mean": 0.5509844208371719,
+      "range": [
+        0.39870571663383203,
+        0.7229872209312076
+      ]
+    }
+  }
+}

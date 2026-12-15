@@ -1,0 +1,35 @@
+{
+  "source": "LOCAL SYNTHETIC FOUR-CART EQUATIONS; NOT OFFICIAL STUTTGART DATA",
+  "training": "frozen Stage9 model weights; only per-trajectory latent x0 optimized",
+  "fit_uses": [
+    "u",
+    "y observed prefix"
+  ],
+  "fit_excludes": [
+    "test future y",
+    "reference y_clean",
+    "oracle true x0",
+    "parameter labels"
+  ],
+  "checkpoint_sha256": {
+    "structured": "622cd1e308edba7f59801925d18188ac18bff0aeb8450cdd0c1698df80b4b1a6",
+    "hybrid": "00bc1ab4765bb5e45b4c5857addbed01306762c3b50b8f8658c04a6e62cb8d8b",
+    "scalar_neural": "03148733cd3f7ce44521be2545213449d8cd064e78d2fa856ad15949869b8b0a",
+    "scalar_hybrid": "99ffd48dc876dc3d3ab4ed8c52e770aca08ad3b9d63699fc3fa980f3fb2460c5"
+  },
+  "protocol": {
+    "prefix": 40,
+    "horizon": 30,
+    "iterations": 85,
+    "learning_rate": 0.3,
+    "prior_strength": 1e-05,
+    "fit_substeps": 2,
+    "eval_substeps": 4,
+    "provenance": "Stage6 preset (not tuned to Stage10 held-out)"
+  },
+  "independent_seed_list": [
+    90101,
+    90102,
+    90103
+  ]
+}

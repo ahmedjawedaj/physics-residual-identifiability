@@ -1,0 +1,49 @@
+{
+  "origin": "independently_generated_NRI_style_fixture_NOT_official_NRI",
+  "official_source": "https://github.com/ethanfetaya/NRI",
+  "generator": "e2lab.external.nri_data.nri_style_spring_trajectory",
+  "dt": 0.02,
+  "n_nodes": 7,
+  "length": 1600,
+  "sample_freq": 20,
+  "seed": 102930,
+  "true_spring_k": 0.1,
+  "splits": {
+    "train": {
+      "count": 1,
+      "shape": [
+        1,
+        79,
+        2,
+        2,
+        7
+      ],
+      "sha256": "81f8ebfbe41826895668383e6d474bbffb0101e701c9c73662cb8d5ef6911cc1",
+      "id_sha256": "3908c379587c0ef1ed7aac8867181584150b858d434dca73aacdb854a6295a20"
+    },
+    "val": {
+      "count": 1,
+      "shape": [
+        1,
+        79,
+        2,
+        2,
+        7
+      ],
+      "sha256": "56488b41c5351740df05c2d612354ded36e11548ef0f01b4faa439f11f5282b4",
+      "id_sha256": "00a710601f21456cb9a9a174302655390b3e13fd2161f03e673e2dfb7a1737b7"
+    },
+    "test": {
+      "count": 24,
+      "shape": [
+        24,
+        79,
+        2,
+        2,
+        7
+      ],
+      "sha256": "b9c6cf47ab333ebed7aea30bc398b5c199237a08b571be06ec6125243b6449fb",
+      "id_sha256": "bf3f717b477f96c53e8e27e164e4d503892d9f6c78fbabcb55630c09704ddf32"
+    }
+  }
+}

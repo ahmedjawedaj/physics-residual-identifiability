@@ -1,0 +1,19 @@
+{
+  "observed_sha": "db0e1e5c6b07b65ea719e3c375bea115679e7336d2c6e8393c96ec0a25733bdb",
+  "sealed_sha": "f1a1198c46f0024c7add5b17736f2ceeccc240953f88bb31979f5f7ead803604",
+  "fit_diagnostics": {
+    "structured": {
+      "initial_fit_loss": 0.050248630344867706,
+      "final_fit_loss": 0.00092256412608549
+    },
+    "hybrid": {
+      "initial_fit_loss": 0.056340888142585754,
+      "final_fit_loss": 0.0013938064221292734
+    },
+    "oracle_coefficients": {
+      "initial_fit_loss": 0.0505068302154541,
+      "final_fit_loss": 0.0009205089299939573
+    }
+  },
+  "prediction_sha": "89da5d372234bc35376a4036200e688c7507ffff568498beb2c6718fc3f8dea5"
+}

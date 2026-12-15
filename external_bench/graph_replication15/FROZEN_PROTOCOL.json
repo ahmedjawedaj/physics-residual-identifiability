@@ -1,0 +1,43 @@
+{
+  "draw_seeds": [
+    281200,
+    281201,
+    281202,
+    281203,
+    281204,
+    281205,
+    281206,
+    281207,
+    281208,
+    281209
+  ],
+  "id": "GRAPH_REPLICATION15_V1",
+  "pilot_protocol": {
+    "id": "GRAPH_REPLICATION15_DRAW_V1",
+    "iterations": 120,
+    "optimizer_seeds": [
+      11,
+      23
+    ],
+    "primary_metric": "50_step_position_rmse_on_ordinary_test",
+    "seed": 281126,
+    "source": "locally_generated_synthetic_scalar_graph_not_physical",
+    "steps": 201,
+    "time_end": 10.0,
+    "train_models": [
+      "M0",
+      "M2",
+      "M4"
+    ]
+  },
+  "primary_endpoint": "ordinary_test_draw_mean_step50_position_rmse_M2_minus_M0",
+  "scope": "synthetic_scalar_graph_not_external_or_physical",
+  "secondary": [
+    "M2_minus_M4",
+    "ood_parameters",
+    "ood_size",
+    "ood_topology"
+  ],
+  "train_selection": "validation_only",
+  "unit": "independent_data_generation_draw"
+}

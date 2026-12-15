@@ -1,0 +1,11 @@
+{
+  "status":"frozen before generating new draw 20261117",
+  "purpose":"Stage 9 prospectively check whether structured physics advantage persists on a new local synthetic four-mass draw; does not establish real external validation",
+  "data_seed":20261117,
+  "splits":{"train":100,"val":24,"test":24,"ood":24},
+  "source":"published-equation local simulator, NOT Stuttgart archive",
+  "model_protocol":{"structured_fit":{"seed":11,"steps":100,"lr":0.025,"horizon":64,"batch":8,"substeps":2},"mechanistic_hybrid":{"seed":11,"steps":100,"lr":0.004,"horizon":64,"batch":8,"substeps":2},"scalar_models":{"seed":11,"steps":1200,"lr":0.004,"batch":24,"train_horizon":8,"validation_horizon":12}},
+  "evaluation":{"fixed_horizon":20,"windows":4,"targets":"y_clean evaluation-only; all training only u,y","stratify":["test","ood"],"metrics":["RMSE clean","RMSE observed","RMSE last five"]},
+  "critical_caveat":"Correct-form models know hidden eight-state structure and zero starting state; cannot be described as an equal-information contest against scalar neural models.",
+  "origin_of_protocol":"Exploratory Stage 9 budgets and comparisons on previous dataset draws 20261115 and 20261116"
+}

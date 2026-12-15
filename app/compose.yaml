@@ -1,0 +1,35 @@
+services:
+  backend:
+    build:
+      context: ..
+      dockerfile: app/infra/backend.Dockerfile
+    environment:
+      PHYSCOPE_RUNS_DIR: /srv/runs
+    restart: unless-stopped
+    volumes:
+      - physcope_runs:/srv/runs
+    ports:
+      - "8011:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=2)"]
+      interval: 15s
+      timeout: 4s
+      retries: 5
+
+  frontend:
+    build:
+      context: frontend
+      dockerfile: ../infra/frontend.Dockerfile
+      args:
+        PHYSCOPE_API_URL: http://backend:8000
+    environment:
+      PHYSCOPE_API_URL: http://backend:8000
+    ports:
+      - "3001:3000"
+    restart: unless-stopped
+    depends_on:
+      backend:
+        condition: service_healthy
+
+volumes:
+  physcope_runs:

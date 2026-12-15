@@ -1,0 +1,203 @@
+{
+  "arms": {
+    "ablation": {
+      "base": "default arm, seed 11",
+      "methods": [
+        "M2",
+        "M4",
+        "P25"
+      ],
+      "regimes": [
+        "R1",
+        "R2"
+      ],
+      "seed": 11,
+      "variants": {
+        "hidden": [
+          4,
+          8,
+          32,
+          64
+        ],
+        "horizon": [
+          3,
+          10
+        ],
+        "iterations": [
+          90,
+          360,
+          720
+        ]
+      }
+    },
+    "default": {
+      "hyperparameters": "lr 0.012, penalty 0.01 for M3, M4 and P25, plus O2",
+      "regimes": [
+        "R1",
+        "R2"
+      ],
+      "seeds": [
+        11,
+        22,
+        33
+      ]
+    },
+    "tuned": {
+      "regimes": [
+        "R0",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "seeds": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ]
+    }
+  },
+  "claim_limits": "Ten synthetic data draws from one mechanism. Intervals are exploratory for any quantity outside the primary family.",
+  "common_budget": {
+    "batch": 32,
+    "hidden": 16,
+    "horizon": 5,
+    "iterations": 180,
+    "lr": 0.012,
+    "penalty": 0.0
+  },
+  "draws": [
+    301000,
+    301001,
+    301002,
+    301003,
+    301004,
+    301005,
+    301006,
+    301007,
+    301008,
+    301009
+  ],
+  "evaluation": {
+    "failure_threshold_position_rmse_step200": 0.1,
+    "horizons": [
+      10,
+      50,
+      100,
+      200
+    ],
+    "inference_stress": [
+      "init_noise_0.01",
+      "init_noise_0.03",
+      "velocity_from_positions",
+      "heterogeneous_mass",
+      "long_horizon_600"
+    ],
+    "long_horizons": [
+      200,
+      400,
+      600
+    ],
+    "rollout_cap_rmse": 10.0,
+    "splits": [
+      "val",
+      "test",
+      "ood_energy",
+      "ood_size",
+      "ood_topology"
+    ]
+  },
+  "exploratory": "OOD splits, inference stress, R0 and R3, identification of effective coefficients, calibration, failure detection, ablations",
+  "id": "MATCHED_BUDGET21_V1",
+  "methods": [
+    "M0",
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "P25"
+  ],
+  "optimizer": "Adam, gradient clip 2.0, differentiable RK4, step-0 free best-validation checkpoint selection",
+  "oracle_control": "O2 = M2 with k fixed at the true 1.0. Non-deployable. Default arm only.",
+  "primary_family": {
+    "count": 14,
+    "statistic": "exact two-sided sign-flip on 10 paired draw differences, Holm correction over the 14 tests",
+    "tests": [
+      "{M4-M2, P25-M2, P25-M4, M2-M0} position RMSE at step 50, test split, R1 and R2",
+      "{M4-M2, P25-M2, P25-M4} absolute error of fitted k against 1.0, R1 and R2"
+    ],
+    "unit": "data draw (10)",
+    "unit_value": "mean over 5 optimizer seeds of the tuned arm"
+  },
+  "regimes": [
+    "R0",
+    "R1",
+    "R2",
+    "R3"
+  ],
+  "reported_regardless": [
+    "failed or non-finite runs",
+    "negative and null results",
+    "every method and regime"
+  ],
+  "scope": "synthetic scalar-coordinate spring graph, locally generated; not external, measured or independently reproduced",
+  "status": "frozen before any Phase 21 data were generated",
+  "tuning_parity": {
+    "candidates_per_method": 4,
+    "grids": {
+      "M0": {
+        "lr": [
+          0.004,
+          0.008,
+          0.012,
+          0.024
+        ]
+      },
+      "M1": {
+        "lr": [
+          0.004,
+          0.008,
+          0.012,
+          0.024
+        ]
+      },
+      "M2": {
+        "lr": [
+          0.004,
+          0.008,
+          0.012,
+          0.024
+        ]
+      },
+      "M3": {
+        "penalty": [
+          0.003,
+          0.01,
+          0.03,
+          0.1
+        ]
+      },
+      "M4": {
+        "penalty": [
+          0.003,
+          0.01,
+          0.03,
+          0.1
+        ]
+      },
+      "P25": {
+        "penalty": [
+          0.003,
+          0.01,
+          0.03,
+          0.1
+        ]
+      }
+    },
+    "meaning": "every method gets four validation-scored candidates over its own principal hyperparameter, so no method has a larger search than another",
+    "selection": "minimum best_validation at the tuning seed, per (draw, regime, method). Failed candidates are excluded and logged.",
+    "tuning_seed": 11
+  },
+  "validation": "e2lab.train_fair.multi_horizon_validation: starts 0,40,80,120, horizons 5,25,50, 8 validation trajectories"
+}

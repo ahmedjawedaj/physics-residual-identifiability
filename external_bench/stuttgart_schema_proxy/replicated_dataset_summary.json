@@ -1,0 +1,78 @@
+{
+  "provenance": "all results from locally generated scalar input/output proxy, NOT the official Stuttgart dataset",
+  "n_independent_datasets": 3,
+  "training_seeds_by_dataset": [
+    3,
+    2,
+    2
+  ],
+  "aggregation": "mean within each dataset, then mean and SD across 3 independent datasets",
+  "results": [
+    {
+      "split": "test",
+      "variant": "physics",
+      "per_dataset_means": [
+        0.13415387769540152,
+        0.12963202595710754,
+        0.10724997147917747
+      ],
+      "mean_over_3_datasets": 0.12367862504389553,
+      "sd_over_3_datasets": 0.01440615421435992
+    },
+    {
+      "split": "test",
+      "variant": "neural",
+      "per_dataset_means": [
+        0.11114686727523804,
+        0.12434548139572144,
+        0.09639662876725197
+      ],
+      "mean_over_3_datasets": 0.11062965914607048,
+      "sd_over_3_datasets": 0.013981602876588718
+    },
+    {
+      "split": "test",
+      "variant": "hybrid",
+      "per_dataset_means": [
+        0.11196039865414302,
+        0.12618795037269592,
+        0.09605943784117699
+      ],
+      "mean_over_3_datasets": 0.11140259562267198,
+      "sd_over_3_datasets": 0.015071999701662422
+    },
+    {
+      "split": "ood",
+      "variant": "physics",
+      "per_dataset_means": [
+        0.23971506456534067,
+        0.3979698568582535,
+        0.2895461916923523
+      ],
+      "mean_over_3_datasets": 0.30907703770531547,
+      "sd_over_3_datasets": 0.08091498798371537
+    },
+    {
+      "split": "ood",
+      "variant": "neural",
+      "per_dataset_means": [
+        0.23820334672927856,
+        0.3784763067960739,
+        0.28601084649562836
+      ],
+      "mean_over_3_datasets": 0.30089683334032696,
+      "sd_over_3_datasets": 0.07131143165531453
+    },
+    {
+      "split": "ood",
+      "variant": "hybrid",
+      "per_dataset_means": [
+        0.22623216609160104,
+        0.38910773396492004,
+        0.2805323898792267
+      ],
+      "mean_over_3_datasets": 0.29862409664524925,
+      "sd_over_3_datasets": 0.08293126697931755
+    }
+  ]
+}

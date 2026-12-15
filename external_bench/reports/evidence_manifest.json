@@ -1,0 +1,81 @@
+{
+  "project": "AI651 E2 external data stage, before Unity",
+  "new_stage_files": {
+    "external_bench/data/manifest.json": {
+      "bytes": 1212,
+      "sha256": "81cbcfd646dc71c3a792f04d8bbee97cf810603e047f6dc6dcb9ad22cbdc3831"
+    },
+    "external_bench/reports/three_seed_summary.json": {
+      "bytes": 1241,
+      "sha256": "ba9ed866e2560834b22d474b2ee9a1f699f460a4cd6208415573b9a14f282d4a"
+    },
+    "external_bench/reports/ood_comparison.json": {
+      "bytes": 1651,
+      "sha256": "beeba95f0b6c373f37b07864b3a41ce4540c702abcbf5a82374d62f16a59d674"
+    },
+    "external_bench/reports/heldout_inference.npz": {
+      "bytes": 19168,
+      "sha256": "d4efbe599845f86e5d9380aef28d3af5d8e70889c149064875a593b57137f3a6"
+    },
+    "external_bench/reports/EXPERIMENT_STATUS.json": {
+      "bytes": 1003,
+      "sha256": "47a716198842f6159a846fa55f59b2f1914e7ba5e6ddecdf80a4ada81bdc7a33"
+    },
+    "external_bench/checkpoints/M0.pt": {
+      "bytes": 1606,
+      "sha256": "fddc68354c604d672d7e2bdf182dcfd2319ab58fbb38b169292a173fc05a8f7e",
+      "seed": 2026
+    },
+    "external_bench/checkpoints/M1.pt": {
+      "bytes": 5913,
+      "sha256": "1715558a1026752eca79dd2d448c128fe30e3b15531e5f8dee67ee68d3a71903",
+      "seed": 2026
+    },
+    "external_bench/checkpoints/M2.pt": {
+      "bytes": 6096,
+      "sha256": "f370e031bbcf992f36e080780883bd822770f7b759023f8b3be060ce43b58d8b",
+      "seed": 2026
+    },
+    "external_bench/replicates/seed_11/M0.pt": {
+      "bytes": 1606,
+      "sha256": "a00f90b73797aef1cd8a4a42b0e8883518f6e7859604bb7e7f37c3a93af4813f",
+      "seed": 11
+    },
+    "external_bench/replicates/seed_11/M1.pt": {
+      "bytes": 5913,
+      "sha256": "ef1062c799a8dd5e39839008eaa11b306916d01c53b03572a743247c76b19d4c",
+      "seed": 11
+    },
+    "external_bench/replicates/seed_11/M2.pt": {
+      "bytes": 6096,
+      "sha256": "af697da0ed2c43caa28ed8bd3a4a0cbb91f9763fca9cf76c3d408e75a96a732d",
+      "seed": 11
+    },
+    "external_bench/replicates/seed_22/M0.pt": {
+      "bytes": 1606,
+      "sha256": "d51c0bcc2c60b3737336b4e36f5c5cebcd8ce4ba657702ea234b561c2b8c48ad",
+      "seed": 22
+    },
+    "external_bench/replicates/seed_22/M1.pt": {
+      "bytes": 5913,
+      "sha256": "10cb00018b1fa09557fd50766d73a4480dc37e139b52820a132c66fb49202aa6",
+      "seed": 22
+    },
+    "external_bench/replicates/seed_22/M2.pt": {
+      "bytes": 6096,
+      "sha256": "89d341af7b086efd4579b8b5294c18895b48838a0db3ab90d669c67d35bf8e7e",
+      "seed": 22
+    }
+  },
+  "source_project": "Cycle 12 archive (preserved in same directory)",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "torch": "2.10.0+cpu",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "external_download_status": "Unavailable in current execution environment; official-source adapters and downloader included.",
+  "new_training_seeds": [
+    2026,
+    11,
+    22
+  ]
+}

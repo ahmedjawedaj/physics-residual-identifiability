@@ -1,0 +1,18 @@
+{
+  "cross_solver_checks": 40,
+  "empirical_noise_sd_by_split": {
+    "ood_energy": 0.010022782906889915,
+    "ood_noise": 0.06001740470528603,
+    "ood_parameters": 0.009983907453715801,
+    "ood_size": 0.009994161315262318,
+    "ood_topology": 0.009990976937115193,
+    "test": 0.01002035867422819,
+    "train": 0.010015382431447506,
+    "val": 0.009994170255959034
+  },
+  "max_cross_solver_abs_error": 1.2668862492404287e-07,
+  "protocol": "GRAPH_NOISE16_V1",
+  "scope": "Synthetic reference agreement and data integrity, not physical validation.",
+  "unique_ids": 880,
+  "verified_files": 80
+}

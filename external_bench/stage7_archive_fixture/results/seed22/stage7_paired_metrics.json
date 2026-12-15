@@ -1,0 +1,270 @@
+{
+  "origin": "LOCAL_SYNTHETIC_FIXTURE_ONLY",
+  "test_horizon": 20,
+  "windows_per_trajectory": 6,
+  "model_metrics": {
+    "test": {
+      "persistence": {
+        "rmse": 1.3290470298118227,
+        "trajectories": 24
+      },
+      "linear": {
+        "rmse": 1.1094832491820368,
+        "trajectories": 24
+      },
+      "physics": {
+        "rmse": 1.7900842233421115,
+        "trajectories": 24
+      },
+      "neural": {
+        "rmse": 0.436215402881657,
+        "trajectories": 24
+      },
+      "hybrid": {
+        "rmse": 0.4740272634362512,
+        "trajectories": 24
+      }
+    },
+    "ood_group_01": {
+      "persistence": {
+        "rmse": 2.1276677575981493,
+        "trajectories": 6
+      },
+      "linear": {
+        "rmse": 1.7107334080323404,
+        "trajectories": 6
+      },
+      "physics": {
+        "rmse": 2.0090024748393405,
+        "trajectories": 6
+      },
+      "neural": {
+        "rmse": 0.8298765664259498,
+        "trajectories": 6
+      },
+      "hybrid": {
+        "rmse": 1.0167274493346097,
+        "trajectories": 6
+      }
+    },
+    "ood_group_02": {
+      "persistence": {
+        "rmse": 2.1156003832910986,
+        "trajectories": 6
+      },
+      "linear": {
+        "rmse": 1.8584517492237296,
+        "trajectories": 6
+      },
+      "physics": {
+        "rmse": 1.9518102677698652,
+        "trajectories": 6
+      },
+      "neural": {
+        "rmse": 0.8885129749629198,
+        "trajectories": 6
+      },
+      "hybrid": {
+        "rmse": 0.7405339675772921,
+        "trajectories": 6
+      }
+    },
+    "ood_group_03": {
+      "persistence": {
+        "rmse": 1.9391565784180713,
+        "trajectories": 6
+      },
+      "linear": {
+        "rmse": 1.6562802055935681,
+        "trajectories": 6
+      },
+      "physics": {
+        "rmse": 1.70484276920466,
+        "trajectories": 6
+      },
+      "neural": {
+        "rmse": 0.730444732660822,
+        "trajectories": 6
+      },
+      "hybrid": {
+        "rmse": 0.7050477900824951,
+        "trajectories": 6
+      }
+    },
+    "ood_group_04": {
+      "persistence": {
+        "rmse": 1.6745808928540045,
+        "trajectories": 6
+      },
+      "linear": {
+        "rmse": 1.3863296473410722,
+        "trajectories": 6
+      },
+      "physics": {
+        "rmse": 1.786901142760098,
+        "trajectories": 6
+      },
+      "neural": {
+        "rmse": 0.6164205608734117,
+        "trajectories": 6
+      },
+      "hybrid": {
+        "rmse": 0.6441445743279587,
+        "trajectories": 6
+      }
+    },
+    "ood_group_05": {
+      "persistence": {
+        "rmse": 1.9673357036795216,
+        "trajectories": 6
+      },
+      "linear": {
+        "rmse": 1.9225669440911919,
+        "trajectories": 6
+      },
+      "physics": {
+        "rmse": 1.9322796807673555,
+        "trajectories": 6
+      },
+      "neural": {
+        "rmse": 0.7896376804659018,
+        "trajectories": 6
+      },
+      "hybrid": {
+        "rmse": 0.6578492785065528,
+        "trajectories": 6
+      }
+    },
+    "ood_group_06": {
+      "persistence": {
+        "rmse": 1.7525020932346567,
+        "trajectories": 6
+      },
+      "linear": {
+        "rmse": 1.5332320267713304,
+        "trajectories": 6
+      },
+      "physics": {
+        "rmse": 1.838158252500455,
+        "trajectories": 6
+      },
+      "neural": {
+        "rmse": 0.6767460751666294,
+        "trajectories": 6
+      },
+      "hybrid": {
+        "rmse": 0.6008769764336989,
+        "trajectories": 6
+      }
+    },
+    "ood_group_07": {
+      "persistence": {
+        "rmse": 2.2650835276491437,
+        "trajectories": 6
+      },
+      "linear": {
+        "rmse": 1.730630091322391,
+        "trajectories": 6
+      },
+      "physics": {
+        "rmse": 1.8970565252039695,
+        "trajectories": 6
+      },
+      "neural": {
+        "rmse": 0.6753637102941399,
+        "trajectories": 6
+      },
+      "hybrid": {
+        "rmse": 0.6984679441985718,
+        "trajectories": 6
+      }
+    },
+    "ood_group_08": {
+      "persistence": {
+        "rmse": 1.999392549811802,
+        "trajectories": 6
+      },
+      "linear": {
+        "rmse": 1.622396241025597,
+        "trajectories": 6
+      },
+      "physics": {
+        "rmse": 2.0334918366026695,
+        "trajectories": 6
+      },
+      "neural": {
+        "rmse": 0.5932649113046347,
+        "trajectories": 6
+      },
+      "hybrid": {
+        "rmse": 0.6051779652265887,
+        "trajectories": 6
+      }
+    },
+    "ood_group_09": {
+      "persistence": {
+        "rmse": 1.5054132016182118,
+        "trajectories": 6
+      },
+      "linear": {
+        "rmse": 1.2859183421976739,
+        "trajectories": 6
+      },
+      "physics": {
+        "rmse": 1.752478391732925,
+        "trajectories": 6
+      },
+      "neural": {
+        "rmse": 0.5334060204169572,
+        "trajectories": 6
+      },
+      "hybrid": {
+        "rmse": 0.6509626528555478,
+        "trajectories": 6
+      }
+    },
+    "ood_group_10": {
+      "persistence": {
+        "rmse": 1.5111428083537566,
+        "trajectories": 6
+      },
+      "linear": {
+        "rmse": 1.8969957354232572,
+        "trajectories": 6
+      },
+      "physics": {
+        "rmse": 1.8422701662834802,
+        "trajectories": 6
+      },
+      "neural": {
+        "rmse": 0.8124612073593882,
+        "trajectories": 6
+      },
+      "hybrid": {
+        "rmse": 0.4900450832590798,
+        "trajectories": 6
+      }
+    }
+  },
+  "contrast": {
+    "contrast": "hybrid_minus_neural",
+    "unit": "observed-output RMSE; lower is better",
+    "ID_delta_rmse": 0.03781186055459418,
+    "ID_95pct_bootstrap_CI": [
+      0.006623124724511399,
+      0.07471762548325134
+    ],
+    "OOD_macro_delta_rmse": -0.033630075812835905,
+    "OOD_95pct_hierarchical_bootstrap_CI": [
+      -0.13779724671618704,
+      0.07725275977148394
+    ],
+    "bootstrap_draws": 500,
+    "caveat": "Windows clustered within each trajectory; OOD groups are synthetic stress groups, not population-representative independent domains."
+  },
+  "notes": [
+    "No tests were used for fitting or checkpoint selection.",
+    "Training seed variation is distinct from independent training-dataset variation.",
+    "Confidence intervals are conditional on a fixed trained model and data-generating setup."
+  ]
+}
