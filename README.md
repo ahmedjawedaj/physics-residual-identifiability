@@ -73,3 +73,7 @@ Datasets are generated, not stored. The generator is `e2lab/dataset.py` with see
 ## Authors
 
 Ahmed Jawed, Imran Saeed, Khadija.
+
+## License
+
+MIT. See `LICENSE`.
