@@ -131,7 +131,7 @@ git clone https://github.com/ahmedjawedaj/physics-residual-identifiability.git
 cd physics-residual-identifiability
 ```
 
-The clone includes the 60 original model checkpoints, the dataset splits and the saved run files, so the app and most tests work immediately. Only the large coverage dataset D1 is left out (see [Data and checkpoints](#data-and-checkpoints)).
+The clone includes the 60 original model checkpoints, the dataset splits and the saved run files, so the app and most tests work immediately. Only the large coverage dataset D1 is left out. It is hosted on Google Drive (see [Data and checkpoints](#data-and-checkpoints)).
 
 ### 2. Python environment
 
@@ -224,7 +224,7 @@ The jsdom tests stub the 3D scene, so they are not a real browser test. `app/MAC
 | `npm install` fails on an old Node | upgrade to Node 20 and delete `app/frontend/node_modules` |
 | Slightly different numbers on your machine | keep the three thread variables set to 1. Stored runs were made on Linux with CPU PyTorch |
 | A test says the written report is not part of this repository | expected. Those tests skip when the paper source is absent |
-| Something about D1 is missing | generate it with `python -m e2lab.coverage22 generate` (about 470 MB) |
+| Something about D1 is missing | download it from the Google Drive link in [Data and checkpoints](#data-and-checkpoints), or generate it with `python -m e2lab.coverage22 generate` |
 
 ## Quick start for the research code
 
@@ -271,8 +271,20 @@ Each sweep has an analysis script in `scripts/` that writes a JSON file plus its
 | Dataset splits for the four regimes (train, validation, test and three transfer sets each) | `data/R*_*.npz` | yes (about 15 MB) |
 | Phase 22 and follow-up run files and analysis outputs | `runs/`, `results/ta_*` | yes |
 | External benchmark outputs and predictions | `external_bench/`, `evidence_release/` | yes |
-| Coverage dataset D1 (20,000 trajectories) | `data/D1/`, `oracle/D1/` | no, about 470 MB. Generate with `python -m e2lab.coverage22 generate`, then check with `verify` |
+| Coverage dataset D1 (20,000 trajectories) | `data/D1/`, `oracle/D1/` | no, about 470 MB. Download from [Google Drive](https://drive.google.com/drive/folders/1DpAE7Hljm9gz6s-5_dbT79C9KB6XDcfZ?usp=sharing) or regenerate (see below) |
 | Stuttgart DaRUS-4768 raw data | download separately | no |
+
+**Getting the D1 coverage dataset.** It is too large for GitHub, so it is hosted on Google Drive as two archives: [`data_D1.zip` and `oracle_D1.zip`](https://drive.google.com/drive/folders/1DpAE7Hljm9gz6s-5_dbT79C9KB6XDcfZ?usp=sharing) (about 232 MB each). Download both, then unzip them from the repository root so that the folders `data/D1/` and `oracle/D1/` appear:
+
+```bash
+unzip data_D1.zip
+unzip oracle_D1.zip
+shasum -a 256 data_D1.zip oracle_D1.zip     # Linux: sha256sum
+# f25579cf3916f809e0f072802ab53be380191e90f5b184e85982793d687255ac  data_D1.zip
+# 610b4614252c97835c07db5003cca4bfa84e8bbfe2a2c33d88c26c0123ef3eed  oracle_D1.zip
+```
+
+Models must never read `oracle/D1/`, which holds the clean states and true parameters. The per-shard hashes are in `runs/D1/MANIFEST.json`. To rebuild the dataset from the frozen protocol instead of downloading it, run `python -m e2lab.coverage22 generate` followed by `python -m e2lab.coverage22 verify`.
 
 SHA-256 manifests let you check regenerated or downloaded data against the stored hashes. The generator is seeded (seed 651), so regenerating the splits reproduces them.
 
