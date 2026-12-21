@@ -82,3 +82,19 @@ export type TaValidation = {
   provenance: { analysis_sha256: string; protocol_sha256: string; status: string };
 };
 export const getTaValidation = () => request<TaValidation>("/api/research/ta-validation");
+
+export type AuditRow = { id: string; regime: string; variant: string; seed: number; reported_k: number | null; residual_slope: number; k_eff: number; tangent_stiffness: number;
+  reported_error: number | null; effective_error: number; hidden_stiffness_index: number | null; flagged: boolean; reported_wrong: boolean | null; effective_wrong: boolean; matches_frozen_manifest: boolean };
+export type AuditSummary = { models: number; hybrids_with_k_and_residual: number; flagged: number; reported_wrong: number; effective_wrong: number; true_flags: number; false_flags: number; missed: number; clear: number; flag_threshold: number; wrong_threshold: number };
+export type Audit = { method: string; scoring: string; manifest_sha256: string; rows: AuditRow[]; summary: AuditSummary };
+export type StreamPoint = { index: number; split: string; trajectory: number; one_step_rmse: number; physics_only_rmse: number | null; residual_share: number; forecast_rmse_50: number; z: number; alarm: boolean };
+export type StreamSummary = { healthy_count: number; shifted_count: number; false_alarms: number; detections: number; first_alarm_after_shift: number | null; healthy_forecast_rmse_50: number; shifted_forecast_rmse_50: number;
+  healthy_one_step: number; shifted_one_step: number; z_forecast_spearman: number | null; shifted_residual_share: number; healthy_residual_share: number };
+export type Stream = { model_id: string; regime: string; shift_split: string; baseline: { split: string; log10_mean: number; log10_sd: number; alarm_z: number; limit_one_step_rmse: number; trajectories: number };
+  points: StreamPoint[]; summary: StreamSummary; note: string; compute_ms: number };
+export type TelemetryRoute = { method: string; route: string; count: number; errors: number; p50_ms: number | null; p95_ms: number | null; max_ms: number | null };
+export type Telemetry = { started_at: string; uptime_s: number; total_requests: number; server_errors: number; error_rate: number; routes: TelemetryRoute[]; recent: { ms: number; route: string; status: number }[]; scope: string };
+export const getMonitorAudit = () => request<Audit>("/api/monitor/audit");
+export const getMonitorStream = (q: { model_id: string; shift_split: string; n: number }) =>
+  request<Stream>(`/api/monitor/stream?${new URLSearchParams({ model_id: q.model_id, shift_split: q.shift_split, n: String(q.n) })}`);
+export const getMonitorTelemetry = () => request<Telemetry>("/api/monitor/telemetry");
