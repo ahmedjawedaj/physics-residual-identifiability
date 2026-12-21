@@ -11,17 +11,16 @@ All data in the main studies are simulated. Every claim below is tied to a saved
 3. [Models and regimes](#models-and-regimes)
 4. [Studies in this repository](#studies-in-this-repository)
 5. [Repository layout](#repository-layout)
-6. [Installation](#installation)
-7. [Quick start](#quick-start)
+6. [Getting started](#getting-started)
+7. [Quick start for the research code](#quick-start-for-the-research-code)
 8. [Reproducing the studies](#reproducing-the-studies)
-9. [PhyScope web app](#physcope-web-app)
-10. [Data](#data)
-11. [Integrity and reproducibility](#integrity-and-reproducibility)
-12. [Status and limits](#status-and-limits)
-13. [Citation](#citation)
-14. [References](#references)
-15. [Authors](#authors)
-16. [License](#license)
+9. [Data and checkpoints](#data-and-checkpoints)
+10. [Integrity and reproducibility](#integrity-and-reproducibility)
+11. [Status and limits](#status-and-limits)
+12. [Citation](#citation)
+13. [References](#references)
+14. [Authors](#authors)
+15. [License](#license)
 
 ## The problem
 
@@ -102,52 +101,148 @@ docs/             study reports, reproduction notes, Stuttgart split check
 scripts/          analysis, figure and verification scripts
 app/              PhyScope: FastAPI backend and Next.js front end
 physical_rig/     protocol for a measured-rig study (not run)
-demo/             offline replay of saved trajectories
+demo/             offline replay of saved trajectories (Physics_Replay.html)
 external_bench/   adapters and reports for external benchmarks
 oracle/           reference solutions used by tests
-data/             dataset manifests (datasets themselves are regenerated)
+data/             dataset splits (the large D1 set is regenerated)
 ```
 
 Key modules in `e2lab/`: `physics.py` (spring dynamics), `models.py` (M0 to M5), `train.py` (training), `evaluate.py` (rollout metrics), `dataset.py` (seeded data generator), `stats.py` (cluster-aware uncertainty over independent data seeds), `phase22_gauge.py` (gauge analysis), `published_projection.py` (projection penalty), and the `ta_*` sweep runners.
 
-## Installation
+## Getting started
 
-Python 3.10 or newer. CPU is enough for every study here.
+This section takes a new team member from a fresh clone to a running app and a passing test run. Every step works on CPU. No GPU, no cloud account and no API key is needed.
+
+### What you need
+
+| Tool | Version | Used for |
+|---|---|---|
+| Python | 3.10 to 3.12 | research code, tests and the API backend |
+| Node.js and npm | Node 20 or newer (18.18 is the minimum for Next.js 15) | PhyScope front end |
+| Git | any recent version | cloning |
+| Disk space | about 1 GB free | repository (about 200 MB), Python and Node packages |
+
+Tested on Linux and macOS. On Windows use WSL 2 with Ubuntu and follow the Linux steps. The `.command` launchers in `app/` are for macOS only.
+
+### 1. Clone
 
 ```bash
-python -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
+git clone https://github.com/ahmedjawedaj/physics-residual-identifiability.git
+cd physics-residual-identifiability
 ```
 
-`requirements.txt` covers the research code and tests (numpy, scipy, torch, matplotlib, pytest, reportlab). The web app and its tests also need `requirements_app.txt` (fastapi, uvicorn, pydantic, httpx, pandas).
+The clone includes the 60 original model checkpoints, the dataset splits and the saved run files, so the app and most tests work immediately. Only the large coverage dataset D1 is left out (see [Data and checkpoints](#data-and-checkpoints)).
 
-## Quick start
+### 2. Python environment
 
 ```bash
-# unit tests that need no generated data
-PYTHONPATH=. pytest -q tests/test_physics.py tests/test_analytical.py tests/test_models.py
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt -r requirements_app.txt
+```
 
+`requirements.txt` covers the research code and tests (numpy, scipy, torch, matplotlib, pytest, reportlab). `requirements_app.txt` adds the web app backend and its tests (fastapi, uvicorn, pydantic, httpx, pandas). The default `torch` wheel works. For a smaller CPU-only install on Linux, run `pip install torch --index-url https://download.pytorch.org/whl/cpu` first.
+
+Set single-threaded math libraries so numbers match the stored runs, and put the repository root on the Python path:
+
+```bash
+export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+export PYTHONPATH=.
+```
+
+### 3. Check the install
+
+```bash
+python -m pytest -q tests/test_physics.py tests/test_analytical.py tests/test_models.py
+```
+
+These tests need no stored data and finish in seconds. For the full backend and study suite run `python -m pytest tests -q`, which takes a few minutes. A few tests skip on purpose when an optional input is absent, and the skip reason is printed.
+
+### 4. Run the PhyScope app
+
+Open two terminals in the repository root, with the virtual environment active in the first.
+
+Terminal 1, the API (port 8012):
+
+```bash
+python -m uvicorn app.backend.main:app --host 127.0.0.1 --port 8012
+```
+
+Check it at `http://127.0.0.1:8012/api/health`.
+
+Terminal 2, the front end (port 3001):
+
+```bash
+cd app/frontend
+npm install
+npm run dev -- --port 3001
+```
+
+Open `http://127.0.0.1:3001`. The front end proxies `/api/*` to the backend. To point it elsewhere, set `PHYSCOPE_API_URL` before starting it. Saved runs are written to `app/backend/runs`, or to the folder in `PHYSCOPE_RUNS_DIR` if you set it.
+
+On macOS you can instead double-click `app/run_physcope.command`. It starts both services and restarts either one if it exits. Press Control-C in its window to stop. `app/run_physcope_rebuild.command` does a production build first, and `app/run_physcope_alt_ports.command` uses other ports if 8012 or 3001 is taken.
+
+Docker is optional: `docker compose -f app/compose.yaml up --build` exposes the front end on 3001 and the API on 8011.
+
+### 5. What the app shows
+
+| View | Purpose |
+|---|---|
+| Studio | interactive spring and pendulum simulations with no learned model |
+| Lab | run any stored checkpoint (regimes R0 to R3, models M0 to M5) against the reference trajectory |
+| Runs and Compare | saved runs side by side, with a guard that blocks unfair comparisons |
+| Proof | the exact gauge identity, checked live |
+| Monitor | fleet audit of all 60 models, a stream monitor and API telemetry. The audit flags a model whose residual slope at the origin is large, without using the true stiffness |
+| Research | the stored study results, a gauge lab where you move the starting stiffness and watch the fitted value follow it, and the hash checks |
+| Learn | short explanations of the ideas |
+
+The app replays stored checkpoints and hash-checked evidence. It is a viewer for the studies and does not train anything.
+
+### 6. Front end tests
+
+```bash
+cd app/frontend
+npm run lint            # TypeScript check
+npm test                # unit tests, including the Monitor logic
+npm run build           # production build
+# with the API running on port 8012:
+npm run test:ui         # UI scenarios in jsdom against the live API
+npm run test:a11y       # automated axe accessibility scan
+```
+
+The jsdom tests stub the 3D scene, so they are not a real browser test. `app/MAC_BROWSER_CHECKLIST.md` lists the manual browser checks.
+
+### 7. Troubleshooting
+
+| Symptom | Fix |
+|---|---|
+| `ModuleNotFoundError: e2lab` | run from the repository root with `export PYTHONPATH=.` |
+| `Address already in use` on 8012 or 3001 | stop the old process, or pick another port and set `PHYSCOPE_API_URL` to match |
+| App shows "API offline, retrying" | the backend is not running or is on another port. The app reconnects by itself once it is up |
+| Monitor or Lab shows an empty registry | you are not in the repository root, or the clone is incomplete. Check that `results/R0/M2/seed_11` exists |
+| `npm install` fails on an old Node | upgrade to Node 20 and delete `app/frontend/node_modules` |
+| Slightly different numbers on your machine | keep the three thread variables set to 1. Stored runs were made on Linux with CPU PyTorch |
+| A test says the written report is not part of this repository | expected. Those tests skip when the paper source is absent |
+| Something about D1 is missing | generate it with `python -m e2lab.coverage22 generate` (about 470 MB) |
+
+## Quick start for the research code
+
+```bash
 # exact reference proof of the gauge identity
-PYTHONPATH=. python -m e2lab.reference_proof --out results/proof
+python -m e2lab.reference_proof --out results/proof
 
-# generate the datasets (seed 651) and train one model
-PYTHONPATH=. python -m e2lab.dataset --root . --steps 201
-PYTHONPATH=. python -m e2lab.train --root . --regime R2 --variant M4 --seed 11 --iterations 160 --lambda-pen 0.1
+# regenerate the dataset splits (seed 651) and train one model
+python -m e2lab.dataset --root . --steps 201
+python -m e2lab.train --root . --regime R2 --variant M4 --seed 11 --iterations 160 --lambda-pen 0.1
 
 # evaluate
-PYTHONPATH=. python -m e2lab.evaluate --root .
+python -m e2lab.evaluate --root .
 ```
 
 ## Reproducing the studies
 
-Set single-threaded math libraries first so results match the stored runs:
-
-```bash
-export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
-```
-
-Phase 22 gauge study (rebuild the analysis files from stored models):
+Phase 22 gauge study (rebuild the analysis files from the stored models):
 
 ```bash
 python -m e2lab.phase22_analysis --root .
@@ -168,26 +263,20 @@ python -m e2lab.ta_label_free --root .                       # 100 models
 
 Each sweep has an analysis script in `scripts/` that writes a JSON file plus its `.sha256`, and a test in `tests/` that recomputes the headline numbers from the raw run files. Full commands are in `docs/REPRODUCE_PHASE22.md`. A reproduction from a fresh environment is described in `docs/CLEAN_COPY_REPRODUCTION_2026-12-09.md`. Retraining all 2,960 Phase 22 models is described in section 7 of `docs/PHASE22_REPORT.md`.
 
-Tests that read generated datasets or checkpoints need those regenerated first. Model checkpoints and files over 3 MB are not stored in this repository.
+## Data and checkpoints
 
-## PhyScope web app
+| What | Where | In the repository |
+|---|---|---|
+| 60 original checkpoints (R0 to R3, M0 to M4, three seeds) | `results/R*/M*/seed_*/model.pt` | yes |
+| Dataset splits for the four regimes (train, validation, test and three transfer sets each) | `data/R*_*.npz` | yes (about 15 MB) |
+| Phase 22 and follow-up run files and analysis outputs | `runs/`, `results/ta_*` | yes |
+| External benchmark outputs and predictions | `external_bench/`, `evidence_release/` | yes |
+| Coverage dataset D1 (20,000 trajectories) | `data/D1/`, `oracle/D1/` | no, about 470 MB. Generate with `python -m e2lab.coverage22 generate`, then check with `verify` |
+| Stuttgart DaRUS-4768 raw data | download separately | no |
 
-PhyScope replays stored checkpoints and hash-checked evidence. It is a viewer for the studies, not a new experiment. Its Research view includes a gauge lab where you move the starting stiffness and watch the fitted value follow it.
+SHA-256 manifests let you check regenerated or downloaded data against the stored hashes. The generator is seeded (seed 651), so regenerating the splits reproduces them.
 
-```bash
-python -m pip install -r requirements_app.txt
-python -m uvicorn app.backend.main:app --host 127.0.0.1 --port 8012
-# in a second terminal
-cd app/frontend && npm install && npm run dev -- --port 3001
-```
-
-Open `http://127.0.0.1:3001`. Docker Compose files, launch scripts and API notes are in `app/README.md`. An offline replay of saved trajectories is in `demo/Physics_Replay.html`.
-
-## Data
-
-Datasets are generated, not stored. The generator is `e2lab/dataset.py` with seed 651, and SHA-256 manifests let you check a regenerated copy.
-
-The Stuttgart coupled mass-spring-damper data (DaRUS-4768, CC BY 4.0, [4]) is used as an external benchmark. Download it separately and check it against the MD5 recorded in `cards/DATASET_CARD_STUTTGART_OFFICIAL.md`. `scripts/verify_stuttgart_split.py` checks that our split mapping equals the dataset authors' own splits. Dataset and model cards are in `cards/`.
+The Stuttgart coupled mass-spring-damper data (DaRUS-4768, CC BY 4.0, [4]) is used as an external benchmark. Download it from DaRUS and check it against the MD5 recorded in `cards/DATASET_CARD_STUTTGART_OFFICIAL.md`. `scripts/verify_stuttgart_split.py` checks that our split mapping equals the dataset authors' own splits. Dataset and model cards are in `cards/`.
 
 ## Integrity and reproducibility
 
