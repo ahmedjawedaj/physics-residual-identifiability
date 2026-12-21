@@ -1,6 +1,4 @@
 *.bak
-*.npz
-*.pt
 *.pyc
 *.zip
 .DS_Store
@@ -8,8 +6,11 @@
 .next/
 RESEARCH_RELEASE_2_GATES.md
 __pycache__/
-demo/AI651_E2_Live_Replay.html
-docs/AI651_E2_Proposal_Final.pdf
+demo/*_Live_Replay.html
+docs/*Proposal*.pdf
 docs/PHYSCOPE_DEMO_TEST_AND_EVIDENCE_GUIDE.md
 docs/_verify_rerun.log
 node_modules/
+# Large coverage dataset D1 (about 470 MB). Regenerate with: python -m e2lab.coverage22 generate
+data/D1/
+oracle/D1/
