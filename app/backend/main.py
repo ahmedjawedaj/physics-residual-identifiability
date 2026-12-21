@@ -21,6 +21,7 @@ from pydantic import BaseModel, ConfigDict, Field, model_validator
 from e2lab.models import GraphDynamics, VALID_MODELS, rollout
 from e2lab.physics import REGIMES, energy, graph, simulate
 from . import registry, streaming
+from .monitor import router as monitor_router, TelemetryMiddleware
 from .research import router as research_router
 
 PROJECT = Path(__file__).resolve().parents[2]
@@ -35,6 +36,8 @@ REPRODUCTION_TOLERANCE = 1e-6
 
 app = FastAPI(title="PhyScope API", version=SERVICE_VERSION)
 app.include_router(research_router)
+app.include_router(monitor_router)
+app.add_middleware(TelemetryMiddleware)
 app.add_middleware(CORSMiddleware, allow_origins=["http://localhost:3000", "http://127.0.0.1:3000",
                                               "http://localhost:3001", "http://127.0.0.1:3001"],
                    allow_credentials=False, allow_methods=["GET", "POST"], allow_headers=["Content-Type"])
