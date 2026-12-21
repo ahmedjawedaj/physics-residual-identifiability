@@ -62,7 +62,7 @@ const getJson = async p => (await fetch(api + p)).json();
 test("page loads, API is online and the navigation is accessible", async () => {
   await waitFor(() => /API online/.test(q('[data-testid="api-status"]')?.textContent ?? ""), "API online");
   const buttons = qa('nav[aria-label="Views"] button');
-  assert.deepEqual(buttons.map(b => b.getAttribute("aria-label")), ["Studio", "Lab", "Runs", "Compare", "Proof", "Research", "Learn"]);
+  assert.deepEqual(buttons.map(b => b.getAttribute("aria-label")), ["Studio", "Lab", "Runs", "Compare", "Proof", "Monitor", "Research", "Learn"]);
   assert.equal(buttons.filter(b => b.getAttribute("aria-current") === "page").length, 1);
   const skip = q("a.skip-link"); assert.ok(skip && q(skip.getAttribute("href")), "skip link target exists");
 });
@@ -263,8 +263,39 @@ test("Runs: re-index reads the files and the integrity check then reads in plain
   await waitFor(() => /Index matches the files on disk/.test(q('[data-testid="registry-integrity-result"]')?.textContent || ""), "integrity summary");
 });
 
+test("Monitor: audit numbers equal the API, the stream replays, telemetry records this session", async () => {
+  await nav("Monitor");
+  await waitFor(() => q('[data-testid="audit-panel"]'), "audit panel", 60000);
+  const audit = await getJson("/api/monitor/audit");
+  assert.equal(q('[data-testid="audit-models"] strong').textContent, String(audit.summary.models));
+  assert.equal(q('[data-testid="audit-wrong"] strong').textContent, String(audit.summary.reported_wrong));
+  assert.equal(q('[data-testid="audit-flagged"] strong').textContent, String(audit.summary.flagged));
+  assert.equal(q('[data-testid="audit-false"] strong').textContent, String(audit.summary.false_flags));
+  assert.ok(audit.summary.false_flags === 0 && audit.summary.effective_wrong === 0, "stored model audit has no false flags");
+  assert.equal(qa('[data-testid="audit-table"] tbody tr').length, audit.rows.filter(r => r.reported_k !== null && r.variant !== "M0").length);
+  await click(q('[data-testid="audit-filter-wrong"]'));
+  assert.equal(qa('[data-testid="audit-table"] tbody tr').length, audit.rows.filter(r => r.variant !== "M0" && r.reported_wrong).length);
+  assert.equal(q('[data-testid="audit-filter-wrong"]').getAttribute("aria-pressed"), "true");
+  assert.match(q('[data-testid="audit-findings"]').textContent, /hybrid checkpoints report a stiffness/);
+  await click(q('[data-testid="mon-tab-stream"]'));
+  await waitFor(() => q('[data-testid="stream-false"]'), "stream tiles", 90000);
+  const st = await getJson("/api/monitor/stream?model_id=R2-M2-s11&shift_split=ood_energy&n=20");
+  assert.equal(q('[data-testid="stream-false"] strong').textContent, `${st.summary.false_alarms} of ${st.summary.healthy_count}`);
+  assert.equal(q('[data-testid="stream-detect"] strong').textContent, `${st.summary.detections} of ${st.summary.shifted_count}`);
+  assert.equal(qa('[data-testid="trend-onestep"] circle').length, st.points.filter(p => p.alarm).length);
+  assert.ok(st.summary.false_alarms === 0 && st.summary.detections > 0, "R2 plain hybrid: no false alarm, some detection");
+  await choose(q('[data-testid="stream-shift"]'), "ood_size");
+  await waitFor(() => q('[data-testid="stream-findings"]') && /shifted/.test(q('[data-testid="stream-findings"]').textContent), "replay after change", 90000);
+  await click(q('[data-testid="mon-tab-api"]'));
+  await waitFor(() => q('[data-testid="api-table"]'), "telemetry table", 30000);
+  const tel = await getJson("/api/monitor/telemetry");
+  assert.ok(tel.total_requests >= 5 && qa('[data-testid="api-table"] tbody tr').length >= 3, "telemetry saw this session's calls");
+  assert.ok(tel.routes.some(r => r.route === "/api/monitor/audit"), "audit route recorded");
+  assert.ok(tel.routes.every(r => r.count > 0 && r.p50_ms !== null));
+});
+
 test("static accessibility checks over the whole rendered page", async () => {
-  for (const view of ["Studio", "Lab", "Runs", "Compare", "Proof", "Research", "Learn"]) {
+  for (const view of ["Studio", "Lab", "Runs", "Compare", "Proof", "Monitor", "Research", "Learn"]) {
     await nav(view); await act(async () => { await sleep(150); });
     const bad = [];
     for (const b of qa("button")) if (!(b.textContent.trim() || b.getAttribute("aria-label") || b.getAttribute("title"))) bad.push(`button without a name: ${b.outerHTML.slice(0, 90)}`);

@@ -60,7 +60,7 @@ const getJson = async p => (await fetch(api + p)).json();
 import fs from "node:fs";
 const axeSrc = fs.readFileSync(require.resolve("axe-core/axe.min.js"), "utf8");
 w.eval(axeSrc);
-const VIEWS = ["Studio", "Lab", "Runs", "Compare", "Proof", "Research", "Learn"];
+const VIEWS = ["Studio", "Lab", "Runs", "Compare", "Proof", "Monitor", "Research", "Learn"];
 const AXE_OPTS = { runOnly: { type: "tag", values: ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "best-practice"] }, rules: { "color-contrast": { enabled: false }, region: { enabled: false } } };
 const fmt = v => v.map(x => `${x.id} (${x.impact}): ${x.help}\n   ${x.nodes.slice(0, 3).map(n => n.target.join(" ")).join("\n   ")}`).join("\n");
 const settle = ms => act(async () => { await sleep(ms); });
@@ -163,6 +163,23 @@ test("axe and real key events: Proof tabs form a roving tablist with a tabpanel"
   await auditEveryTab("Proof", list);
 });
 
+test("axe: Monitor view, every tab, with arrow-key tab movement", async () => {
+  await nav("Monitor"); await settle(2500); assert.equal(current(), "Monitor");
+  const list = q('[role="tablist"][aria-label="Monitor sections"]');
+  assert.ok(list && tabsOf(list).length === 3, "three monitor tabs");
+  assert.equal(tabsOf(list).filter(t => t.tabIndex === 0).length, 1, "one tab stop");
+  await audit("Monitor audit");
+  await key(tabsOf(list)[0], "ArrowRight"); await settle(2500);
+  assert.equal(tabsOf(list)[1].getAttribute("aria-selected"), "true");
+  assert.equal(document.activeElement, tabsOf(list)[1], "focus follows the tab");
+  await audit("Monitor stream");
+  await key(tabsOf(list)[1], "End"); await settle(1200);
+  assert.equal(tabsOf(list)[2].getAttribute("aria-selected"), "true");
+  await audit("Monitor api");
+  await key(tabsOf(list)[2], "Home"); await settle(600);
+  assert.equal(tabsOf(list)[0].getAttribute("aria-selected"), "true");
+});
+
 test("axe: Research view and Learn view with every tab", async () => {
   await nav("Research"); await settle(1500); assert.equal(current(), "Research"); await audit("Research");
   await nav("Learn"); await settle(1200); assert.equal(current(), "Learn"); await audit("Learn");
@@ -181,9 +198,9 @@ test("keyboard structure: no positive tabindex, every focusable control has an a
   }
 });
 
-test("keyboard: the seven view buttons are native buttons in the tab order and the skip link target exists", async () => {
+test("keyboard: the eight view buttons are native buttons in the tab order and the skip link target exists", async () => {
   const btns = qa('nav[aria-label="Views"] button');
-  assert.equal(btns.length, 7);
+  assert.equal(btns.length, 8);
   for (const b of btns) { assert.ok(b.tabIndex >= 0, "reachable"); assert.equal(b.tagName, "BUTTON"); }
   const skip = q("a.skip-link"); assert.ok(skip && q(skip.getAttribute("href")), "skip link target exists");
 });
