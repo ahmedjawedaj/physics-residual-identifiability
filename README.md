@@ -303,7 +303,7 @@ The Stuttgart coupled mass-spring-damper data (DaRUS-4768, CC BY 4.0, [4]) is us
 - Simulated data only. No measured physical rig has been run. The rig protocol is in `physical_rig/`.
 - One family of scalar springs on graphs, ten data draws per study, inference conditional on the seeds used.
 - Studies are labelled exploratory unless stated. Follow-up studies were frozen under a locally hashed protocol, which is not an outside pre-registration.
-- The Stuttgart split mapping equals the dataset authors' own split and passes a machine check twice (`docs/STUTTGART_SPLIT_CONFIRMATION.md`). A human sign-off is still pending.
+- The Stuttgart split mapping equals the dataset authors' own split and passes a machine check twice (`docs/STUTTGART_SPLIT_CONFIRMATION.md`). All three project members confirmed the benchmark and split mapping on 22 December 2026. This is team sign-off, not independent external reproduction.
 - Assistant reviews of the code and results are not independent scientific review.
 - Optional extensions such as reinforcement-learning environments were not built.
 
@@ -329,7 +329,7 @@ If you use this code or the findings, please cite the repository:
 
 ## Authors
 
-Ahmed Jawed, Imran Saeed and Khadija.
+Ahmed Jawed, Imran Saeed and Khadija Binte Saeed.
 
 ## License
 

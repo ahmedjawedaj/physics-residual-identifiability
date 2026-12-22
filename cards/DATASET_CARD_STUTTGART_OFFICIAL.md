@@ -8,15 +8,15 @@ Scalar input u and noisy scalar output y series from a coupled mass-spring-dampe
 
 ## Splits used (the dataset authors' own folders)
 - In-distribution `processed/train`, `processed/validation` and `processed/test`: 120, 20 and 60 trajectories.
-- Out-of-distribution `processed/test` of ten groups, 50 trajectories each (`ood_group_01` to `ood_group_10`).
+- Shifted-input `processed/test` of ten groups, 50 trajectories each (`ood_group_01` to `ood_group_10`).
 - Counts match the published description. Sets are disjoint. `__MACOSX` and AppleDouble entries were skipped. Raw CSV files were ignored.
-- **Review status.** The split mapping was checked by the Claude agent on 2026-12-08, not by a human. A project member should confirm it.
+- **Review status.** The split mapping passed automated checks and was confirmed by all three project members on 22 December 2026, as reported by Ahmed Jawed. This is team review, not independent external validation.
 
 ## Evaluation protocol
 Multi-window rolling prediction, 8 windows, horizon 20 steps, observed-output RMSE only. Checkpoints were preselected on train and validation, with no search on test or OOD. Three optimizer seeds (11, 22, 33) on one fixed data release, so the spread is optimizer variability only. Results: `external_sources/stuttgart_official/OFFICIAL_RESULTS_SUMMARY.json`.
 
 ## Results in one line each (mean over three seeds, observed RMSE)
-Read from the summary file. In-distribution ranking: hybrid, neural, linear, persistence, physics. Out-of-distribution macro ranking: neural, hybrid, linear, persistence, physics. The physics term is a hypothesised coupled mass-spring-damper form and is misspecified for this system.
+Read from the summary file. In-distribution ranking: hybrid, neural, linear, persistence, physics. Shifted-input macro ranking: neural, hybrid, linear, persistence, physics. The physics term is a hypothesised coupled mass-spring-damper form and is misspecified for this system.
 
 ## Limits
 - One data release, scalar input-output series, no parameter-recovery claim possible.
