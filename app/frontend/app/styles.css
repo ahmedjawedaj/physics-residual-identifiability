@@ -213,3 +213,9 @@
 @media(max-width:1050px){.mon-grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.mon-busy{transition:none}}
 .mon-body{grid-template-columns:minmax(0,1fr)}.mon-body>*{min-width:0}
+/* ---- v0.5 additions: gauge lane (M5) ---- */
+.lane-note{display:grid;grid-template-columns:16px minmax(0,1fr);gap:9px;margin:12px 0 4px;padding:11px 12px;border:1px solid var(--line);border-left:3px solid var(--amber);border-radius:6px;background:var(--inset);color:var(--secondary);font-size:12px;line-height:1.55}
+.lane-note svg{margin-top:2px;color:var(--amber)}.lane-note.bad{border-left-color:var(--red)}.lane-note.bad svg{color:var(--red)}.lane-note b{color:var(--text)}
+.lane-tag{display:inline-block;margin-top:6px;padding:4px 9px;border:1px solid var(--amber);border-radius:5px;color:var(--amber);font:11px var(--mono)}
+@media(max-width:1050px){.lab-v2 .board,.board-top>*,.board-stage{min-width:0}.timeline-top{flex-wrap:wrap}}
+.gauge-story{display:grid;gap:10px;margin:18px 0;padding:16px 18px;border:1px solid var(--line);border-left:3px solid var(--amber);border-radius:8px;background:var(--inset);min-width:0}.gauge-story h3{display:flex;align-items:center;gap:7px;margin:0;font-size:15px}.gauge-story p{margin:0}.gauge-story .proof-tests p{margin:6px 0}

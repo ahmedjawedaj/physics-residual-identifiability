@@ -92,7 +92,13 @@ done
 if [ "$API_PORT" != "8012" ] && [ -z "${PHYSCOPE_REBUILD:-}" ]; then
   die "The frontend build proxies to the API port chosen at build time (default 8012). Re-run with PHYSCOPE_REBUILD=1 to rebuild for port $API_PORT."
 fi
-if [ ! -f "$FRONTEND_DIR/.next/BUILD_ID" ] || [ -n "${PHYSCOPE_REBUILD:-}" ]; then
+# A build older than the source would show old screens without any warning, so it is rebuilt.
+STALE=""
+if [ -f "$FRONTEND_DIR/.next/BUILD_ID" ]; then
+  STALE="$(cd "$FRONTEND_DIR" && find app components lib package.json package-lock.json next.config.ts -type f -newer .next/BUILD_ID 2>/dev/null | head -n 1)"
+  [ -n "$STALE" ] && say "The frontend source changed since the last build ($STALE)."
+fi
+if [ ! -f "$FRONTEND_DIR/.next/BUILD_ID" ] || [ -n "$STALE" ] || [ -n "${PHYSCOPE_REBUILD:-}" ]; then
   say "Building the frontend (this takes about a minute)..."
   ( cd "$FRONTEND_DIR" || exit 1
     export PATH="$(dirname "$NODE"):$PATH" NEXT_TELEMETRY_DISABLED=1 PHYSCOPE_API_URL="http://127.0.0.1:$API_PORT"

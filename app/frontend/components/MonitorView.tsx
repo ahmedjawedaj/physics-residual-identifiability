@@ -1,7 +1,9 @@
 "use client";
-import { useCallback, useEffect, useId, useMemo, useState } from "react";
+import { useCallback, useEffect, useId, useMemo, useRef, useState } from "react";
 import { RefreshCw, ShieldAlert, TriangleAlert } from "lucide-react";
 import { getMonitorAudit, getMonitorStream, getMonitorTelemetry, type Audit, type AuditRow, type Stream, type Telemetry } from "@/lib/api";
+import GaugeFleet from "./GaugeFleet";
+import type { Lane } from "@/lib/gauge_models";
 import { auditFindings, axisFor, hybrids, log10c, msLabel, streamFindings, uptimeLabel } from "@/lib/monitor";
 
 type Tab = "audit" | "stream" | "api";
@@ -69,6 +71,20 @@ function AuditPanel() {
   );
 }
 
+/** The two studies are audited separately. Their counts are never added together. */
+function FleetPanel() {
+  const [lane, setLane] = useState<Lane>("original");
+  return (
+    <div>
+      <div className="mon-filter" role="group" aria-label="Model study">
+        {([["original", "Original 60"], ["gauge", "Gauge study with M5"]] as [Lane, string][]).map(([k, t]) =>
+          <button key={k} type="button" aria-pressed={lane === k} className={lane === k ? "on" : ""} data-testid={`fleet-${k}`} onClick={() => setLane(k)}>{t}</button>)}
+      </div>
+      {lane === "original" ? <AuditPanel /> : <GaugeFleet />}
+    </div>
+  );
+}
+
 /* ------------------------------------------------------------------ stream monitor */
 function TrendChart({ stream, series, title, unit, testId, log = false, limit }: { stream: Stream; series: (number | null)[]; title: string; unit: string; testId: string; log?: boolean; limit?: number }) {
   const pts = stream.points, n = pts.length, W = 640, H = 150, L = 54, R = 10, T = 8, B = 22, pw = W - L - R, ph = H - T - B;
@@ -95,30 +111,40 @@ function TrendChart({ stream, series, title, unit, testId, log = false, limit }:
 }
 
 function StreamPanel() {
-  const [regime, setRegime] = useState("R2"), [variant, setVariant] = useState("M2"), [seed, setSeed] = useState(11), [shift, setShift] = useState("ood_energy");
+  const [regime, setRegime] = useState("R2"), [variant, setVariant] = useState("M2"), [seed, setSeed] = useState(11), [lane, setLane] = useState<Lane>("original"), [gaugeVariant, setGaugeVariant] = useState("M5"), [draw, setDraw] = useState(301000), [shift, setShift] = useState("ood_energy");
   const [s, setS] = useState<Stream | null>(null), [err, setErr] = useState(""), [busy, setBusy] = useState(false);
   const id = useId();
+  const modelId = lane === "gauge" ? `${regime}-${gaugeVariant.split("-")[0]}-d${draw}${gaugeVariant.endsWith("-k10") ? "-k10" : ""}` : `${regime}-${variant}-s${seed}`;
+  /** Only the newest request may write to the screen, whether it came from a selector or from the Replay button. */
+  const latest = useRef(0);
   const run = useCallback(() => {
-    let live = true; setBusy(true); setErr("");
-    getMonitorStream({ model_id: `${regime}-${variant}-s${seed}`, shift_split: shift, n: 20 }).then(v => live && setS(v)).catch(e => live && setErr(e.message)).finally(() => live && setBusy(false));
-    return () => { live = false; };
-  }, [regime, variant, seed, shift]);
-  useEffect(() => run(), [run]);
+    const mine = ++latest.current, live = () => mine === latest.current;
+    setBusy(true); setErr("");
+    getMonitorStream({ model_id: modelId, shift_split: shift, n: 20 }).then(v => live() && setS(v)).catch(e => { if (live()) { setErr(e.message); setS(null); } }).finally(() => live() && setBusy(false));
+  }, [modelId, shift]);
+  useEffect(() => { run(); return () => { latest.current++; }; }, [run]);
+  const shown = s && s.model_id === modelId && s.shift_split === shift ? s : null;   // never one model's numbers under another's name
   const sel = (label: string, value: string | number, set: (v: string) => void, opts: [string, string][], tid: string) =>
     <label htmlFor={`${id}-${tid}`}>{label}<select id={`${id}-${tid}`} data-testid={tid} value={value} onChange={e => set(e.target.value)}>{opts.map(([v, t]) => <option key={v} value={v}>{t}</option>)}</select></label>;
   return (
     <div data-testid="stream-panel">
       <p className="extras-lead">A deployed model sees data it was never checked on. This monitor replays saved trajectories through a frozen checkpoint, first healthy test data and then data from a shifted split. For every trajectory it measures one-step error, 50-step forecast error and how much force the learned residual carries. The alarm limit comes from validation data only, mean plus three standard deviations of log error.</p>
       <div className="gauge-controls mon-controls" role="group" aria-label="Stream controls">
+        {sel("Study", lane, v => setLane(v as Lane), [["original", "Original 60"], ["gauge", "Gauge study"]], "stream-lane")}
         {sel("Regime", regime, setRegime, [["R0", "R0 correct physics"], ["R1", "R1 damping omitted"], ["R2", "R2 cubic term"], ["R3", "R3 aligned stiffness"]], "stream-regime")}
+        {lane === "gauge" ? <>
+          {sel("Model", gaugeVariant, setGaugeVariant, [["M5", "M5 gauge-fixed, base"], ["M2", "M2 plain hybrid, base"], ["M4", "M4 projection penalty 0.01, base"], ["M5-k10", "M5 gauge-fixed, k rate x10"], ["M2-k10", "M2 plain hybrid, k rate x10"]], "stream-gauge-variant")}
+          {sel("Data draw", draw, v => setDraw(Number(v)), Array.from({ length: 10 }, (_, i) => [String(301000 + i), String(301000 + i)] as [string, string]), "stream-draw")}
+        </> : <>
         {sel("Model", variant, setVariant, [["M0", "M0 physics only"], ["M1", "M1 neural only"], ["M2", "M2 plain hybrid"], ["M3", "M3 residual penalty"], ["M4", "M4 projection penalty"]], "stream-variant")}
         {sel("Seed", seed, v => setSeed(Number(v)), [["11", "11"], ["22", "22"], ["33", "33"]], "stream-seed")}
+        </>}
         {sel("Shifted data", shift, setShift, [["ood_energy", "higher energy"], ["ood_size", "larger graph"], ["ood_topology", "other topology"]], "stream-shift")}
         <button type="button" className="mon-refresh" onClick={run} disabled={busy} data-testid="stream-run"><RefreshCw size={14} />{busy ? "Reading" : "Replay"}</button>
       </div>
       {err && <div className="research-warning" role="alert"><TriangleAlert size={16} />{err}</div>}
-      {!s && !err && <div className="extras-note" data-testid="stream-loading">Replaying trajectories.</div>}
-      {s && <div className={busy ? "mon-busy" : ""}>
+      {!shown && !err && <div className="extras-note" data-testid="stream-loading">Replaying trajectories.</div>}
+      {shown && s && <div className={busy ? "mon-busy" : ""} data-testid="stream-result" data-model-id={s.model_id}>
         <div className="mon-tiles">
           <Tile label="Healthy alarms" value={`${s.summary.false_alarms} of ${s.summary.healthy_count}`} tone={s.summary.false_alarms === 0 ? "good" : "bad"} sub="false alarms" testId="stream-false" />
           <Tile label="Shifted alarms" value={`${s.summary.detections} of ${s.summary.shifted_count}`} sub={s.summary.first_alarm_after_shift === null ? "never alarmed" : `first after ${s.summary.first_alarm_after_shift}`} testId="stream-detect" />
@@ -130,7 +156,7 @@ function StreamPanel() {
         <TrendChart stream={s} series={s.points.map(p => p.one_step_rmse)} title="One-step error per trajectory" unit="RMSE, log scale" testId="trend-onestep" log limit={s.baseline.limit_one_step_rmse} />
         <TrendChart stream={s} series={s.points.map(p => p.forecast_rmse_50)} title="50-step forecast error" unit="RMSE, log scale" testId="trend-forecast" log />
         <TrendChart stream={s} series={s.points.map(p => p.residual_share)} title="Learned share of edge force" unit="fraction" testId="trend-share" />
-        <p className="extras-note">{s.note} Computed in {s.compute_ms} ms. Synthetic data. A shifted split here means a saved synthetic split with different energy, size or topology, not a measured fault.</p>
+        <p className="extras-note">Model {s.model_id}. {s.note} Computed in {s.compute_ms} ms. Synthetic data. A shifted split here means a saved synthetic split with different energy, size or topology, not a measured fault.</p>
       </div>}
     </div>
   );
@@ -186,7 +212,7 @@ export default function MonitorView() {
           className={tab === t.id ? "on" : ""} data-testid={`mon-tab-${t.id}`} onClick={() => setTab(t.id)} onKeyDown={e => onKey(e, i)}>{t.label}</button>)}
       </div>
       <section id={`mon-panel-${tab}`} role="tabpanel" aria-labelledby={`mon-tab-${tab}`} className="mon-body">
-        {tab === "audit" && <AuditPanel />}{tab === "stream" && <StreamPanel />}{tab === "api" && <ApiPanel />}
+        {tab === "audit" && <FleetPanel />}{tab === "stream" && <StreamPanel />}{tab === "api" && <ApiPanel />}
       </section>
     </main>
   );

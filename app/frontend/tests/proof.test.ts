@@ -13,7 +13,7 @@ const regimes = [{ id: "R0", physics: { k: 1, c: 0, beta: 0, delta_k: 0 } }, { i
 test("mismatch text names exactly what the generator adds", () => {
   assert.match(mismatchText({ k: 1, c: 0, beta: 0, delta_k: 0 }), /exactly the known linear spring/);
   assert.match(mismatchText({ k: 1, c: 0.15, beta: 0, delta_k: 0 }), /damping c = 0.15/);
-  assert.match(mismatchText({ k: 1, c: 0, beta: 0.25, delta_k: 0.3 }), /cubic.*stiffness shift/);
+  assert.match(mismatchText({ k: 1, c: 0, beta: 0.25, delta_k: 0.3 }), /cubic.*extra stiffness of 0\.3 on every spring.*data fix only the sum/);
 });
 
 test("when M0 wins the lesson says no residual is needed, otherwise it reports the M0 multiple", () => {
@@ -51,4 +51,11 @@ test("a missing study yields an empty but valid step", () => {
 test("test lines state the direction from the sign of the difference", () => {
   assert.match(testLines([row({ mean_difference: -1e-5 })])[0].text, /M4 is lower on average/);
   assert.match(testLines([row({ metric: "abs_fitted_k_error_vs_1" })])[0].text, /fitted k against 1.0/);
+});
+
+test("in R3 a best M0 is explained by the aligned stiffness and not by complete physics", () => {
+  const r3 = [{ id: "R3", physics: { k: 1, c: 0, beta: 0, delta_k: 0.3 } }];
+  const lessons = buildProof(r3, { R3: study("M0", 1.3) }, [], ["a", "b"])[0].lessons.join(" ");
+  assert.match(lessons, /refitting k absorbs it/);
+  assert.doesNotMatch(lessons, /nothing missing from the physics/);
 });

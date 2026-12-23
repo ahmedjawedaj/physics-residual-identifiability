@@ -21,7 +21,7 @@ export function mismatchText(p: RegimePhysics): string {
   const parts: string[] = [];
   if (p.c > 0) parts.push(`damping c = ${p.c}, which the known spring term does not contain`);
   if (p.beta > 0) parts.push(`a cubic stiffening term beta = ${p.beta}, which a linear spring cannot represent`);
-  if (p.delta_k !== 0) parts.push(`a stiffness shift of ${p.delta_k} on some springs, so one shared k is wrong for them`);
+  if (p.delta_k !== 0) parts.push(`an extra stiffness of ${p.delta_k} on every spring. It has the same form as the known spring, so the data fix only the sum`);
   return parts.length ? `The generator adds ${parts.join(" and ")}.` : "The generator is exactly the known linear spring. Nothing is missing from the physics.";
 }
 
@@ -57,7 +57,9 @@ export function buildProof(regimes: { id: string; physics: RegimePhysics }[], st
     if (top) {
       lessons.push(`Lowest step-50 position RMSE: ${top.model} (${top.role}) at ${sci(top.rmse50)}, mean over seeds on ${study.n_trajectories_per_row} held-out trajectories.`);
       if (m0 && top.model !== "M0") lessons.push(`The known-physics model M0 reaches ${sci(m0.rmse50)}, which is ${(m0.rmse50 / top.rmse50).toFixed(1)} times the best value.`);
-      if (top.model === "M0") lessons.push("With nothing missing from the physics, the known model is already the best choice and extra capacity does not help.");
+      if (top.model === "M0") lessons.push(r.physics.delta_k !== 0
+        ? "The missing stiffness has the same form as the known spring, so refitting k absorbs it. The known model is the best choice here and extra capacity does not help."
+        : "With nothing missing from the physics, the known model is already the best choice and extra capacity does not help.");
     }
     const fitted = obs.filter(o => o.fittedK !== null);
     if (fitted.length) {
@@ -68,7 +70,7 @@ export function buildProof(regimes: { id: string; physics: RegimePhysics }[], st
     const tests = testLines(rows.filter(x => x.regime === r.id));
     const caveats = [
       "Held-out trajectories of one synthetic generator, three seeds per model. This is not a claim about real hardware.",
-      ...(tests.length ? ["Paired tests use ten data draws, so the smallest possible exact p is 0.00195. Only the 14 frozen-protocol tests are confirmatory."] : ["No frozen-protocol paired test covers this regime. Read the table as descriptive."]),
+      ...(tests.length ? ["Paired tests use ten data draws, so the smallest possible exact p is 0.00195. Only the frozen-protocol tests are confirmatory."] : ["No frozen-protocol paired test covers this regime. Read the table as descriptive."]),
       ...limitations.slice(1, 2),
     ];
     return { regime: r.id, title: `${r.id}: ${r.physics.c > 0 ? "damped" : r.physics.beta > 0 ? "cubic stiffening" : r.physics.delta_k !== 0 ? "stiffness shift" : "ideal spring"}`, mismatch: mismatchText(r.physics), observations: obs, best, lessons, tests, caveats };

@@ -26,7 +26,7 @@ export function streamFindings(s: StreamSummary, limit: number): string[] {
     : `No shifted trajectory raised an alarm. For this model the one-step error does not separate the shifted data.`);
   const ratio = s.healthy_forecast_rmse_50 > 0 ? s.shifted_forecast_rmse_50 / s.healthy_forecast_rmse_50 : NaN;
   out.push(`Mean 50-step forecast error is ${sci(s.healthy_forecast_rmse_50)} on healthy data and ${sci(s.shifted_forecast_rmse_50)} on shifted data${Number.isFinite(ratio) ? ` (${ratio.toFixed(1)} times)` : ""}.`);
-  if (s.z_forecast_spearman !== null) out.push(`The alarm score and the 50-step forecast error have rank correlation ${f(s.z_forecast_spearman, 2)}, so the score tracks forecast damage.`);
+  if (s.z_forecast_spearman !== null) out.push(`The alarm score and the 50-step forecast error have rank correlation ${f(s.z_forecast_spearman, 2)}, so the score ${s.z_forecast_spearman >= 0.7 ? "tracks forecast damage" : s.z_forecast_spearman >= 0.3 ? "follows forecast damage only loosely" : "does not track forecast damage for this model and shift"}.`);
   out.push(`The learned residual carries ${f(100 * s.healthy_residual_share, 0)} percent of the force on healthy data and ${f(100 * s.shifted_residual_share, 0)} percent on shifted data.`);
   return out;
 }

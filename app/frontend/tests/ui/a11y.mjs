@@ -130,6 +130,19 @@ test("keyboard: scene nodes are buttons that select with Enter and Space only", 
   assert.ok(chips.length >= 2 && chips.every(c => c.hasAttribute("aria-pressed")), "edge chips expose state");
 });
 
+test("axe: gauge lane in the Lab and the Monitor gauge fleet", async () => {
+  await nav("Lab");
+  await choose(q("#lane"), "gauge");
+  await waitFor(() => qa("#gauge-model option").length === 5, "gauge methods");
+  await audit("Lab gauge form");
+  await choose(q("#lane"), "original");
+  await nav("Monitor");
+  await waitFor(() => q('[data-testid="fleet-gauge"]'), "fleet switch");
+  await click(q('[data-testid="fleet-gauge"]'));
+  await waitFor(() => q('[data-testid="gauge-fleet"]'), "gauge fleet", 60000);
+  await audit("Monitor gauge fleet");
+});
+
 test("axe: Compare with a matched pair, and Runs with saved runs", async () => {
   assert.ok(ran);
   await nav("Compare");

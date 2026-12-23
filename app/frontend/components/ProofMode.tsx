@@ -3,6 +3,7 @@ import { useEffect, useMemo, useState } from "react";
 import { ArrowLeft, ArrowRight, FlaskConical, Info, ShieldCheck } from "lucide-react";
 import { getOriginalStudy, getPhase21, type OriginalStudy, type Phase21, type Regime } from "@/lib/api";
 import { buildProof, type ProofStep } from "@/lib/proof";
+import GaugeStory from "./GaugeStory";
 
 const sci = (x: number) => (x < 1e-3 ? x.toExponential(2) : x.toFixed(4));
 const short = (v?: string) => (v ? `${v.slice(0, 12)}…${v.slice(-7)}` : "—");
@@ -40,8 +41,9 @@ export default function ProofMode({ regimes, onOpenLab }: { regimes: Regime[]; o
             <thead><tr><th scope="col">model</th><th scope="col">role</th><th scope="col">step 50</th><th scope="col"><span className="sr-only">step 50 bar</span></th><th scope="col">step 200</th><th scope="col">fitted k</th></tr></thead>
             <tbody>{step.observations.map(o => <tr key={o.model} className={o.model === step.best ? "best" : ""}><th scope="row">{o.model}{o.model === step.best ? " (lowest)" : ""}</th><td>{o.role}</td><td>{sci(o.rmse50)}</td><td><i className="proof-bar" style={{ width: `${bar(o.rmse50)}%` }} /></td><td>{sci(o.rmse200)}</td><td>{o.fittedK === null ? "none" : o.fittedK.toFixed(3)}</td></tr>)}</tbody></table>
           <ul className="proof-lessons">{step.lessons.map((l, k) => <li key={k}>{l}</li>)}</ul>
-          {step.tests.length > 0 && <div className="proof-tests" data-testid="proof-tests"><h3><FlaskConical size={15} /> Pre-registered paired tests, matched 180-iteration budget</h3>
+          {step.tests.length > 0 && <div className="proof-tests" data-testid="proof-tests"><h3><FlaskConical size={15} /> Frozen-protocol paired tests, matched 180-iteration budget</h3>
             {step.tests.map((t, k) => <p key={k} className={t.rejected ? "rej" : ""}>{t.text} Holm-adjusted p = {t.pHolm.toFixed(4)}, {t.rejected ? "rejected at 0.05" : "not rejected"}.</p>)}</div>}
+          <GaugeStory regime={step.regime} />
           <div className="proof-caveats"><h3><Info size={15} /> Read this with</h3><ul>{step.caveats.map((c, k) => <li key={k}>{c}</li>)}</ul></div>
           <div className="proof-actions"><button onClick={() => setI(Math.max(0, i - 1))} disabled={i === 0}><ArrowLeft size={15} /> Previous</button>
             <button onClick={() => onOpenLab(step.regime)} data-testid="proof-open-lab">Inspect a {step.regime} run in the Lab</button>

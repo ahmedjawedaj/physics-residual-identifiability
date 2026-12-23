@@ -3,6 +3,7 @@ import { useEffect, useMemo } from "react";
 import { Activity, ChevronLeft, ChevronRight, Download, Layers3, Pause, Play, ShieldCheck, TriangleAlert } from "lucide-react";
 import type { Model, Run } from "@/lib/api";
 import { bundleUrl } from "@/lib/api";
+import { SETTING_LABEL, laneOf, manifestName } from "@/lib/gauge_models";
 import { column, edgesToCsv, errorField, nodeCount, peak, rmseAll, rmsPerFrame, toCsv, totalForce } from "@/lib/series";
 import Scene from "./Scene";
 import SyncChart from "./SyncChart";
@@ -72,11 +73,12 @@ export default function ExperimentBoard(p: BoardProps) {
         <div className="board-id">
           <span className="eyebrow">MODEL EXPERIMENT · {run.regime} · {run.metadata.split.toUpperCase()} · TRAJECTORY {run.metadata.sample_index} · {last} STEPS</span>
           <h2 data-testid="board-model">{run.model_id}</h2>
+          {laneOf(run) === "gauge" && <span className="lane-tag" data-testid="board-lane">Gauge study · data draw {run.metadata.draw} · {SETTING_LABEL[run.metadata.setting ?? "base"]} · {run.metadata.iterations} training iterations</span>}
         </div>
         <div className="board-badges">
           <span className="mode-pill" data-testid="mode-pill" title="The backend finished this run before returning it. Events are recorded after completion, not streamed.">EXECUTED RUN</span>
           <span className="run-id" data-testid="run-id" data-run-id={run.run_id} title={run.run_id}>{short(run.run_id)}</span>
-          {verified ? <span className="evidence-verified" data-testid="verified-chip"><ShieldCheck size={15} /> checkpoint matches frozen manifest</span>
+          {verified ? <span className="evidence-verified" data-testid="verified-chip"><ShieldCheck size={15} /> checkpoint matches {manifestName(run)}</span>
             : <span className="evidence-unverified" data-testid="verified-chip"><TriangleAlert size={15} /> not manifest-verified (legacy run)</span>}
         </div>
       </header>
@@ -110,7 +112,7 @@ export default function ExperimentBoard(p: BoardProps) {
             <div className="metric"><span className="eyebrow">VELOCITY RMSE</span><strong>{f(run.metrics.velocity_rmse)}</strong></div>
             <div className="metric"><span className="eyebrow">FINAL POSITION</span><strong>{f(run.metrics.final_position_rmse)}</strong></div>
             <div className="metric"><span className="eyebrow">PEAK ERROR</span><strong data-testid="peak-error">{f(view.peak.value, 5)}</strong><span className="metric-unit">node {view.peak.node + 1}, t={f(t.time[view.peak.frame], 2)} s</span></div>
-            <div className="metric"><span className="eyebrow">FITTED STIFFNESS</span><strong>{f(run.metrics.fitted_k, 4)}</strong><span className="metric-unit">not the true k</span></div>
+            <div className="metric"><span className="eyebrow">FITTED STIFFNESS</span><strong>{f(run.metrics.fitted_k, 4)}</strong><span className="metric-unit">{run.metadata.variant === "M5" ? "total stiffness at rest" : "not the true k"}</span></div>
           </div>
           <div className={`consistency ${consistent ? "ok" : "bad"}`} data-testid="rmse-consistency">{consistent ? <ShieldCheck size={14} /> : <TriangleAlert size={14} />}<span>RMSE recomputed in your browser from the plotted arrays: {f(recomputed, 6)} {consistent ? "= stored value" : `≠ stored ${f(stored, 6)}`}</span></div>
           <div className="inspector-rule" />
@@ -187,8 +189,9 @@ function Identity({ run, info }: { run: Run; info?: Model }) {
   const pv = run.provenance;
   const rows: [string, string][] = [
     ["MODEL ID", run.model_id], ["FAMILY AND SEED", info ? `${info.variant}, optimizer seed ${info.seed}` : "not in the current registry"],
-    ["CHECKPOINT SHA-256", run.metadata.checkpoint_sha256], ["FROZEN MANIFEST MATCH", run.verification ? (run.verification.checkpoint_matches_frozen_manifest ? "yes" : "NO") : "not recorded (legacy run)"],
-    ["BEST VALIDATION MSE (TRAINING TIME)", f(info?.best_val_mse, 9)], ["FITTED STIFFNESS k̂", `${f(run.metrics.fitted_k, 5)} (a learned decomposition, not an identified physical constant)`],
+    ...(laneOf(run) === "gauge" ? [["STUDY", `Phase 22 gauge study, not part of the original 60. Data draw ${run.metadata.draw}, ${run.metadata.iterations} iterations, k learning rate x${run.metadata.k_lr_mult}`]] as [string, string][] : []),
+    ["CHECKPOINT SHA-256", run.metadata.checkpoint_sha256], [laneOf(run) === "gauge" ? "GAUGE MANIFEST MATCH" : "FROZEN MANIFEST MATCH", run.verification ? (run.verification.checkpoint_matches_frozen_manifest ? "yes" : "NO") : "not recorded (legacy run)"],
+    [laneOf(run) === "gauge" ? "BEST VALIDATION SCORE (SCALED, NOT COMPARABLE WITH THE ORIGINAL 60)" : "BEST VALIDATION MSE (TRAINING TIME)", f(info?.best_val_mse, 9)], ["FITTED STIFFNESS k̂", `${f(run.metrics.fitted_k, 5)} ${run.metadata.variant === "M5" ? "(gauge-fixed: the model's total stiffness at rest, right only if training has converged)" : "(a learned decomposition, not an identified physical constant)"}`],
     ["PREDICTION", pv ? `${pv.prediction.kind}, ${pv.prediction.integrator}, torch ${pv.prediction.torch}` : "—"], ["REFERENCE", pv ? `${pv.reference.kind}, ${pv.reference.solver}` : "—"],
     ["REFERENCE NOTE", pv?.reference.note ?? "—"], ["FORCE LAYOUT", pv ? `${pv.forces.layout}. known: ${pv.forces.known}. learned: ${pv.forces.learned}` : "—"],
     ["DATASET FILE SHA-256", run.metadata.dataset_sha256], ["EXECUTION", run.execution ?? "synchronous, finished before the response was returned"],

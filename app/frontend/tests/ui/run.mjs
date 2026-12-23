@@ -294,6 +294,162 @@ test("Monitor: audit numbers equal the API, the stream replays, telemetry record
   assert.ok(tel.routes.every(r => r.count > 0 && r.p50_ms !== null));
 });
 
+let runM5;
+test("Gauge lane in the Lab: M5 runs live, is labelled as another study, and its numbers equal the API", async () => {
+  await nav("Lab");
+  assert.equal(q("#lane").value, "original", "the original 60 stay the default");
+  assert.equal(q("#gauge-model"), null);
+  await choose(q("#lane"), "gauge");
+  await choose(q("#regime"), "R3");
+  await waitFor(() => qa("#gauge-model option").length === 5, "gauge methods");
+  assert.equal(q("#model"), null, "the original model list is not offered at the same time");
+  assert.equal(q("#gauge-model").value, "M5|base");
+  assert.equal(qa("#draw option").length, 10);
+  assert.match(q('[data-testid="lane-note"]').textContent, /not part of the original 60.*180 iterations.*160/);
+  await choose(q("#gauge-model"), "M5|tuned");
+  await choose(q("#draw"), "301004");
+  const before = q('[data-testid="run-id"]')?.getAttribute("data-run-id");
+  await click(q('[data-testid="run-experiment"]'));
+  await waitFor(() => q('[data-testid="run-id"]') && q('[data-testid="run-id"]').getAttribute("data-run-id") !== before && !q('[data-testid="run-experiment"]').disabled, "M5 run");
+  runM5 = await getJson(`/api/runs/${q('[data-testid="run-id"]').getAttribute("data-run-id")}`);
+  assert.equal(runM5.model_id, "R3-M5-d301004-k10");
+  assert.equal(q('[data-testid="board-model"]').textContent, runM5.model_id);
+  assert.equal(q('[data-testid="position-rmse"]').textContent, runM5.metrics.position_rmse.toFixed(6));
+  assert.match(q('[data-testid="rmse-consistency"]').className, /\bok\b/);
+  assert.match(q('[data-testid="board-lane"]').textContent, /Gauge study.*301004.*k rate x10.*180 training iterations/);
+  assert.match(q('[data-testid="verified-chip"]').textContent, /matches gauge model manifest/);
+  assert.ok(Math.abs(runM5.metrics.fitted_k - 1.3) < 0.03, "tuned M5 recovers the total stiffness 1.30 in R3");
+  await click(byText('[role="tab"]', "Provenance"));
+  await waitFor(() => q('[data-testid="spine-verify"]'), "spine");
+  assert.match(q('[data-testid="spine-checkpoint-manifest"]').textContent, /Gauge model manifest/);
+  await click(q('[data-testid="spine-verify"]'));
+  await waitFor(() => q('[data-testid="spine-verdict"]').textContent.trim() === "Chain ok", "M5 chain ok after server verification");
+  await click(byText('[role="tab"]', "Model identity"));
+  await waitFor(() => /Phase 22 gauge study, not part of the original 60/.test(q('[data-testid="identity"]')?.textContent ?? ""), "identity names the study");
+});
+
+test("Gauge lane in Compare: same-draw pairs rank, an original run against M5 never does", async () => {
+  await nav("Compare");
+  await waitFor(() => qa("#pair-model option").length === 5, "four same-draw partners and the prompt");
+  assert.ok(qa("#pair-model option").slice(1).every(o => o.value.includes("-d301004")), "only this draw is offered");
+  await choose(q("#pair-model"), "R3-M2-d301004");
+  await click(q('[data-testid="run-pair"]'));
+  await waitFor(() => q('[data-testid="compare-guard"]')?.dataset.canRank === "true", "matched gauge pair", 90000);
+  assert.match(q('[data-testid="compare-notes"]').textContent, /Training settings differ/);
+  const sel = q("#compare"), original = qa("#compare option").find(o => /-s11/.test(o.textContent));
+  assert.ok(original, "an original run is in the list");
+  await choose(sel, original.value);
+  await waitFor(() => q('[data-testid="compare-guard"]')?.dataset.canRank === "false", "mixed studies are blocked");
+  assert.match(q('[data-testid="compare-guard"]').textContent, /model study: gauge study vs original 60/);
+  assert.equal(qa('[data-testid^="delta-"]').filter(r => /· lower/.test(r.textContent)).length, 0);
+});
+
+test("Pair maker: a pick that no longer fits the run on screen is cleared and cannot be started", async () => {
+  await nav("Compare");
+  assert.equal(q("#pair-model").value, "R3-M2-d301004");
+  await nav("Lab"); await choose(q("#draw"), "301005");
+  const before = q('[data-testid="run-id"]').getAttribute("data-run-id");
+  await click(q('[data-testid="run-experiment"]'));
+  await waitFor(() => q('[data-testid="run-id"]')?.getAttribute("data-run-id") !== before && !q('[data-testid="run-experiment"]').disabled, "run on another draw");
+  await nav("Compare");
+  assert.equal(q("#pair-model").value, "");
+  assert.equal(q('[data-testid="run-pair"]').disabled, true);
+});
+
+test("Gauge lane: opening a saved M5 run restores its study, method and draw, and an original run switches back", async () => {
+  const open = async id => {
+    await nav("Runs");
+    const page = await getJson("/api/registry/runs?limit=20"), at = page.runs.findIndex(r => r.run_id === id);
+    assert.ok(at >= 0, "run is on the first registry page");
+    await waitFor(() => qa('[data-testid="registry-panel"] .registry-list button').length > at, "registry rows");
+    await click(qa('[data-testid="registry-panel"] .registry-list button')[at]);
+    await waitFor(() => q('[data-testid="run-id"]')?.getAttribute("data-run-id") === id, "run opened");
+  };
+  await nav("Lab"); await choose(q("#gauge-model"), "M4|base"); await choose(q("#draw"), "301000"); await choose(q("#regime"), "R0");
+  await open(runM5.run_id);
+  assert.deepEqual([q("#lane").value, q("#regime").value, q("#gauge-model").value, q("#draw").value], ["gauge", "R3", "M5|tuned", "301004"]);
+  await open(runA.run_id);
+  assert.deepEqual([q("#lane").value, q("#model").value, q("#gauge-model")], ["original", runA.model_id, null]);
+});
+
+test("Monitor gauge fleet: M5 numbers equal the API, the blind spot is stated, the original counts stay on their own page", async () => {
+  await nav("Monitor");
+  await waitFor(() => q('[data-testid="audit-panel"]'), "original audit first");
+  await click(q('[data-testid="fleet-gauge"]'));
+  await waitFor(() => q('[data-testid="gauge-fleet"]'), "gauge fleet", 60000);
+  assert.equal(q('[data-testid="audit-panel"]'), null);
+  const a = await getJson("/api/gauge/audit");
+  for (const regime of ["R1", "R3", "R0", "R2"]) {
+    await click(q(`[data-testid="gauge-fleet-${regime}"]`));
+    assert.equal(qa('[data-testid="gauge-fleet-table"] tbody tr').length, 5);
+    assert.equal(qa('[data-testid="gauge-fleet-chart"] circle').length, 50);
+    for (const g of a.groups.filter(x => x.regime === regime)) {
+      const cells = qa("td", q(`[data-testid="gauge-row-${g.variant}-${g.setting}"]`)).map(c => c.textContent);
+      assert.ok(Math.abs(Number(cells[0]) - g.mean_reported_k) < 6e-4, `${regime} ${g.variant} k`);
+      assert.equal(cells[3], `${g.reported_wrong} of ${g.models}`);
+      assert.equal(cells[5], g.geomean_test_position_rmse_50.toExponential(2));
+    }
+  }
+  assert.match(q('[data-testid="gauge-blind-spot"]').textContent, /can never flag/);
+  assert.match(q('[data-testid="gauge-fleet-findings"]').textContent, /exploratory/);
+  await click(q('[data-testid="mon-tab-stream"]'));
+  await waitFor(() => q('[data-testid="stream-false"]'), "stream tiles", 90000);
+  await choose(q('[data-testid="stream-lane"]'), "gauge");
+  const want = await getJson("/api/monitor/stream?model_id=R2-M5-d301000&shift_split=ood_energy&n=20");
+  await waitFor(() => q('[data-testid="stream-detect"] strong').textContent === `${want.summary.detections} of 20` && !q(".mon-busy"), "M5 stream", 90000);
+  assert.equal(q('[data-testid="stream-seed"]'), null);
+  assert.equal(q('[data-testid="stream-result"]').dataset.modelId, "R2-M5-d301000");
+  // A slow answer for the previous model must not replace the current one, and an error must not leave old numbers on screen.
+  const realFetch = globalThis.fetch;
+  try {
+    globalThis.fetch = (u, o) => (String(u).includes("model_id=R2-M2-s11") ? new Promise(r => setTimeout(r, 2500)).then(() => realFetch(u, o)) : realFetch(u, o));
+    await choose(q('[data-testid="stream-lane"]'), "original");
+    await click(q('[data-testid="stream-run"]'));
+    await choose(q('[data-testid="stream-lane"]'), "gauge");
+    await waitFor(() => q('[data-testid="stream-result"]')?.dataset.modelId === "R2-M5-d301000" && !q(".mon-busy"), "M5 again", 90000);
+    await act(async () => { await sleep(5500); });
+    assert.equal(q('[data-testid="stream-result"]').dataset.modelId, "R2-M5-d301000");
+    globalThis.fetch = (u, o) => (String(u).includes("/api/monitor/stream") ? Promise.resolve(new Response('{"detail":"gauge model manifest unavailable"}', { status: 503 })) : realFetch(u, o));
+    await choose(q('[data-testid="stream-draw"]'), "301003");
+    await waitFor(() => /503/.test(q('[data-testid="stream-panel"] [role="alert"]')?.textContent ?? ""), "error shown");
+    assert.equal(q('[data-testid="stream-result"]'), null, "no stale numbers under an error");
+  } finally { globalThis.fetch = realFetch; }
+  assert.ok(q('[data-testid="stream-draw"]'));
+});
+
+test("Proof: the M5 chapter equals the API in every regime and R3 is described correctly", async () => {
+  await nav("Proof");
+  await waitFor(() => q('[data-testid="proof-card"]'), "proof");
+  const a = await getJson("/api/gauge/audit");
+  for (const regime of ["R0", "R1", "R2", "R3"]) {
+    await click(q(`[data-testid="proof-tab-${regime}"]`));
+    await waitFor(() => q('[data-testid="gauge-story-table"]'), "M5 chapter", 60000);
+    const shown = qa('[data-testid="gauge-story-table"] tbody tr').map(r => [r.children[0].textContent, r.children[1].textContent]);
+    assert.deepEqual(shown, a.groups.filter(g => g.regime === regime).map(g => [`${g.variant} ${g.setting === "base" ? "base" : "k rate x10"}`, g.mean_reported_k.toFixed(3)]));
+    assert.equal(qa('[data-testid="gauge-story-tests"] p').length, regime === "R1" || regime === "R2" ? 3 : 0, `${regime} tests`);
+  }
+  assert.match(q('[data-testid="proof-mismatch"]').textContent, /extra stiffness of 0\.3 on every spring/);
+  assert.equal(qa('[data-testid="proof-observations"] tbody tr').length, 5, "the original table still has M0 to M4 only");
+  await click(q('[data-testid="proof-tab-R1"]'));
+  assert.match(q('[data-testid="gauge-story-tests"]').textContent, /Slope 0\.21 \(M2 0\.88\).*3\.5 times\. M5 is lower in 0 of 10 draws/);
+});
+
+test("Learn: M5 is introduced, explained and runs live in its own table", async () => {
+  await nav("Learn");
+  await waitFor(() => q('[data-testid="story-m5"]'), "M5 in the model list", 60000);
+  const step = n => click(qa(".proof-menu button")[n]);
+  await step(2);
+  await waitFor(() => q('[data-testid="gauge-story-table"]'), "M5 chapter", 60000);
+  await step(3);
+  await click(q('[data-testid="story-live-gauge"]'));
+  await waitFor(() => qa('[data-testid="story-live-table"] tbody tr').length === 3, "three gauge runs", 90000);
+  assert.deepEqual(qa('[data-testid="story-live-table"] tbody tr').map(r => r.children[0].textContent), ["R2-M2-d301000", "R2-M5-d301000", "R2-M5-d301000-k10"]);
+  assert.ok(qa('[data-testid="story-live-table"] tbody tr').every(r => /matches gauge model manifest/.test(r.textContent)));
+  await click(q('[data-testid="story-live-run"]'));
+  await waitFor(() => /R2-M0-s11/.test(q('[data-testid="story-live-table"]')?.textContent ?? "") && qa('[data-testid="story-live-table"] tbody tr').length === 3, "original runs replace them", 90000);
+  assert.doesNotMatch(q('[data-testid="story-live-table"]').textContent, /d301000/);
+});
+
 test("static accessibility checks over the whole rendered page", async () => {
   for (const view of ["Studio", "Lab", "Runs", "Compare", "Proof", "Monitor", "Research", "Learn"]) {
     await nav(view); await act(async () => { await sleep(150); });

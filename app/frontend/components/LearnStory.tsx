@@ -2,6 +2,8 @@
 import { useEffect, useMemo, useState } from "react";
 import { ArrowRight, Play, RotateCcw } from "lucide-react";
 import { createRun, getOriginalStudy, type OriginalStudy, type Run } from "@/lib/api";
+import { manifestName } from "@/lib/gauge_models";
+import GaugeStory from "./GaugeStory";
 
 const REGIMES = ["R0", "R1", "R2", "R3"];
 const STEPS = ["The experiment", "The prediction", "The parameter", "The evidence"];
@@ -82,11 +84,12 @@ export default function LearnStory({ run, onOpenLab }: { run: Run | null; onOpen
     return { reference, best, worst, closest };
   }, [study, regime]);
 
-  const runLive = async () => {
-    setLiveBusy(true); setError("");
+  /** The two studies run on different data, so a table never holds models of both. */
+  const runLive = async (ids: string[]) => {
+    setLiveBusy(true); setError(""); setLive([]);
     try {
       const rows: Run[] = [];
-      for (const m of ["M0", "M2", "M4"]) rows.push(await createRun({ regime, model_id: `${regime}-${m}-s11`, split: "test", sample_index: 0, horizon: 50 }));
+      for (const id of ids) rows.push(await createRun({ regime, model_id: id, split: "test", sample_index: 0, horizon: 50 }));
       setLive(rows);
     } catch (e) { setError(e instanceof Error ? e.message : String(e)); } finally { setLiveBusy(false); }
   };
@@ -107,7 +110,7 @@ export default function LearnStory({ run, onOpenLab }: { run: Run | null; onOpen
           {!study || !facts ? <p>{error ? "" : "Loading frozen results…"}</p> : <>
             {step === 0 && <>
               <p>A six-node chain of masses joined by springs. The known law is linear with stiffness k. {study.interpretation}</p>
-              <ul className="story-list">{study.models.map(m => <li key={m.model}><strong>{m.model}</strong> {MODEL_ROLE[m.model]}</li>)}</ul>
+              <ul className="story-list">{study.models.map(m => <li key={m.model}><strong>{m.model}</strong> {MODEL_ROLE[m.model]}</li>)}<li data-testid="story-m5"><strong>M5</strong> physics + residual with its slope at rest removed (gauge-fixed). It comes from a later study, see step 03.</li></ul>
               <p className="story-note">Generator: linear k = {f(study.generator.linear_k, 2)}, damping c = {f(study.generator.damping_c, 2)}, cubic β = {f(study.generator.cubic_beta, 2)}, extra linear Δk = {f(study.generator.delta_k, 2)}.</p>
             </>}
             {step === 1 && <>
@@ -121,15 +124,17 @@ export default function LearnStory({ run, onOpenLab }: { run: Run | null; onOpen
                 : `${facts.best.model} forecasts best, with a fitted k of ${f(facts.best.mean_k_estimate, 3)}, which is ${f(Math.abs((facts.best.mean_k_estimate as number) - facts.reference.value), 3)} from the ${facts.reference.label} ${f(facts.reference.value, 3)}.`}{" "}
                 {facts.closest.model === facts.best.model ? "Here the best forecaster also has the k closest to the reference." : `The model whose k is closest to the reference is ${facts.closest.model}, and it is not the best forecaster.`}</p>
               <p className="story-note">{regime === "R2" ? "In R2 the cubic term means there is no single correct linear k, so compare with the projected stiffness, not 1.0. A flexible residual can also absorb part of the linear force, which shifts k without changing the forecast." : regime === "R3" ? "In R3 two different splits between known and learned terms produce identical trajectories, so k cannot be identified from forecasts at all." : "Closeness to the reference is a diagnostic, not proof of identification."}</p>
+              <GaugeStory regime={regime} />
             </>}
             {step === 3 && <>
               <div className="proof-fact"><span>FROZEN EVIDENCE</span><strong>evaluation.json {study.provenance.evaluation_sha256.slice(0, 16)}…</strong><small>{study.provenance.status.replaceAll("_", " ")} · {study.scope}</small></div>
               <p>Every number above comes from that file, whose hash must equal the frozen run manifest or the API refuses to serve it. To see the pipeline behind one cell, run live and verified models on one trajectory.</p>
-              <button className="proof-next" onClick={runLive} disabled={liveBusy} data-testid="story-live-run">{liveBusy ? <><RotateCcw size={15} className="spin" /> Running three models…</> : <><Play size={15} /> Run {regime} M0, M2, M4 live</>}</button>
+              <button className="proof-next" onClick={() => runLive(["M0", "M2", "M4"].map(m => `${regime}-${m}-s11`))} disabled={liveBusy} data-testid="story-live-run">{liveBusy ? <><RotateCcw size={15} className="spin" /> Running three models…</> : <><Play size={15} /> Run {regime} M0, M2, M4 live</>}</button>
+              <button className="proof-next" onClick={() => runLive(["M2-d301000", "M5-d301000", "M5-d301000-k10"].map(m => `${regime}-${m}`))} disabled={liveBusy} data-testid="story-live-gauge"><Play size={15} /> Run {regime} M2 and M5 live, gauge study</button>
               {live.length > 0 && <table className="story-table" data-testid="story-live-table"><thead><tr><th>model</th><th>position RMSE</th><th>fitted k</th><th>checkpoint</th><th>run</th></tr></thead>
                 <tbody>{live.map(r => <tr key={r.run_id}><td>{r.model_id}</td><td>{f(r.metrics.position_rmse, 6)}</td><td>{f(r.metrics.fitted_k, 4)}</td>
-                  <td>{r.verification?.checkpoint_matches_frozen_manifest ? "matches frozen manifest" : "not verified"}</td><td><code>{r.run_id.slice(0, 10)}…</code></td></tr>)}</tbody></table>}
-              {live.length > 0 && <p className="story-note">One trajectory and one seed per model: an illustration of the pipeline. The seed table above is the evidence.</p>}
+                  <td>{r.verification?.checkpoint_matches_frozen_manifest ? `matches ${manifestName(r)}` : "not verified"}</td><td><code>{r.run_id.slice(0, 10)}…</code></td></tr>)}</tbody></table>}
+              {live.length > 0 && <p className="story-note">One trajectory and one seed per model: an illustration of the pipeline. The stored tables in steps 02 and 03 are the evidence.</p>}
               {run && <p className="story-note">Your Lab run: {run.model_id}, position RMSE {f(run.metrics.position_rmse, 6)}.</p>}
               <button className="proof-next" onClick={onOpenLab}>Open the Lab <ArrowRight size={15} /></button>
             </>}

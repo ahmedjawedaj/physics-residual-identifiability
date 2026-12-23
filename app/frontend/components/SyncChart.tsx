@@ -22,8 +22,8 @@ export default function SyncChart({ title, unit, time, series, frame, onSeek, he
     <figure className="sync-chart" data-testid={testId}>
       <figcaption>
         <span className="chart-title">{title} <small>{unit}</small></span>
-        <span className="chart-legend">{series.map(s => (
-          <span key={s.label}><i style={{ background: s.color }} />{s.label} <b data-testid={testId ? `${testId}-${s.label.replace(/\W+/g, "-").toLowerCase()}` : undefined}>{s.values[frame] === undefined ? "–" : s.values[frame].toExponential(2)}</b></span>
+        <span className="chart-legend">{series.map((s, i) => (
+          <span key={i}><i style={{ background: s.color }} />{s.label} <b data-testid={testId ? `${testId}-${s.label.replace(/\W+/g, "-").toLowerCase()}` : undefined}>{s.values[frame] === undefined ? "–" : s.values[frame].toExponential(2)}</b></span>
         ))}</span>
       </figcaption>
       <svg viewBox={`0 0 ${W} ${height}`} role="img" aria-label={`${title}. Click or drag to move the shared time cursor.`}
@@ -31,9 +31,9 @@ export default function SyncChart({ title, unit, time, series, frame, onSeek, he
         onPointerMove={e => { if (down.current) seek(e); }} onPointerUp={() => { down.current = false; }} onPointerCancel={() => { down.current = false; }}>
         {axis.ticks.map(t => <g key={t}><line x1={L} x2={W - R} y1={y(t)} y2={y(t)} className={t === 0 ? "zero-line" : "grid-line"} /><text x={L - 6} y={y(t) + 3} textAnchor="end" className="axis-text">{fmtTick(t)}</text></g>)}
         {[0, 0.5, 1].map(f => { const i = Math.round(f * (n - 1)); return <text key={f} x={x(i)} y={height - 5} textAnchor={f === 0 ? "start" : f === 1 ? "end" : "middle"} className="axis-text">{(time[i] ?? 0).toFixed(2)} s</text>; })}
-        {series.map(s => <path key={s.label} d={path(s.values)} fill="none" stroke={s.color} strokeWidth={s.width ?? 1.8} strokeDasharray={s.dash} strokeLinejoin="round" />)}
+        {series.map((s, i) => <path key={i} d={path(s.values)} fill="none" stroke={s.color} strokeWidth={s.width ?? 1.8} strokeDasharray={s.dash} strokeLinejoin="round" />)}
         <line x1={x(frame)} x2={x(frame)} y1={T} y2={T + plotH} className="cursor-line" />
-        {series.map(s => s.values[frame] === undefined ? null : <circle key={`dot-${s.label}`} cx={x(frame)} cy={y(s.values[frame])} r="3" fill={s.color} />)}
+        {series.map((s, i) => s.values[frame] === undefined ? null : <circle key={i} cx={x(frame)} cy={y(s.values[frame])} r="3" fill={s.color} />)}
       </svg>
       {note && <small className="chart-note">{note}</small>}
     </figure>
