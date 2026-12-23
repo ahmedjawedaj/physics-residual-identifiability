@@ -20,6 +20,15 @@
 !runs/phase22/analysis/ANALYSIS_EXT.sha256
 !runs/phase22/analysis/GAUGE_LAB.json
 !runs/phase22/analysis/GAUGE_LAB.sha256
+# Gauge lane (M5): the manifest, the saved models, and the val, test and shifted splits of the ten draws. No training data.
+!runs/phase22/APP_MODELS.json
+!runs/phase22/APP_MODELS.sha256
+!runs/phase22/models/*/*/model.pt
+!runs/phase21/draws/*/data/R[0-3]_val.npz
+!runs/phase21/draws/*/data/R[0-3]_test.npz
+!runs/phase21/draws/*/data/R[0-3]_ood_energy.npz
+!runs/phase21/draws/*/data/R[0-3]_ood_size.npz
+!runs/phase21/draws/*/data/R[0-3]_ood_topology.npz
 !runs/D1/MANIFEST.json
 !runs/D1/FROZEN_PROTOCOL.json
 !external_sources/stuttgart_official/OFFICIAL_RESULTS_SUMMARY.json

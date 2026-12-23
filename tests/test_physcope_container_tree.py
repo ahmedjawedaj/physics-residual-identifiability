@@ -18,3 +18,4 @@ def test_dockerignore_is_a_whitelist_and_excludes_run_records():
     assert lines[0] == "*"
     assert "app/backend/runs" in lines and "**/__pycache__" in lines
     assert not any(l.startswith("!runs/phase21/") and l.endswith("*.npz") for l in lines)
+    assert not any("train" in l for l in lines), "training data must stay out of the image"

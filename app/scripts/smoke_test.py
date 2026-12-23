@@ -20,6 +20,7 @@ import zipfile
 
 REQUEST = {"regime": "R2", "split": "test", "sample_index": 0, "horizon": 50}
 MODELS = ("R2-M0-s11", "R2-M2-s11", "R2-M4-s11")
+GAUGE_MODELS = ("R2-M2-d301000", "R2-M5-d301000", "R2-M5-d301000-k10")   # Phase 22 lane, its own data draw and manifest
 results: list[tuple[bool, str, str]] = []
 
 
@@ -58,6 +59,7 @@ def main() -> int:
     record(status == 200 and health.get("status") == "ok", "API health is ok", json.dumps(health)[:160] or body.decode()[:160])
     record(health.get("models_available") == 60 and health.get("frozen_checkpoints") == 60,
            "60 approved checkpoints, 60 frozen manifest entries")
+    record(health.get("gauge_models_available") == 200, "200 gauge models listed in their own manifest")
 
     status, body = fetch(f"{fe}/")
     record(status == 200 and b"PHYSCOPE" in body, "frontend page loads")
@@ -93,6 +95,25 @@ def main() -> int:
     record(len(refs) == 1, "matched inputs: all models share one identical reference trajectory")
     hashes = {r["metadata"]["checkpoint_sha256"] for r in runs.values()}
     record(len(hashes) == len(MODELS), "models resolve to distinct checkpoints")
+
+    gauge = {}
+    for model in GAUGE_MODELS:
+        status, body = fetch(f"{fe}/api/runs", {**REQUEST, "model_id": model})
+        if record(status == 200, f"run {model} through the frontend proxy", f"HTTP {status}"):
+            gauge[model] = json.loads(body)
+    if len(gauge) != len(GAUGE_MODELS):
+        return 1
+    record(all(r["metadata"].get("family") == "phase22_gauge" and r["metadata"]["iterations"] == 180 for r in gauge.values()),
+           "gauge runs carry their lane, draw and training budget")
+    record(len({json.dumps(r["trajectory"]["reference"]) for r in gauge.values()}) == 1, "gauge models of one draw share one reference trajectory")
+    record(all(r["metadata"]["dataset_sha256"] != runs[MODELS[0]]["metadata"]["dataset_sha256"] for r in gauge.values()),
+           "gauge runs use their own data, not the original split")
+    status, body = fetch(f"{fe}/api/runs/{gauge[GAUGE_MODELS[1]]['run_id']}/verify")
+    record(status == 200 and json.loads(body).get("status") == "verified", "verify endpoint reproduces the M5 run")
+    status, body = fetch(f"{fe}/api/gauge/audit")
+    audit = json.loads(body) if status == 200 else {}
+    record(status == 200 and audit["summary"]["models"] == 200 and not any(r["flagged"] for r in audit["rows"] if r["variant"] == "M5"),
+           "gauge audit reads 200 models and M5 has no residual slope at rest")
 
     sample = runs[MODELS[1]]
     status, body = fetch(f"{fe}/api/runs/{sample['run_id']}")

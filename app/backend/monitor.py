@@ -1,6 +1,7 @@
 """Monitor: label-free model audit, a drift monitor on streamed trajectories, and API telemetry.
 
-Everything here reads the approved, hash-checked checkpoints and the frozen saved splits. The audit
+Everything here reads approved, hash-checked checkpoints and frozen saved splits. The stream accepts models of the
+original lane and of the Phase 22 gauge lane (gauge_models.py), each with its own data and manifest. The audit
 uses model weights only (no labels). Labels (the tangent stiffness of each regime) are used afterwards
 to score the audit. The stream monitor sets its alarm limit on the validation split, then reads a
 healthy block (test) followed by a shifted block, and reports false alarms and detections.
@@ -21,6 +22,7 @@ from fastapi import APIRouter, HTTPException, Query
 from e2lab.models import GraphDynamics, VALID_MODELS, rk4, rollout
 from e2lab.phase22_gauge import effective
 from e2lab.physics import REGIMES
+from . import gauge_models
 
 router = APIRouter(prefix="/api/monitor", tags=["monitor"])
 
@@ -29,6 +31,7 @@ WRONG_THRESHOLD = 0.10     # a reported stiffness is "wrong" if it is further th
 ALARM_Z = 3.0              # alarm when log10 one-step error is this many baseline sigmas above its mean
 SHIFT_SPLITS = ("ood_energy", "ood_size", "ood_topology")
 FORECAST_STEPS = 50
+STREAM_ID = r"^R[0-3]-(M[0-4]-s(11|22|33)|M[245]-d3010\d\d|M[25]-d3010\d\d-k10)$"   # original lane or gauge lane
 TANGENT = {r: p["k"] + p["delta_k"] for r, p in REGIMES.items()}
 _STARTED = time.time()
 _LOCK = threading.Lock()
@@ -66,6 +69,21 @@ def load_verified(model_id: str):
     return net, info
 
 
+def load_gauge_split(row: dict, split: str):
+    """Saved split of the data draw a gauge model was evaluated on, checked against the gauge manifest."""
+    main, src = _main(), gauge_models.dataset(row, split)
+    if not src["path"].is_file():
+        raise HTTPException(404, "dataset split unavailable")
+    raw = src["path"].read_bytes()
+    if main.sha_bytes(raw) != src["file_sha256"]:
+        raise HTTPException(409, "dataset file hash mismatch")
+    with np.load(io.BytesIO(raw), allow_pickle=False) as z:
+        states, edges, dt = z["states"].copy(), z["edges"].copy(), float(z["dt"])
+    if main.sha_bytes(states.tobytes()) != src["state_sha256"]:
+        raise HTTPException(409, "dataset state hash mismatch")
+    return torch.from_numpy(states).float(), torch.from_numpy(edges), dt
+
+
 def load_split(regime: str, split: str):
     main = _main()
     path = main.PROJECT / "data" / f"{regime}_{split}.npz"
@@ -79,23 +97,26 @@ def load_split(regime: str, split: str):
 
 
 # ----------------------------------------------------------------------------- audit
-def audit_record(model_id: str) -> dict:
-    net, info = load_verified(model_id)
-    regime, variant = info["regime"], info["variant"]
+def score(net, regime: str, variant: str) -> dict:
+    """Read one model's stiffness from its weights, flag it without labels, then score the flag with the true value."""
     eff = effective(net)
     reported = float(net.k.detach()) if net.k is not None else None
     slope = eff["residual_linear_slope"] if variant != "M0" else 0.0
     truth = TANGENT[regime]
-    rec = {"id": model_id, "regime": regime, "variant": variant, "seed": info["seed"],
-           "reported_k": reported, "residual_slope": slope, "k_eff": eff["k_eff"], "tangent_stiffness": truth,
+    rec = {"reported_k": reported, "residual_slope": slope, "k_eff": eff["k_eff"], "tangent_stiffness": truth,
            "reported_error": None if reported is None else abs(reported - truth),
            "effective_error": abs(eff["k_eff"] - truth),
            "hidden_stiffness_index": slope / eff["k_eff"] if eff["k_eff"] else None,
-           "flagged": abs(slope) > FLAG_THRESHOLD,
-           "matches_frozen_manifest": bool(info["matches_frozen_manifest"])}
+           "flagged": abs(slope) > FLAG_THRESHOLD}
     rec["reported_wrong"] = None if rec["reported_error"] is None else rec["reported_error"] > WRONG_THRESHOLD
     rec["effective_wrong"] = rec["effective_error"] > WRONG_THRESHOLD
     return rec
+
+
+def audit_record(model_id: str) -> dict:
+    net, info = load_verified(model_id)
+    return {"id": model_id, "regime": info["regime"], "variant": info["variant"], "seed": info["seed"],
+            **score(net, info["regime"], info["variant"]), "matches_frozen_manifest": bool(info["matches_frozen_manifest"])}
 
 
 def audit_summary(rows: list[dict]) -> dict:
@@ -119,6 +140,8 @@ def audit():
     with _LOCK:
         cached = _AUDIT_CACHE.get(manifest_sha)
     if cached:
+        for m in main.registry_ids():
+            load_verified(m)   # hashes the file again, so a cached answer still notices a changed checkpoint
         return cached
     rows = [audit_record(m) for m in sorted(main.registry_ids())]
     out = {"method": "label-free: |residual linear slope at the origin|, read from the weights",
@@ -177,20 +200,25 @@ def _spearman(a, b):
 
 
 @router.get("/stream")
-def stream(model_id: str = Query(..., pattern=r"^R[0-3]-M[0-4]-s(11|22|33)$"),
+def stream(model_id: str = Query(..., pattern=STREAM_ID),
            shift_split: str = Query("ood_energy"), n: int = Query(20, ge=5, le=40)):
     if shift_split not in SHIFT_SPLITS:
         raise HTTPException(422, "unknown shift split")
     regime = model_id.split("-")[0]
     started = time.perf_counter()
-    net, _ = load_verified(model_id)
-    val, edges_v, dt_v = load_split(regime, "val")
+    if gauge_models.is_gauge_id(model_id):
+        net, row = gauge_models.load(model_id)
+        read = lambda split: load_gauge_split(row, split)  # noqa: E731
+    else:
+        net, _ = load_verified(model_id)
+        read = lambda split: load_split(regime, split)  # noqa: E731
+    val, edges_v, dt_v = read("val")
     base = _traj_stats(net, val, edges_v, dt_v, range(val.shape[0]))["one_step"]
     logs = np.log10(np.maximum(base, 1e-12))
     mu, sd = float(logs.mean()), float(max(logs.std(ddof=1), 1e-3))
     seq = []
     for split in ("test", shift_split):
-        states, edges, dt = load_split(regime, split)
+        states, edges, dt = read(split)
         st = _traj_stats(net, states, edges, dt, range(min(n, states.shape[0])))
         for i in range(len(st["one_step"])):
             seq.append({"split": split, "trajectory": i, "one_step_rmse": st["one_step"][i],

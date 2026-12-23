@@ -72,6 +72,14 @@ run = c.post("/api/runs", json={"regime": "R2", "model_id": m["id"], "split": "o
 results.append(("POST /api/runs", run.status_code, 200))
 rid = run.json()["run_id"]
 get(f"/api/runs/{rid}/verify"); get(f"/api/runs/{rid}/bundle")
+get("/api/monitor/audit"); get("/api/gauge/audit"); get("/api/monitor/stream?model_id=R2-M5-d301009-k10&shift_split=ood_topology&n=5")
+gauge = c.get("/api/gauge/models").json()["models"]
+results.append(("gauge models listed", len(gauge), 200))
+for split in ("test", "ood_energy", "ood_size", "ood_topology"):
+    for g in [x for x in gauge if x["variant"] == "M5" and x["draw"] in (301000, 301009)]:
+        run = c.post("/api/runs", json={"regime": g["regime"], "model_id": g["id"], "split": split, "sample_index": 1, "horizon": 10})
+        results.append((f"POST /api/runs {g['id']} {split}", run.status_code, 200))
+get(f"/api/runs/{run.json()['run_id']}/verify")
 bad = [(p, got, want) for p, got, want in results if got != want]
 print(json.dumps({"checked": len(results), "failed": bad}))
 sys.exit(1 if bad else 0)

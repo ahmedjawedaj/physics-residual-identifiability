@@ -20,7 +20,7 @@ from pydantic import BaseModel, ConfigDict, Field, model_validator
 
 from e2lab.models import GraphDynamics, VALID_MODELS, rollout
 from e2lab.physics import REGIMES, energy, graph, simulate
-from . import registry, streaming
+from . import gauge_models, registry, streaming
 from .monitor import router as monitor_router, TelemetryMiddleware
 from .research import router as research_router
 
@@ -31,12 +31,13 @@ SPLITS = ("test", "ood_energy", "ood_size", "ood_topology")
 # Frozen evidence the API verifies against. Tests may monkeypatch these paths.
 CHECKPOINT_MANIFEST = PROJECT / "results" / "run_manifest.json"
 DATASET_MANIFEST = PROJECT / "data" / "manifest.json"
-SERVICE_VERSION = "0.4.0"
+SERVICE_VERSION = "0.5.0"
 REPRODUCTION_TOLERANCE = 1e-6
 
 app = FastAPI(title="PhyScope API", version=SERVICE_VERSION)
 app.include_router(research_router)
 app.include_router(monitor_router)
+app.include_router(gauge_models.router)
 app.add_middleware(TelemetryMiddleware)
 app.add_middleware(CORSMiddleware, allow_origins=["http://localhost:3000", "http://127.0.0.1:3000",
                                               "http://localhost:3001", "http://127.0.0.1:3001"],
@@ -94,7 +95,9 @@ class RunRequest(BaseModel):
             raise ValueError("unknown regime or split")
         if self.seed not in SEEDS or self.variant not in VALID_MODELS:
             raise ValueError("unsupported model or seed")
-        if self.model_id is not None and self.model_id not in registry_ids():
+        # Gauge ids are only checked for shape here. compute() looks them up, so a missing or edited gauge manifest
+        # answers with its own error instead of looking like a bad request.
+        if self.model_id is not None and not gauge_models.is_gauge_id(self.model_id) and self.model_id not in registry_ids():
             raise ValueError("model is not in approved registry")
         return self
 
@@ -142,6 +145,7 @@ def health():
         problems.append("runs directory is not writable")
     return {"status": "ok" if not problems else "degraded", "problems": problems,
             "service_version": SERVICE_VERSION, "models_available": len(registry_ids()),
+            "gauge_models_available": gauge_models.available(),
             "frozen_checkpoints": len(frozen), "checkpoint_manifest_sha256": manifest_sha,
             "runs_dir_writable": writable, "torch_version": torch.__version__}
 
@@ -170,48 +174,65 @@ def compute(req: RunRequest, run_id: str, sink: list | None = None):
     frozen manifest, not with a value derived from the same file.
     """
     model_id = req.model_id or f"{req.regime}-{req.variant}-s{req.seed}"
-    if model_id not in registry_ids():
-        raise HTTPException(404, "approved checkpoint unavailable")
-    r, variant, seed_text = model_id.split("-")
+    gauge, gauge_manifest_sha, gauge_data = None, None, None
+    if gauge_models.is_gauge_id(model_id):
+        gauge, gauge_manifest_sha = gauge_models.entry(model_id)
+        r, variant = gauge["regime"], gauge["variant"]
+    else:
+        if model_id not in registry_ids():
+            raise HTTPException(404, "approved checkpoint unavailable")
+        r, variant, seed_text = model_id.split("-")
     if r != req.regime:
         raise HTTPException(422, "model and regime mismatch")
-    model = model_info(r, variant, int(seed_text[1:]))
+    model = gauge if gauge else model_info(r, variant, int(seed_text[1:]))
     horizon = req.horizon_steps if req.horizon_steps is not None else req.horizon
-    source = PROJECT / "data" / f"{r}_{req.split}.npz"
+    if gauge:
+        gauge_data = gauge_models.dataset(gauge, req.split)
+        source = gauge_data["path"]
+    else:
+        source = PROJECT / "data" / f"{r}_{req.split}.npz"
     if not source.is_file():
         raise HTTPException(404, "dataset split unavailable")
     events: list[dict] = sink if sink is not None else []
     started = time.perf_counter()
     event(events, "validating_input", "INPUT_ACCEPTED", "Approved experiment configuration validated")
+    if gauge and digest(source) != gauge_data["file_sha256"]:
+        raise HTTPException(409, "dataset file hash mismatch")
     with np.load(source, allow_pickle=False) as z:
         states, edges, dt = z["states"], z["edges"].copy(), float(z["dt"])
         if req.sample_index >= len(states) or horizon >= states.shape[1]:
             raise HTTPException(422, "sample or horizon outside saved split")
         initial = states[req.sample_index, 0].copy()
         saved = states[req.sample_index, :horizon + 1].copy()
-    expected_state_sha = frozen_state_hash(r, req.split)
+    expected_state_sha = gauge_data["state_sha256"] if gauge else frozen_state_hash(r, req.split)
     if sha_bytes(states.tobytes()) != expected_state_sha:
         raise HTTPException(409, "dataset state hash mismatch")
     dataset_sha = digest(source)
     event(events, "verifying_dataset", "DATASET_VERIFIED",
           f"Saved split state array matches frozen data manifest ({expected_state_sha[:16]}…)")
     event(events, "resolving_model", "MODEL_RESOLVED", f"Selected {model_id}")
-    ckpath = model["checkpoint_path"]
-    checkpoint_bytes = ckpath.read_bytes()
-    checkpoint_sha = sha_bytes(checkpoint_bytes)
-    frozen, manifest_sha = frozen_checkpoint_hashes()
-    expected_ckhash = frozen.get(ckpath.relative_to(PROJECT).as_posix())
-    if expected_ckhash is None:
-        raise HTTPException(409, "checkpoint is not listed in the frozen manifest")
-    if checkpoint_sha != expected_ckhash:
-        raise HTTPException(409, "checkpoint does not match the frozen manifest")
-    ck = torch.load(io.BytesIO(checkpoint_bytes), map_location="cpu", weights_only=True)
-    if ck["variant"] != variant:
-        raise HTTPException(409, "checkpoint variant mismatch")
-    network = GraphDynamics(variant, hidden=ck["hidden"]).eval()
-    network.load_state_dict(ck["weights"])
+    if gauge:
+        manifest_sha = gauge_manifest_sha
+        checkpoint_bytes = gauge_models.checkpoint_bytes(gauge)   # refuses bytes that differ from the gauge manifest
+        checkpoint_sha = expected_ckhash = gauge["sha256"]
+        network = gauge_models.load_network(gauge, checkpoint_bytes)
+    else:
+        ckpath = model["checkpoint_path"]
+        checkpoint_bytes = ckpath.read_bytes()
+        checkpoint_sha = sha_bytes(checkpoint_bytes)
+        frozen, manifest_sha = frozen_checkpoint_hashes()
+        expected_ckhash = frozen.get(ckpath.relative_to(PROJECT).as_posix())
+        if expected_ckhash is None:
+            raise HTTPException(409, "checkpoint is not listed in the frozen manifest")
+        if checkpoint_sha != expected_ckhash:
+            raise HTTPException(409, "checkpoint does not match the frozen manifest")
+        ck = torch.load(io.BytesIO(checkpoint_bytes), map_location="cpu", weights_only=True)
+        if ck["variant"] != variant:
+            raise HTTPException(409, "checkpoint variant mismatch")
+        network = GraphDynamics(variant, hidden=ck["hidden"]).eval()
+        network.load_state_dict(ck["weights"])
     event(events, "verifying_checkpoint", "CHECKPOINT_VERIFIED",
-          f"SHA-256 {checkpoint_sha[:16]}… equals the frozen manifest entry; the verified bytes were loaded")
+          f"SHA-256 {checkpoint_sha[:16]}… equals the {'gauge' if gauge else 'frozen'} manifest entry; the verified bytes were loaded")
 
     # Recompute a numerical reference; verify the saved test source for parity.
     times, reference = simulate(initial.reshape(-1), edges, regime=r, steps=horizon + 1,
@@ -253,7 +274,8 @@ def compute(req: RunRequest, run_id: str, sink: list | None = None):
                 "sample_index": req.sample_index, "horizon": horizon, "dt": dt, "nodes": initial.shape[-1],
                 "topology": "ring" if req.split == "ood_topology" else "chain",
                 "reference_solver": "scipy_DOP853", "model_integrator": "torch_RK4",
-                "runtime_ms": round((time.perf_counter() - started) * 1000, 3)}
+                "runtime_ms": round((time.perf_counter() - started) * 1000, 3),
+                **(gauge_models.run_metadata(gauge) if gauge else {})}
     request = {"regime": r, "model_id": model_id, "split": req.split,
                "sample_index": req.sample_index, "horizon": horizon}
     body = json.dumps(request, separators=(",", ":"))
@@ -270,7 +292,8 @@ def compute(req: RunRequest, run_id: str, sink: list | None = None):
                                       f"dataset trajectory to {parity:.3g} (max abs)."},
                 "forces": {"layout": "per edge, evaluated on the predicted states",
                            "known": "analytic known-physics term of the model (k * extension)",
-                           "learned": "neural residual term of the model"}},
+                           "learned": "neural residual term of the model" if variant != "M5" else
+                                      "neural residual term with its displacement slope at rest removed (gauge-fixed)"}},
             "verification": {
                 "checkpoint_matches_frozen_manifest": True, "expected_checkpoint_sha256": expected_ckhash,
                 "checkpoint_manifest_sha256": manifest_sha,
