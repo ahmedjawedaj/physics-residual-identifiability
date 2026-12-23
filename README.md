@@ -61,7 +61,7 @@ Full write-ups: `docs/PHASE22_REPORT.md` (gauge study) and `docs/RELEASE_NOTES_v
 | M0 | Known physics only (fitted spring constant) |
 | M1 | Neural network only (learns the whole edge force) |
 | M2 | Plain hybrid: spring term plus neural residual |
-| M3 | Hybrid with a residual-size penalty (not used in reported results) |
+| M3 | Hybrid with a residual-size penalty (in the original 60 checkpoints) |
 | M4 | Hybrid with a per-window projection penalty, adapted from published work [2] |
 | M5 | Gauge-fixed hybrid, removing the linear freedom of the residual in the spirit of [3] |
 
@@ -107,7 +107,7 @@ oracle/           reference solutions used by tests
 data/             dataset splits (the large D1 set is regenerated)
 ```
 
-Key modules in `e2lab/`: `physics.py` (spring dynamics), `models.py` (M0 to M5), `train.py` (training), `evaluate.py` (rollout metrics), `dataset.py` (seeded data generator), `stats.py` (cluster-aware uncertainty over independent data seeds), `phase22_gauge.py` (gauge analysis), `published_projection.py` (projection penalty), and the `ta_*` sweep runners.
+Key modules in `e2lab/`: `physics.py` (spring dynamics), `models.py` (M0 to M4), `train.py` (training), `evaluate.py` (rollout metrics), `dataset.py` (seeded data generator), `stats.py` (cluster-aware uncertainty over independent data seeds), `phase22_gauge.py` (the gauge-fixed M5 and the gauge study), `published_projection.py` (projection penalty), and the `ta_*` sweep runners.
 
 ## Getting started
 
@@ -190,12 +190,12 @@ Docker is optional: `docker compose -f app/compose.yaml up --build` exposes the 
 | View | Purpose |
 |---|---|
 | Studio | interactive spring and pendulum simulations with no learned model |
-| Lab | run any stored checkpoint (regimes R0 to R3, models M0 to M5) against the reference trajectory |
-| Runs and Compare | saved runs side by side, with a guard that blocks unfair comparisons |
-| Proof | the exact gauge identity, checked live |
-| Monitor | fleet audit of all 60 models, a stream monitor and API telemetry. The audit flags a model whose residual slope at the origin is large, without using the true stiffness |
+| Lab | run a stored checkpoint against the reference trajectory. Model study "Original 60" has M0 to M4. "Gauge study" has M2, M4 and M5 on ten data draws |
+| Runs and Compare | saved runs side by side, with a guard that blocks unfair comparisons, including any ranking of one study against the other |
+| Proof | stored results regime by regime, the tests that cover them, and an M5 chapter |
+| Monitor | fleet audit of the original 60 models and, separately, of the 200 gauge models, a stream monitor and API telemetry. The audit flags a model whose residual slope at the origin is large, without using the true stiffness. It cannot flag M5, whose slope is fixed at zero |
 | Research | the stored study results, a gauge lab where you move the starting stiffness and watch the fitted value follow it, and the hash checks |
-| Learn | short explanations of the ideas |
+| Learn | short explanations of the ideas, with M5 runs next to M2 |
 
 The app replays stored checkpoints and hash-checked evidence. It is a viewer for the studies and does not train anything.
 
@@ -269,6 +269,7 @@ Each sweep has an analysis script in `scripts/` that writes a JSON file plus its
 |---|---|---|
 | 60 original checkpoints (R0 to R3, M0 to M4, three seeds) | `results/R*/M*/seed_*/model.pt` | yes |
 | Dataset splits for the four regimes (train, validation, test and three transfer sets each) | `data/R*_*.npz` | yes (about 15 MB) |
+| 200 gauge study models that the app runs live (M2, M4, M5) | listed in `runs/phase22/APP_MODELS.json` | yes |
 | Phase 22 and follow-up run files and analysis outputs | `runs/`, `results/ta_*` | yes |
 | External benchmark outputs and predictions | `external_bench/`, `evidence_release/` | yes |
 | Coverage dataset D1 (20,000 trajectories) | `data/D1/`, `oracle/D1/` | no, about 470 MB. Download from [Google Drive](https://drive.google.com/drive/folders/1DpAE7Hljm9gz6s-5_dbT79C9KB6XDcfZ?usp=sharing) or regenerate (see below) |

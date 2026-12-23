@@ -1,6 +1,6 @@
 # PhyScope local application
 
-The backend serves real approved R0 to R3, M0 to M4 checkpoints. The frontend visualizes inference and displays run evidence. Source data, models, and research results remain in the parent project.
+The backend serves real approved checkpoints in two separate studies: the original 60 (R0 to R3, M0 to M4) and the Phase 22 gauge study (200 saved M2, M4 and M5 models). The frontend visualizes inference and displays run evidence. Source data, models, and research results remain in the parent project.
 
 ## Local development
 
@@ -38,6 +38,18 @@ Compose exposes frontend on host port 3001 and API on host port 8011 and stores 
 New views: Proof, Provenance tab, force ribbon, Registry panel, Compare guard and research extras (D1 coverage, official-data summaries, Phase 21 check). Release notes are in `docs/RELEASE_NOTES_v0.4.md`.
 
 New endpoints: `POST /api/runs/stream` (server-sent events), `GET /api/runs/{id}/stream`, `GET /api/registry/runs`, `GET /api/registry/integrity`, `POST /api/registry/rebuild`, `GET /api/research/phase21`, `GET /api/research/official`, `GET /api/research/d1`. Every run carries a reproduction command in the Reproduce tab.
+
+## v0.5 additions: M5 and the gauge study
+
+M5, the gauge-fixed hybrid, now runs live. In the Lab set **Model study** to "Gauge study", then pick a model, a training setting and a data draw. Compare, Runs, evidence bundles, server verification, the fleet audit and the stream monitor all work with it. Release notes: `docs/RELEASE_NOTES_v0.5.md`.
+
+The gauge study never mixes with the original 60. It has its own manifest (`runs/phase22/APP_MODELS.json`), its own data draws and its own audit counts, and Compare refuses to rank a run of one study against the other. Rebuild or check the manifest with:
+
+```bash
+python app/scripts/build_gauge_manifest.py --check
+```
+
+New endpoints: `GET /api/gauge/models`, `GET /api/gauge/audit`. `POST /api/runs` and `GET /api/monitor/stream` accept ids such as `R1-M5-d301000` (base setting) and `R1-M5-d301000-k10` (k learning rate x10).
 
 ### Tests
 
