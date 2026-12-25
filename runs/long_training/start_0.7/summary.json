@@ -1,0 +1,852 @@
+{
+ "status": "exploratory, run after report submission, p values uncorrected",
+ "start_k": "0.7",
+ "m4_penalty": 0.01,
+ "cells": [
+  {
+   "regime": "R0",
+   "iterations": 180,
+   "true_tangent_stiffness": 1.0,
+   "mean_fitted_k": {
+    "M2": 0.7544956187407176,
+    "M4": 0.8017320017019908,
+    "M5": 0.9796372354030609
+   },
+   "mean_position_rmse_50": {
+    "M2": 0.0004892763196645925,
+    "M4": 0.0011077827793390801,
+    "M5": 0.0025512572183894614
+   },
+   "pairs": {
+    "M5 over M2": {
+     "geometric_mean_error_ratio": 5.437447485365263,
+     "draws_with_lower_error": 0,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    },
+    "M5 over M4": {
+     "geometric_mean_error_ratio": 2.284596190043741,
+     "draws_with_lower_error": 0,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    },
+    "M4 over M2": {
+     "geometric_mean_error_ratio": 2.380047515207123,
+     "draws_with_lower_error": 0,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    }
+   }
+  },
+  {
+   "regime": "R0",
+   "iterations": 720,
+   "true_tangent_stiffness": 1.0,
+   "mean_fitted_k": {
+    "M2": 0.7559689203898112,
+    "M4": 0.9792774418989817,
+    "M5": 0.9959649562835693
+   },
+   "mean_position_rmse_50": {
+    "M2": 0.00028797730531853936,
+    "M4": 0.00022454579108549904,
+    "M5": 0.0005016083106359777
+   },
+   "pairs": {
+    "M5 over M2": {
+     "geometric_mean_error_ratio": 1.792973218844882,
+     "draws_with_lower_error": 0,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    },
+    "M5 over M4": {
+     "geometric_mean_error_ratio": 2.3463617735924065,
+     "draws_with_lower_error": 0,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    },
+    "M4 over M2": {
+     "geometric_mean_error_ratio": 0.764150370596834,
+     "draws_with_lower_error": 9,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.00390625
+    }
+   }
+  },
+  {
+   "regime": "R0",
+   "iterations": 1800,
+   "true_tangent_stiffness": 1.0,
+   "mean_fitted_k": {
+    "M2": 0.7584916472434997,
+    "M4": 0.999888414144516,
+    "M5": 0.9988301912943522
+   },
+   "mean_position_rmse_50": {
+    "M2": 0.00011197342597976482,
+    "M4": 7.285090529573305e-05,
+    "M5": 0.0001242904424240502
+   },
+   "pairs": {
+    "M5 over M2": {
+     "geometric_mean_error_ratio": 1.049627707873633,
+     "draws_with_lower_error": 4,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.447265625
+    },
+    "M5 over M4": {
+     "geometric_mean_error_ratio": 1.6609790678800496,
+     "draws_with_lower_error": 0,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    },
+    "M4 over M2": {
+     "geometric_mean_error_ratio": 0.6319331339998763,
+     "draws_with_lower_error": 10,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    }
+   }
+  },
+  {
+   "regime": "R0",
+   "iterations": 3600,
+   "true_tangent_stiffness": 1.0,
+   "mean_fitted_k": {
+    "M2": 0.7806217630704244,
+    "M4": 0.9999953448772431,
+    "M5": 0.9994647761185964
+   },
+   "mean_position_rmse_50": {
+    "M2": 2.6774056883975088e-05,
+    "M4": 2.4308993063944704e-05,
+    "M5": 5.263338204410199e-05
+   },
+   "pairs": {
+    "M5 over M2": {
+     "geometric_mean_error_ratio": 1.9911910824637735,
+     "draws_with_lower_error": 0,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    },
+    "M5 over M4": {
+     "geometric_mean_error_ratio": 2.0681851007103162,
+     "draws_with_lower_error": 0,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    },
+    "M4 over M2": {
+     "geometric_mean_error_ratio": 0.9627721821320059,
+     "draws_with_lower_error": 6,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.798828125
+    }
+   }
+  },
+  {
+   "regime": "R0",
+   "iterations": 10000,
+   "true_tangent_stiffness": 1.0,
+   "mean_fitted_k": {
+    "M2": 0.7996025502681732,
+    "M4": 1.0000008245309193,
+    "M5": 0.9999856591224671
+   },
+   "mean_position_rmse_50": {
+    "M2": 4.252717792496696e-06,
+    "M4": 3.488995728654724e-06,
+    "M5": 6.331381011174623e-06
+   },
+   "pairs": {
+    "M5 over M2": {
+     "geometric_mean_error_ratio": 1.2642267202825783,
+     "draws_with_lower_error": 4,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.345703125
+    },
+    "M5 over M4": {
+     "geometric_mean_error_ratio": 1.624046669455804,
+     "draws_with_lower_error": 3,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.16796875
+    },
+    "M4 over M2": {
+     "geometric_mean_error_ratio": 0.7784423588678049,
+     "draws_with_lower_error": 7,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.17578125
+    }
+   }
+  },
+  {
+   "regime": "R0",
+   "iterations": 15000,
+   "true_tangent_stiffness": 1.0,
+   "mean_fitted_k": {
+    "M2": 0.7983575741449992,
+    "M4": 1.0000010073184966,
+    "M5": 0.9999925374984742
+   },
+   "mean_position_rmse_50": {
+    "M2": 1.4429807634996906e-06,
+    "M4": 1.54761955760326e-06,
+    "M5": 2.671844455903738e-06
+   },
+   "pairs": {
+    "M5 over M2": {
+     "geometric_mean_error_ratio": 1.5079258068212016,
+     "draws_with_lower_error": 2,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.015625
+    },
+    "M5 over M4": {
+     "geometric_mean_error_ratio": 1.3863231663318232,
+     "draws_with_lower_error": 3,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.166015625
+    },
+    "M4 over M2": {
+     "geometric_mean_error_ratio": 1.0877159405848609,
+     "draws_with_lower_error": 3,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.525390625
+    }
+   }
+  },
+  {
+   "regime": "R1",
+   "iterations": 180,
+   "true_tangent_stiffness": 1.0,
+   "mean_fitted_k": {
+    "M2": 0.7545238773028056,
+    "M4": 0.824860441684723,
+    "M5": 0.9934869448343913
+   },
+   "mean_position_rmse_50": {
+    "M2": 0.00031192230962915344,
+    "M4": 0.0006369347325138127,
+    "M5": 0.001128250112136205
+   },
+   "pairs": {
+    "M5 over M2": {
+     "geometric_mean_error_ratio": 3.6412025257041636,
+     "draws_with_lower_error": 0,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    },
+    "M5 over M4": {
+     "geometric_mean_error_ratio": 1.72825825279148,
+     "draws_with_lower_error": 1,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.00390625
+    },
+    "M4 over M2": {
+     "geometric_mean_error_ratio": 2.1068625130664924,
+     "draws_with_lower_error": 0,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    }
+   }
+  },
+  {
+   "regime": "R1",
+   "iterations": 720,
+   "true_tangent_stiffness": 1.0,
+   "mean_fitted_k": {
+    "M2": 0.7549758434295655,
+    "M4": 0.957895290851593,
+    "M5": 0.9986447950204214
+   },
+   "mean_position_rmse_50": {
+    "M2": 0.00015891091267500695,
+    "M4": 0.00024206257512560114,
+    "M5": 0.0003085480942293846
+   },
+   "pairs": {
+    "M5 over M2": {
+     "geometric_mean_error_ratio": 1.8054789624330208,
+     "draws_with_lower_error": 1,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.00390625
+    },
+    "M5 over M4": {
+     "geometric_mean_error_ratio": 1.1824834357705922,
+     "draws_with_lower_error": 3,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.15234375
+    },
+    "M4 over M2": {
+     "geometric_mean_error_ratio": 1.5268534914034033,
+     "draws_with_lower_error": 0,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    }
+   }
+  },
+  {
+   "regime": "R1",
+   "iterations": 1800,
+   "true_tangent_stiffness": 1.0,
+   "mean_fitted_k": {
+    "M2": 0.7580511550108592,
+    "M4": 0.9734330375989279,
+    "M5": 0.9995021879673004
+   },
+   "mean_position_rmse_50": {
+    "M2": 8.165514615636009e-05,
+    "M4": 0.00014974748288902143,
+    "M5": 0.00010737878164945869
+   },
+   "pairs": {
+    "M5 over M2": {
+     "geometric_mean_error_ratio": 1.3087841703393686,
+     "draws_with_lower_error": 1,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.00390625
+    },
+    "M5 over M4": {
+     "geometric_mean_error_ratio": 0.7054841098019164,
+     "draws_with_lower_error": 10,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    },
+    "M4 over M2": {
+     "geometric_mean_error_ratio": 1.8551575466481374,
+     "draws_with_lower_error": 0,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    }
+   }
+  },
+  {
+   "regime": "R1",
+   "iterations": 3600,
+   "true_tangent_stiffness": 1.0,
+   "mean_fitted_k": {
+    "M2": 0.7822065850098928,
+    "M4": 0.9736107925573985,
+    "M5": 0.9999228219191233
+   },
+   "mean_position_rmse_50": {
+    "M2": 2.16341599828714e-05,
+    "M4": 0.00010657621035837413,
+    "M5": 2.5828839898167644e-05
+   },
+   "pairs": {
+    "M5 over M2": {
+     "geometric_mean_error_ratio": 1.2390478896478525,
+     "draws_with_lower_error": 5,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.3984375
+    },
+    "M5 over M4": {
+     "geometric_mean_error_ratio": 0.19175851424097579,
+     "draws_with_lower_error": 10,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    },
+    "M4 over M2": {
+     "geometric_mean_error_ratio": 6.46150130309618,
+     "draws_with_lower_error": 0,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    }
+   }
+  },
+  {
+   "regime": "R1",
+   "iterations": 10000,
+   "true_tangent_stiffness": 1.0,
+   "mean_fitted_k": {
+    "M2": 0.798539255062739,
+    "M4": 0.9735275765260061,
+    "M5": 1.0000011483828226
+   },
+   "mean_position_rmse_50": {
+    "M2": 1.0068391442056661e-06,
+    "M4": 8.178883448029713e-05,
+    "M5": 1.708488308812169e-06
+   },
+   "pairs": {
+    "M5 over M2": {
+     "geometric_mean_error_ratio": 2.0612750678499765,
+     "draws_with_lower_error": 2,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.05078125
+    },
+    "M5 over M4": {
+     "geometric_mean_error_ratio": 0.017017537669907185,
+     "draws_with_lower_error": 10,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    },
+    "M4 over M2": {
+     "geometric_mean_error_ratio": 121.12651711622263,
+     "draws_with_lower_error": 0,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    }
+   }
+  },
+  {
+   "regime": "R1",
+   "iterations": 15000,
+   "true_tangent_stiffness": 1.0,
+   "mean_fitted_k": {
+    "M2": 0.7934628049532573,
+    "M4": 0.9738820036252339,
+    "M5": 1.0000000834465026
+   },
+   "mean_position_rmse_50": {
+    "M2": 6.896707191117457e-07,
+    "M4": 7.415403209355039e-05,
+    "M5": 7.726898521317101e-07
+   },
+   "pairs": {
+    "M5 over M2": {
+     "geometric_mean_error_ratio": 1.461909298174324,
+     "draws_with_lower_error": 3,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.12890625
+    },
+    "M5 over M4": {
+     "geometric_mean_error_ratio": 0.007992128457263981,
+     "draws_with_lower_error": 10,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    },
+    "M4 over M2": {
+     "geometric_mean_error_ratio": 182.918643761989,
+     "draws_with_lower_error": 0,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    }
+   }
+  },
+  {
+   "regime": "R2",
+   "iterations": 180,
+   "true_tangent_stiffness": 1.0,
+   "mean_fitted_k": {
+    "M2": 0.7593448221683502,
+    "M4": 0.812232251962026,
+    "M5": 0.9489529053370158
+   },
+   "mean_position_rmse_50": {
+    "M2": 0.001334449416026473,
+    "M4": 0.0017487735778559,
+    "M5": 0.005808878488217791
+   },
+   "pairs": {
+    "M5 over M2": {
+     "geometric_mean_error_ratio": 4.507755290676881,
+     "draws_with_lower_error": 0,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    },
+    "M5 over M4": {
+     "geometric_mean_error_ratio": 3.3937808243020804,
+     "draws_with_lower_error": 0,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    },
+    "M4 over M2": {
+     "geometric_mean_error_ratio": 1.3282399553907216,
+     "draws_with_lower_error": 1,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.005859375
+    }
+   }
+  },
+  {
+   "regime": "R2",
+   "iterations": 720,
+   "true_tangent_stiffness": 1.0,
+   "mean_fitted_k": {
+    "M2": 0.7637241760889689,
+    "M4": 1.0171143273512522,
+    "M5": 0.9939480364322663
+   },
+   "mean_position_rmse_50": {
+    "M2": 0.0006204718820905934,
+    "M4": 0.00032208902024043103,
+    "M5": 0.0009310151091388737
+   },
+   "pairs": {
+    "M5 over M2": {
+     "geometric_mean_error_ratio": 1.4675715627670145,
+     "draws_with_lower_error": 0,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    },
+    "M5 over M4": {
+     "geometric_mean_error_ratio": 2.686585402927394,
+     "draws_with_lower_error": 0,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    },
+    "M4 over M2": {
+     "geometric_mean_error_ratio": 0.5462590398830793,
+     "draws_with_lower_error": 10,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    }
+   }
+  },
+  {
+   "regime": "R2",
+   "iterations": 1800,
+   "true_tangent_stiffness": 1.0,
+   "mean_fitted_k": {
+    "M2": 0.7712468564510345,
+    "M4": 1.0434944073359171,
+    "M5": 1.0002868314584097
+   },
+   "mean_position_rmse_50": {
+    "M2": 0.0003201918657092998,
+    "M4": 0.0003040601305353145,
+    "M5": 0.00016197216039775714
+   },
+   "pairs": {
+    "M5 over M2": {
+     "geometric_mean_error_ratio": 0.4831080081922403,
+     "draws_with_lower_error": 9,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.005859375
+    },
+    "M5 over M4": {
+     "geometric_mean_error_ratio": 0.5129432167295749,
+     "draws_with_lower_error": 10,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    },
+    "M4 over M2": {
+     "geometric_mean_error_ratio": 0.9418352605819452,
+     "draws_with_lower_error": 6,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.66796875
+    }
+   }
+  },
+  {
+   "regime": "R2",
+   "iterations": 3600,
+   "true_tangent_stiffness": 1.0,
+   "mean_fitted_k": {
+    "M2": 0.7886714140574137,
+    "M4": 1.0474090615908305,
+    "M5": 1.0004525442918142
+   },
+   "mean_position_rmse_50": {
+    "M2": 0.00020164064189884812,
+    "M4": 0.000339206151450829,
+    "M5": 0.00012424882321890134
+   },
+   "pairs": {
+    "M5 over M2": {
+     "geometric_mean_error_ratio": 0.6169376089643624,
+     "draws_with_lower_error": 9,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.005859375
+    },
+    "M5 over M4": {
+     "geometric_mean_error_ratio": 0.3807104493247347,
+     "draws_with_lower_error": 10,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    },
+    "M4 over M2": {
+     "geometric_mean_error_ratio": 1.6204903491843305,
+     "draws_with_lower_error": 1,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.009765625
+    }
+   }
+  },
+  {
+   "regime": "R2",
+   "iterations": 10000,
+   "true_tangent_stiffness": 1.0,
+   "mean_fitted_k": {
+    "M2": 0.7972216327985128,
+    "M4": 1.0498567899068196,
+    "M5": 1.0003642479578654
+   },
+   "mean_position_rmse_50": {
+    "M2": 0.00020752522104885429,
+    "M4": 0.0003529775325053682,
+    "M5": 9.190073512096811e-05
+   },
+   "pairs": {
+    "M5 over M2": {
+     "geometric_mean_error_ratio": 0.3923819374690047,
+     "draws_with_lower_error": 9,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.00390625
+    },
+    "M5 over M4": {
+     "geometric_mean_error_ratio": 0.24919379424214264,
+     "draws_with_lower_error": 10,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    },
+    "M4 over M2": {
+     "geometric_mean_error_ratio": 1.5746055741971066,
+     "draws_with_lower_error": 2,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.0234375
+    }
+   }
+  },
+  {
+   "regime": "R2",
+   "iterations": 15000,
+   "true_tangent_stiffness": 1.0,
+   "mean_fitted_k": {
+    "M2": 0.8069778879483541,
+    "M4": 1.049611218770345,
+    "M5": 1.000327116250992
+   },
+   "mean_position_rmse_50": {
+    "M2": 0.00021578645755653269,
+    "M4": 0.00029459582049942885,
+    "M5": 7.236404962895904e-05
+   },
+   "pairs": {
+    "M5 over M2": {
+     "geometric_mean_error_ratio": 0.31222950176161846,
+     "draws_with_lower_error": 10,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    },
+    "M5 over M4": {
+     "geometric_mean_error_ratio": 0.22817924941767317,
+     "draws_with_lower_error": 10,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    },
+    "M4 over M2": {
+     "geometric_mean_error_ratio": 1.3683518661685772,
+     "draws_with_lower_error": 3,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.05078125
+    }
+   }
+  },
+  {
+   "regime": "R3",
+   "iterations": 180,
+   "true_tangent_stiffness": 1.3,
+   "mean_fitted_k": {
+    "M2": 0.770022839307785,
+    "M4": 0.8414841075738271,
+    "M5": 1.0779743949572245
+   },
+   "mean_position_rmse_50": {
+    "M2": 0.0010629836586304009,
+    "M4": 0.0033998527796939015,
+    "M5": 0.015081498740861813
+   },
+   "pairs": {
+    "M5 over M2": {
+     "geometric_mean_error_ratio": 14.52276702880864,
+     "draws_with_lower_error": 0,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    },
+    "M5 over M4": {
+     "geometric_mean_error_ratio": 4.447453059812588,
+     "draws_with_lower_error": 0,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    },
+    "M4 over M2": {
+     "geometric_mean_error_ratio": 3.265412098451832,
+     "draws_with_lower_error": 0,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    }
+   }
+  },
+  {
+   "regime": "R3",
+   "iterations": 720,
+   "true_tangent_stiffness": 1.3,
+   "mean_fitted_k": {
+    "M2": 0.7717995484670003,
+    "M4": 1.2323831518491108,
+    "M5": 1.2428481578826904
+   },
+   "mean_position_rmse_50": {
+    "M2": 0.0004848436462149645,
+    "M4": 0.00044593769513691465,
+    "M5": 0.0021034311968833206
+   },
+   "pairs": {
+    "M5 over M2": {
+     "geometric_mean_error_ratio": 4.225025849431957,
+     "draws_with_lower_error": 0,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    },
+    "M5 over M4": {
+     "geometric_mean_error_ratio": 4.653954119522931,
+     "draws_with_lower_error": 0,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    },
+    "M4 over M2": {
+     "geometric_mean_error_ratio": 0.9078357329970969,
+     "draws_with_lower_error": 7,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.177734375
+    }
+   }
+  },
+  {
+   "regime": "R3",
+   "iterations": 1800,
+   "true_tangent_stiffness": 1.3,
+   "mean_fitted_k": {
+    "M2": 0.7744813283284505,
+    "M4": 1.2992328921953837,
+    "M5": 1.285812775293986
+   },
+   "mean_position_rmse_50": {
+    "M2": 0.0002464234062548106,
+    "M4": 0.00012455387150112074,
+    "M5": 0.00046888006618246437
+   },
+   "pairs": {
+    "M5 over M2": {
+     "geometric_mean_error_ratio": 1.8985912192449712,
+     "draws_with_lower_error": 0,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    },
+    "M5 over M4": {
+     "geometric_mean_error_ratio": 3.9789170312693853,
+     "draws_with_lower_error": 0,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    },
+    "M4 over M2": {
+     "geometric_mean_error_ratio": 0.47716280694580554,
+     "draws_with_lower_error": 10,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    }
+   }
+  },
+  {
+   "regime": "R3",
+   "iterations": 3600,
+   "true_tangent_stiffness": 1.3,
+   "mean_fitted_k": {
+    "M2": 0.7938751896222432,
+    "M4": 1.299995191891988,
+    "M5": 1.2954493800799052
+   },
+   "mean_position_rmse_50": {
+    "M2": 9.018855622950165e-05,
+    "M4": 4.891021611304799e-05,
+    "M5": 0.00015933402367712308
+   },
+   "pairs": {
+    "M5 over M2": {
+     "geometric_mean_error_ratio": 1.8327980532856583,
+     "draws_with_lower_error": 0,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    },
+    "M5 over M4": {
+     "geometric_mean_error_ratio": 3.3610673976203485,
+     "draws_with_lower_error": 0,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    },
+    "M4 over M2": {
+     "geometric_mean_error_ratio": 0.5453023806018553,
+     "draws_with_lower_error": 9,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.00390625
+    }
+   }
+  },
+  {
+   "regime": "R3",
+   "iterations": 10000,
+   "true_tangent_stiffness": 1.3,
+   "mean_fitted_k": {
+    "M2": 0.8891233781973521,
+    "M4": 1.3000015497207642,
+    "M5": 1.2997646570205688
+   },
+   "mean_position_rmse_50": {
+    "M2": 4.4088452474018896e-06,
+    "M4": 3.6244870102564162e-06,
+    "M5": 1.850026887950662e-05
+   },
+   "pairs": {
+    "M5 over M2": {
+     "geometric_mean_error_ratio": 3.788526959088175,
+     "draws_with_lower_error": 0,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    },
+    "M5 over M4": {
+     "geometric_mean_error_ratio": 5.302390196719762,
+     "draws_with_lower_error": 0,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.001953125
+    },
+    "M4 over M2": {
+     "geometric_mean_error_ratio": 0.7144941844211854,
+     "draws_with_lower_error": 8,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.03125
+    }
+   }
+  },
+  {
+   "regime": "R3",
+   "iterations": 15000,
+   "true_tangent_stiffness": 1.3,
+   "mean_fitted_k": {
+    "M2": 0.9043249666690827,
+    "M4": 1.3000008066495259,
+    "M5": 1.299971373875936
+   },
+   "mean_position_rmse_50": {
+    "M2": 2.386220137395867e-06,
+    "M4": 1.9709593762703054e-06,
+    "M5": 7.544519553448481e-06
+   },
+   "pairs": {
+    "M5 over M2": {
+     "geometric_mean_error_ratio": 2.7058569293044465,
+     "draws_with_lower_error": 1,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.009765625
+    },
+    "M5 over M4": {
+     "geometric_mean_error_ratio": 2.8097094047559934,
+     "draws_with_lower_error": 1,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.0078125
+    },
+    "M4 over M2": {
+     "geometric_mean_error_ratio": 0.9630380012695422,
+     "draws_with_lower_error": 4,
+     "of_draws": 10,
+     "p_sign_flip_uncorrected": 0.873046875
+    }
+   }
+  }
+ ],
+ "check_against_phase22": {
+  "stored_jobs_compared": 220,
+  "max_abs_difference_fitted_k": 2.384185791015625e-07,
+  "max_relative_difference_position_rmse_50": 0.0001893091432449978
+ }
+}
